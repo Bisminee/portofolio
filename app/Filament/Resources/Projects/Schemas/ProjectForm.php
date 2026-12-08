@@ -156,12 +156,13 @@ class ProjectForm
                         Select::make('art_kind')
                             ->label('Artwork type')
                             ->options([
-                                'illustration' => 'Illustration (not an app screenshot)',
+                                'illustration' => 'Illustration',
+                                'composite' => 'Illustration with app screenshot inset',
                                 'screenshot' => 'Real application screenshot',
                             ])
                             ->default('illustration')
                             ->required()
-                            ->helperText('Controls the public badge and caption.'),
+                            ->helperText('Controls how the project artwork is presented.'),
                         TextInput::make('sort_order')
                             ->required()
                             ->numeric()

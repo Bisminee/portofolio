@@ -4,15 +4,15 @@ This file tracks visual assets used by the static portfolio and the assets that 
 
 ## Project artwork
 
-**Sera-Z** and **Flutter Architecture Lab** use screenshots captured from their Android builds running in the local emulator. **Machine Learning Practicals** uses a screenshot of the executed HDBSCAN notebook. **Java Data Structures Lab** uses a terminal capture from the compiled singly-linked-list program. **POS Tahu Morojoyo** keeps its original illustration because the Laravel stack could not be booted reliably in this environment:
+**Sera-Z**, **Flutter Architecture Lab**, **Machine Learning Practicals**, and **Java Data Structures Lab** use original illustrations as the base, with the application capture inset into the artwork. The screenshots come from the Android builds, the executed HDBSCAN notebook, and the compiled Java program. **POS Tahu Morojoyo** keeps its original illustration because the Laravel stack could not be booted reliably in this environment:
 
 | Project | File | Status |
 | --- | --- | --- |
 | POS Tahu Morojoyo | `public/images/project-pos.svg` | Original illustration |
-| Sera-Z | `public/images/project-sera-z-screenshot.webp` | Emulator screenshot of the onboarding screen |
-| Flutter Architecture Lab | `public/images/project-mobile-lab-screenshot.webp` | Emulator screenshot of the clean-architecture notes app |
-| Machine Learning Practicals | `public/images/project-ml-screenshot.webp` | Screenshot of the executed HDBSCAN notebook |
-| Java Data Structures Lab | `public/images/project-asd-screenshot.webp` | Terminal capture of the compiled program output |
+| Sera-Z | `public/images/project-sera-z-composite.webp` | Illustration with emulator onboarding screen inset |
+| Flutter Architecture Lab | `public/images/project-mobile-lab-composite.webp` | Illustration with emulator notes app inset |
+| Machine Learning Practicals | `public/images/project-ml-composite.webp` | Illustration with executed HDBSCAN notebook inset |
+| Java Data Structures Lab | `public/images/project-asd-composite.webp` | Illustration with compiled terminal output inset |
 
 Real project screenshots are still welcome. Place them in `public/images/screenshots/` and follow the instructions in `public/images/screenshots/README.md`. Set **Artwork type** to **Screenshot** in the Filament case-file form so the public badge changes.
 
