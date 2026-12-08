@@ -41,8 +41,8 @@ Then pushed to `main`; the Pages workflow completed successfully.
 Live verification:
 
 - `https://bisminee.github.io/portofolio/` — **200**, correct title, CSS and fonts applied.
-- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.7.0` — **200**, `text/css`.
-- `https://bisminee.github.io/portofolio/js/site.js?v=1.7.0` — **200**.
+- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.8.0` — **200**, `text/css`.
+- `https://bisminee.github.io/portofolio/js/site.js?v=1.8.0` — **200**.
 - `https://bisminee.github.io/portofolio/images/activities/robosarema-arena.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/images/activities/keju-artisan-cheese-pull.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/does-not-exist` — **404** with the custom page.
@@ -137,7 +137,7 @@ Additional manual checks:
 - Skip-to-content link present and focusable.
 - Semantic landmarks: `header`, `nav`, `main`, `section` with accessible names, `footer`.
 - One `h1`; section `h2`s in order; project `h3`s.
-- Project alt text describes the four illustration-and-screenshot composites and the standalone POS illustration; activity photos use genuine documentation and bilingual alt text.
+- Project thumbnails are original illustrations; four project captures appear inside the expanded project details, like the activity galleries. Activity photos use genuine documentation and bilingual alt text.
 - Keyboard: menu toggle, links, and native `<details>` case files operable; Escape closes the mobile menu.
 - `prefers-reduced-motion` disables the hero entrance, loupe, and ticker, and forces non-animated anchor scrolling. With JavaScript disabled, all content remains visible.
 - Focus-visible outline uses antique gold with a 3 px offset.

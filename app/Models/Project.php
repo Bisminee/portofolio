@@ -31,6 +31,7 @@ class Project extends Model
         'art_path',
         'art_alt',
         'art_kind',
+        'gallery',
         'evidence_note',
         'featured',
         'published',
@@ -45,6 +46,7 @@ class Project extends Model
             'decisions' => 'array',
             'challenges' => 'array',
             'results' => 'array',
+            'gallery' => 'array',
             'featured' => 'boolean',
             'published' => 'boolean',
         ];

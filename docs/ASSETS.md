@@ -4,15 +4,15 @@ This file tracks visual assets used by the static portfolio and the assets that 
 
 ## Project artwork
 
-**Sera-Z**, **Flutter Architecture Lab**, **Machine Learning Practicals**, and **Java Data Structures Lab** use original illustrations as the base, with the application capture inset into the artwork. The screenshots come from the Android builds, the executed HDBSCAN notebook, and the compiled Java program. **POS Tahu Morojoyo** keeps its original illustration because the Laravel stack could not be booted reliably in this environment:
+All five project cards use their original illustrations as thumbnails. Application captures for Sera-Z, Flutter Architecture Lab, Machine Learning Practicals, and Java Data Structures Lab are shown inside the project details after opening the `+` control. The captures come from the Android builds, the executed HDBSCAN notebook, and the compiled Java program. POS has no additional capture because its Laravel stack could not be booted reliably in this environment:
 
 | Project | File | Status |
 | --- | --- | --- |
 | POS Tahu Morojoyo | `public/images/project-pos.svg` | Original illustration |
-| Sera-Z | `public/images/project-sera-z-composite.webp` | Illustration with emulator onboarding screen inset |
-| Flutter Architecture Lab | `public/images/project-mobile-lab-composite.webp` | Illustration with emulator notes app inset |
-| Machine Learning Practicals | `public/images/project-ml-composite.webp` | Illustration with executed HDBSCAN notebook inset |
-| Java Data Structures Lab | `public/images/project-asd-composite.webp` | Illustration with compiled terminal output inset |
+| Sera-Z | `public/images/project-sera-z.svg` | Illustration thumbnail; `project-sera-z-screenshot.webp` inside details |
+| Flutter Architecture Lab | `public/images/project-mobile-lab.svg` | Illustration thumbnail; `project-mobile-lab-screenshot.webp` inside details |
+| Machine Learning Practicals | `public/images/project-ml.svg` | Illustration thumbnail; `project-ml-screenshot.webp` inside details |
+| Java Data Structures Lab | `public/images/project-asd.svg` | Illustration thumbnail; `project-asd-screenshot.webp` inside details |
 
 Real project screenshots are still welcome. Place them in `public/images/screenshots/` and follow the instructions in `public/images/screenshots/README.md`. Set **Artwork type** to **Screenshot** in the Filament case-file form so the public badge changes.
 

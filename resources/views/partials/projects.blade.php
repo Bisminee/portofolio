@@ -165,6 +165,19 @@
                                         <span class="evidence-label" data-i18n="projects.evidence">Evidence note</span>
                                         <p data-project="{{ $project->slug }}" data-project-text="evidence_note">{{ $project->evidence_note }}</p>
                                     </div>
+
+                                    @if (! empty($project->gallery))
+                                        <div class="case-gallery">
+                                            @foreach ($project->gallery as $image)
+                                                <img
+                                                    src="{{ asset($image) }}"
+                                                    alt="{{ $project->title }} — application capture"
+                                                    loading="lazy"
+                                                    decoding="async"
+                                                >
+                                            @endforeach
+                                        </div>
+                                    @endif
                                 </div>
                             </details>
                         </div>

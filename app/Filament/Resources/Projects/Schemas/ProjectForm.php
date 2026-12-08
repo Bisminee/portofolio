@@ -157,12 +157,16 @@ class ProjectForm
                             ->label('Artwork type')
                             ->options([
                                 'illustration' => 'Illustration',
-                                'composite' => 'Illustration with app screenshot inset',
                                 'screenshot' => 'Real application screenshot',
                             ])
                             ->default('illustration')
                             ->required()
                             ->helperText('Controls how the project artwork is presented.'),
+                        Repeater::make('gallery')
+                            ->label('Additional images (shown inside project details)')
+                            ->simple(TextInput::make('item')->required())
+                            ->addActionLabel('Add image path')
+                            ->columnSpanFull(),
                         TextInput::make('sort_order')
                             ->required()
                             ->numeric()
