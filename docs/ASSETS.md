@@ -4,13 +4,13 @@ This file tracks visual assets used by the static portfolio and the assets that 
 
 ## Project artwork
 
-The five project cards use original illustrations, clearly labelled **“Illustration · not a screenshot”**:
+Four project cards use original illustrations. **Flutter Architecture Lab** uses a real screenshot from the repository’s week-7 clean-architecture folder:
 
 | Project | File | Status |
 | --- | --- | --- |
 | POS Tahu Morojoyo | `public/images/project-pos.svg` | Original illustration |
 | Sera-Z | `public/images/project-sera-z.svg` | Original illustration |
-| Flutter Architecture Lab | `public/images/project-mobile-lab.svg` | Original illustration |
+| Flutter Architecture Lab | `public/images/project-mobile-lab-screenshot.webp` | Screenshot from `07-week-7-clean-architecture/screenshots/after_notes.png` in the public repository |
 | Machine Learning Practicals | `public/images/project-ml.svg` | Original illustration |
 | Java Data Structures Lab | `public/images/project-asd.svg` | Original illustration |
 

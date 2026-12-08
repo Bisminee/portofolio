@@ -33,7 +33,7 @@
             <div class="case-grid">
                 @foreach ($projects as $project)
                     <article class="case-file" aria-labelledby="project-{{ $project->slug }}">
-                        <figure class="case-art" data-lens data-lens-label="Exhibit {{ $project->case_no }}">
+                        <figure class="case-art {{ $project->art_kind === 'screenshot' ? 'is-screenshot' : '' }}" data-lens data-lens-label="Exhibit {{ $project->case_no }}">
                             <img
                                 src="{{ asset($project->art_path) }}"
                                 alt="{{ $project->art_alt }}"

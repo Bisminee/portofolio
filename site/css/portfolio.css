@@ -1104,6 +1104,15 @@ summary {
     transition: transform 500ms ease;
 }
 
+.case-art.is-screenshot {
+    background: var(--ink-soft);
+}
+
+.case-art.is-screenshot img {
+    padding: 0.5rem;
+    object-fit: contain;
+}
+
 .case-file:hover .case-art img {
     transform: scale(1.018);
 }

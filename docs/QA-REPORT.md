@@ -41,8 +41,8 @@ Then pushed to `main`; the Pages workflow completed successfully.
 Live verification:
 
 - `https://bisminee.github.io/portofolio/` — **200**, correct title, CSS and fonts applied.
-- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.5.0` — **200**, `text/css`.
-- `https://bisminee.github.io/portofolio/js/site.js?v=1.5.0` — **200**.
+- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.6.0` — **200**, `text/css`.
+- `https://bisminee.github.io/portofolio/js/site.js?v=1.6.0` — **200**.
 - `https://bisminee.github.io/portofolio/images/activities/robosarema-arena.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/images/activities/keju-artisan-cheese-pull.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/does-not-exist` — **404** with the custom page.
@@ -136,7 +136,7 @@ Additional manual checks:
 - Skip-to-content link present and focusable.
 - Semantic landmarks: `header`, `nav`, `main`, `section` with accessible names, `footer`.
 - One `h1`; section `h2`s in order; project `h3`s.
-- All illustrations have descriptive alt text that states they are not screenshots; activity photos use genuine documentation and bilingual alt text.
+- Project alt text distinguishes original illustrations from the real Flutter Architecture Lab screenshot; activity photos use genuine documentation and bilingual alt text.
 - Keyboard: menu toggle, links, and native `<details>` case files operable; Escape closes the mobile menu.
 - `prefers-reduced-motion` disables the hero entrance, loupe, and ticker, and forces non-animated anchor scrolling. With JavaScript disabled, all content remains visible.
 - Focus-visible outline uses antique gold with a 3 px offset.
