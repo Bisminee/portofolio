@@ -3877,8 +3877,8 @@ html.motion-ready .hero-line::after {
     position: absolute;
     display: inline-block;
     width: max-content;
-    right: 1.35rem;
-    bottom: 1.25rem;
+    right: 1.45rem;
+    bottom: 2.35rem;
     z-index: 3;
     color: var(--gold);
     font-family: "Great Vibes", "Segoe Script", cursive;
