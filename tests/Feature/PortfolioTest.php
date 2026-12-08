@@ -28,8 +28,8 @@ class PortfolioTest extends TestCase
             ->assertOk()
             ->assertSee('Bisma Adhiaksa')
             ->assertSee('Mobile &amp; Web Developer', false)
-            ->assertSee('Case files')
-            ->assertSee('Activities &amp; involvement', false)
+            ->assertSee('Selected work')
+            ->assertSee('Outside the code')
             ->assertSee('Robosarema — Search and Rescue Robotics Team')
             ->assertSee('PL FM — Campus Radio Organization')
             ->assertSee('December 2024 – Present')
@@ -165,13 +165,13 @@ class PortfolioTest extends TestCase
             );
             $this->assertStringContainsString('POS Tahu Morojoyo', $html);
             $this->assertStringContainsString('Robosarema — Search and Rescue Robotics Team', $html);
-            $this->assertStringContainsString('Activities &amp; involvement', $html);
+            $this->assertStringContainsString('Outside the code', $html);
             $this->assertStringContainsString('December 2024 – Present', $html);
             $this->assertStringContainsString('id="portfolio-translations"', $html);
             $this->assertStringContainsString('data-lang-switch', $html);
             $this->assertStringContainsString('data-i18n="nav.about"', $html);
             $this->assertStringContainsString('Kegiatan', $html);
-            $this->assertStringContainsString('keterlibatan', $html);
+            $this->assertStringContainsString('Di luar kode', $html);
             $this->assertStringContainsString('Sedang dikerjakan', $html);
             $this->assertStringContainsString('images/activities/robosarema-arena.webp', $html);
             $this->assertStringContainsString('This page has vanished into the fog.', $notFound);

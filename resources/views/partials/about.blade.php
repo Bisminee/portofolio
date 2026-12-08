@@ -3,16 +3,16 @@
     $facts = config('site.facts');
 @endphp
 
-<section class="section about" id="about" aria-labelledby="about-title">
+<section class="section about section--paper" id="about" aria-labelledby="about-title">
     <div class="shell">
         <x-section-head
             number="01"
-            eyebrow="About"
+            eyebrow="Profile"
             eyebrow-key="about.eyebrow"
-            title="About the developer"
+            title="About Bisma"
             title-key="about.title"
             id="about-title"
-            lead="I build mobile and web software. The projects below come from coursework, team work, and my own experiments; each one links to the code."
+            lead="I build mobile and web software. The work below comes from coursework, team projects, and my own experiments."
             lead-key="about.lead"
         />
 

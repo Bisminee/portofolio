@@ -12,10 +12,10 @@
 
         <nav class="footer-nav" aria-label="Footer" data-i18n-aria-label="footer.navLabel">
             <a href="#about" data-i18n="nav.about">About</a>
-            <a href="#projects" data-i18n="nav.projects">Case files</a>
-            <a href="#skills" data-i18n="nav.skills">Skills</a>
-            <a href="#activities" data-i18n="nav.activities">Activities</a>
-            <a href="#journey" data-i18n="nav.journey">Chronicle</a>
+            <a href="#projects" data-i18n="nav.projects">Work</a>
+            <a href="#skills" data-i18n="nav.skills">Practice</a>
+            <a href="#activities" data-i18n="nav.activities">Outside</a>
+            <a href="#journey" data-i18n="nav.journey">Timeline</a>
             <a href="#contact" data-i18n="nav.contact">Contact</a>
             <a href="{{ $profile['github'] }}" target="_blank" rel="noopener noreferrer">
                 <span data-i18n="nav.github">GitHub</span>
@@ -24,7 +24,6 @@
         </nav>
 
         <div class="footer-meta">
-            <p class="footer-caption" data-i18n="footer.caption">End of file. Repositories are linked above.</p>
             <p>© {{ now()->year }} {{ $profile['name'] }}. <span data-i18n="footer.built">Laravel, Filament, and GitHub Pages.</span></p>
             <p class="footer-note" data-i18n="footer.note">Case artwork is original. Screenshots appear only when a real one exists.</p>
         </div>

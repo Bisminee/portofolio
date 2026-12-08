@@ -16,12 +16,12 @@
     <div class="shell">
         <x-section-head
             number="02"
-            eyebrow="Selected work"
+            eyebrow="Projects"
             eyebrow-key="projects.eyebrow"
-            title="Case files"
+            title="Selected work"
             title-key="projects.title"
             id="projects-title"
-            lead="Five projects with code, documentation, and a note on who did what. Team work and coursework are marked on each file."
+            lead="Five builds with code, documentation, and a clear record of who did what. Team work and coursework are marked."
             lead-key="projects.lead"
         />
 
@@ -48,7 +48,7 @@
 
                         <div class="case-content">
                             <div class="case-meta">
-                                <span class="case-no"><span data-i18n="projects.case">Case</span> {{ $project->case_no }}</span>
+                                <span class="case-no"><span data-i18n="projects.case">Project</span> {{ $project->case_no }}</span>
                                 <span class="tag {{ $ownershipClass[$project->ownership] ?? '' }}" data-i18n="{{ $ownershipKeys[$project->ownership] ?? '' }}">{{ $project->ownership }}</span>
                                 @if ($project->status && $project->status !== 'Published')
                                     <span class="tag {{ $project->status === 'In progress' ? 'tag--progress' : 'tag--archived' }}" data-i18n="{{ $project->status === 'In progress' ? 'status.progress' : 'status.archived' }}">
@@ -100,7 +100,7 @@
 
                             <details class="case-details">
                                 <summary>
-                                    <span data-i18n="projects.read">Read the full case file</span>
+                                    <span data-i18n="projects.read">Project details</span>
                                     <span class="summary-mark" aria-hidden="true">
                                         <x-site-icon name="plus" :size="16" />
                                     </span>

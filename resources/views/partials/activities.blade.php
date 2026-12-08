@@ -27,10 +27,10 @@
             number="04"
             eyebrow="Outside code"
             eyebrow-key="activities.eyebrow"
-            title="Activities & involvement"
+            title="Outside the code"
             title-key="activities.title"
             id="activities-title"
-            lead="Organizations, competitions, community work, and creative practice, with links to documentation."
+            lead="Organizations, competitions, community work, and creative practice. Documentation is linked where it exists."
             lead-key="activities.lead"
         />
 
@@ -116,7 +116,7 @@
 
                                 <details class="activity-details">
                                     <summary>
-                                        <span data-i18n="activities.read">Read the full activity</span>
+                                        <span data-i18n="activities.read">Activity details</span>
                                         <span class="summary-mark" aria-hidden="true">
                                             <x-site-icon name="plus" :size="16" />
                                         </span>

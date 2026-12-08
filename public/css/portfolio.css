@@ -3187,3 +3187,444 @@ html.motion-ready [data-reveal].is-revealed {
         display: none;
     }
 }
+
+/* ==========================================================================
+   Editorial pass: printed dossier / working notes
+   ========================================================================== */
+
+:root {
+    --paper: #e8dfcc;
+    --paper-deep: #ded2b8;
+    --paper-ink: #181613;
+    --paper-muted: #5d5547;
+    --paper-line: rgba(24, 22, 19, 0.22);
+    --paper-red: #8d292d;
+}
+
+.section-title,
+.case-title,
+.activity-title,
+.skill-title,
+.timeline-body h3,
+.contact-copy h3 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    text-transform: none;
+    letter-spacing: -0.025em;
+}
+
+.section-title {
+    font-size: clamp(2.55rem, 4.8vw, 4.5rem);
+    line-height: 1.02;
+}
+
+.section-eyebrow {
+    display: none;
+}
+
+.section-kicker {
+    gap: 0.8rem;
+}
+
+.section-number {
+    color: var(--gold);
+    font-size: 0.7rem;
+}
+
+.section-rule {
+    background: linear-gradient(90deg, var(--line), transparent 80%);
+}
+
+.case-title {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    line-height: 1.05;
+}
+
+.activity-title {
+    font-size: clamp(1.7rem, 2.8vw, 2.35rem);
+    line-height: 1.05;
+}
+
+.case-file:hover .case-title,
+.activity-card:hover .activity-title {
+    color: var(--gold);
+}
+
+.case-title,
+.activity-title {
+    transition: color 180ms ease;
+}
+
+/* Paper chapters --------------------------------------------------------- */
+
+.section--paper {
+    background:
+        radial-gradient(circle at 88% 12%, rgba(141, 41, 45, 0.08), transparent 28%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.18), transparent 42%),
+        var(--paper);
+    color: var(--paper-ink);
+    border-top-color: var(--paper-line);
+    border-bottom: 1px solid var(--paper-line);
+}
+
+.section--paper .section-title {
+    color: var(--paper-ink);
+}
+
+.section--paper .section-lead {
+    color: var(--paper-muted);
+    border-left-color: var(--paper-line);
+}
+
+.section--paper .section-number {
+    color: var(--paper-red);
+}
+
+.section--paper .section-rule {
+    background: linear-gradient(90deg, var(--paper-line), transparent 80%);
+}
+
+.section--paper .about-copy p {
+    color: var(--paper-muted);
+}
+
+.section--paper .about-copy .about-lede {
+    color: var(--paper-ink);
+}
+
+.section--paper .about-lede::first-letter {
+    color: var(--paper-red);
+}
+
+.section--paper .caption-box {
+    background: var(--paper-ink);
+    color: var(--bone);
+}
+
+.section--paper .caption-box p {
+    color: var(--bone);
+}
+
+.section--paper .caption-box-label {
+    color: var(--gold);
+}
+
+.section--paper .field-notes,
+.section--paper .focus-panel {
+    background: var(--paper-ink);
+    color: var(--bone);
+    border-color: rgba(232, 223, 204, 0.2);
+}
+
+.section--paper .panel-title {
+    color: var(--gold);
+    border-bottom-color: rgba(232, 223, 204, 0.2);
+}
+
+.section--paper .fact dt {
+    color: rgba(232, 223, 204, 0.6);
+}
+
+.section--paper .fact dd {
+    color: var(--bone);
+}
+
+.section--paper .focus-list li {
+    border-top-color: rgba(232, 223, 204, 0.15);
+}
+
+.section--paper .focus-label {
+    color: var(--gold);
+}
+
+.section--paper .focus-value {
+    color: var(--bone-dim);
+}
+
+.section--paper .aside-note {
+    color: var(--paper-muted);
+}
+
+.section--paper .aside-note .icon {
+    color: var(--paper-red);
+}
+
+/* Practice as a printed index, not a card grid ---------------------------- */
+
+.section--paper .skill-grid {
+    gap: clamp(1.2rem, 3vw, 2.4rem);
+    border-top: 1px solid var(--paper-line);
+    padding-top: 1.3rem;
+}
+
+.section--paper .skill-panel {
+    padding: 0 1rem 0 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    transform: none;
+}
+
+.section--paper .skill-panel::before {
+    display: none;
+}
+
+.section--paper .skill-number {
+    color: var(--paper-red);
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-style: italic;
+    line-height: 1;
+}
+
+.section--paper .skill-title {
+    margin-top: 0.55rem;
+    color: var(--paper-ink);
+    font-size: 1.45rem;
+    line-height: 1.15;
+}
+
+.section--paper .skill-note {
+    color: var(--paper-muted);
+}
+
+.section--paper .skill-tags li {
+    color: var(--paper-ink);
+    border-color: var(--paper-line);
+    background: transparent;
+}
+
+.section--paper .skills-footnote {
+    border-top: 1px solid var(--paper-line);
+    color: var(--paper-muted);
+}
+
+.section--paper .skills-footnote span:first-child {
+    color: var(--paper-red);
+}
+
+/* Timeline ---------------------------------------------------------------- */
+
+.section--paper .timeline::before {
+    background: var(--paper-line);
+}
+
+.section--paper .timeline-item {
+    border-bottom-color: var(--paper-line);
+}
+
+.section--paper .timeline-period {
+    background: var(--paper);
+    border-color: var(--paper-line);
+    color: var(--paper-red);
+}
+
+.section--paper .timeline-body h3 {
+    color: var(--paper-ink);
+    font-size: 1.55rem;
+}
+
+.section--paper .timeline-body p {
+    color: var(--paper-muted);
+}
+
+.timeline::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: calc(var(--rail) / 2);
+    width: 2px;
+    background: var(--paper-red);
+    transform-origin: top;
+    opacity: 0;
+}
+
+@supports (animation-timeline: view()) {
+    .timeline::after {
+        opacity: 1;
+        animation: timeline-draw linear both;
+        animation-timeline: view();
+        animation-range: entry 8% cover 82%;
+    }
+}
+
+@keyframes timeline-draw {
+    from { transform: scaleY(0); }
+    to { transform: scaleY(1); }
+}
+
+/* Navigation and hero ----------------------------------------------------- */
+
+.nav-link {
+    font-family: var(--font-serif);
+    font-size: 0.9rem;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--bone-dim);
+}
+
+.nav-link--github {
+    border: 0;
+    padding: 0.35rem 0;
+    background: transparent;
+}
+
+.nav-link--github:hover {
+    border: 0;
+    background: transparent;
+}
+
+.brand-sub {
+    letter-spacing: 0.04em;
+    text-transform: none;
+}
+
+.hero-line {
+    text-shadow:
+        4px 4px 0 var(--blood),
+        8px 8px 0 rgba(0, 0, 0, 0.55);
+}
+
+.hero-lede {
+    max-width: 44ch;
+    font-size: clamp(1.05rem, 1.5vw, 1.22rem);
+    line-height: 1.7;
+}
+
+.hero-plate {
+    transform: rotate(-0.7deg);
+    transition: transform 320ms var(--ease-ink);
+}
+
+.hero-plate:hover {
+    transform: rotate(-0.2deg) translateY(-2px);
+}
+
+.hero-foot {
+    margin-top: 2.5rem;
+}
+
+/* Cards and activity log -------------------------------------------------- */
+
+.case-file,
+.activity-card {
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.45);
+}
+
+.case-file:hover,
+.activity-card:hover {
+    box-shadow: 9px 9px 0 rgba(0, 0, 0, 0.55);
+}
+
+.case-file::before,
+.case-file::after,
+.activity-card::before,
+.activity-card::after {
+    border-color: rgba(185, 154, 99, 0.38);
+}
+
+/* Contact and footer ------------------------------------------------------ */
+
+.contact-panel {
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.5);
+}
+
+.contact-copy h3 {
+    font-size: clamp(2.1rem, 4.2vw, 3.5rem);
+    line-height: 1;
+}
+
+.site-footer {
+    border-top-color: var(--line);
+}
+
+.footer-caption {
+    display: none;
+}
+
+/* Small screens ----------------------------------------------------------- */
+
+@media screen and (max-width: 900px) {
+    .section--paper .skill-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-title {
+        font-size: clamp(2.35rem, 8vw, 3.8rem);
+    }
+
+    .nav-link {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .section--paper .skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section--paper .skill-panel {
+        padding: 0 0 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .timeline::after {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+
+    .hero-plate {
+        transition: none;
+    }
+}
+
+/* Layout corrections after the editorial pass */
+@media screen and (min-width: 901px) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        min-height: 100svh;
+        padding-top: clamp(7rem, 10vw, 9rem);
+    }
+
+    .hero-grid {
+        flex: 1;
+    }
+
+    .hero-foot {
+        margin-top: auto;
+    }
+
+    .case-art {
+        max-height: 360px;
+    }
+
+    .case-art img {
+        max-height: 360px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .hero {
+        min-height: auto;
+    }
+}
+.plate-stamp {
+    top: 12px;
+    right: 12px;
+    width: 84px;
+    height: 84px;
+    font-size: 0.5rem;
+}
+@media screen and (min-width: 901px) {
+    .case-art,
+    .case-art img {
+        max-height: 300px;
+    }
+}
+.hero-title {
+    padding-top: 0.08em;
+}

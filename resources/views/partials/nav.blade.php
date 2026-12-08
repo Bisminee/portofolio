@@ -2,10 +2,10 @@
     $profile = config('site.profile');
     $navItems = [
         ['label' => 'About', 'key' => 'nav.about', 'href' => '#about'],
-        ['label' => 'Case Files', 'key' => 'nav.projects', 'href' => '#projects'],
-        ['label' => 'Skills', 'key' => 'nav.skills', 'href' => '#skills'],
-        ['label' => 'Activities', 'key' => 'nav.activities', 'href' => '#activities'],
-        ['label' => 'Chronicle', 'key' => 'nav.journey', 'href' => '#journey'],
+        ['label' => 'Work', 'key' => 'nav.projects', 'href' => '#projects'],
+        ['label' => 'Practice', 'key' => 'nav.skills', 'href' => '#skills'],
+        ['label' => 'Outside', 'key' => 'nav.activities', 'href' => '#activities'],
+        ['label' => 'Timeline', 'key' => 'nav.journey', 'href' => '#journey'],
         ['label' => 'Contact', 'key' => 'nav.contact', 'href' => '#contact'],
     ];
 @endphp
@@ -16,7 +16,7 @@
             <span class="brand-mark" aria-hidden="true">BA</span>
             <span class="brand-copy">
                 <span class="brand-name">{{ $profile['name'] }}</span>
-                <span class="brand-sub" data-i18n="brand.sub">Case files · 2026</span>
+                <span class="brand-sub" data-i18n="brand.sub">Mobile &amp; web / Indonesia</span>
             </span>
         </a>
 

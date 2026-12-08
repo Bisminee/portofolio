@@ -1,15 +1,15 @@
 @php($journey = config('site.journey'))
 
-<section class="section journey" id="journey" aria-labelledby="journey-title">
+<section class="section journey section--paper" id="journey" aria-labelledby="journey-title">
     <div class="shell">
         <x-section-head
             number="05"
             eyebrow="Timeline"
             eyebrow-key="journey.eyebrow"
-            title="How the work developed"
+            title="Timeline"
             title-key="journey.title"
             id="journey-title"
-            lead="A development timeline from August 2024 to October 2026, assembled from repository activity. Employment and education are omitted until confirmed."
+            lead="Repository activity from August 2024 to October 2026. Employment and education are omitted until confirmed."
             lead-key="journey.lead"
         />
 

@@ -1,15 +1,15 @@
 @php($groups = config('site.skill_groups'))
 
-<section class="section skills" id="skills" aria-labelledby="skills-title">
+<section class="section skills section--paper" id="skills" aria-labelledby="skills-title">
     <div class="shell">
         <x-section-head
             number="03"
             eyebrow="Stack"
             eyebrow-key="skills.eyebrow"
-            title="Tools I use"
+            title="Practice"
             title-key="skills.title"
             id="skills-title"
-            lead="Grouped by where I have used them. No percentages: a language in one repository does not prove depth."
+            lead="Languages, frameworks, and tools I have used in documented work. No percentages."
             lead-key="skills.lead"
         />
 

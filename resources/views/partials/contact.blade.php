@@ -6,10 +6,10 @@
             number="06"
             eyebrow="Contact"
             eyebrow-key="contact.eyebrow"
-            title="Start a conversation"
+            title="Get in touch"
             title-key="contact.title"
             id="contact-title"
-            lead="If the work here overlaps with a problem you are solving, message me on GitHub."
+            lead="For work, collaboration, or a question, reach me on GitHub."
             lead-key="contact.lead"
         />
 
