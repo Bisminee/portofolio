@@ -49,9 +49,9 @@ class ProjectSeeder extends Seeder
                 ],
                 'tech' => ['Laravel 12', 'PHP 8.2', 'Filament 4', 'Livewire', 'Blade', 'MySQL', 'Google Sheets API'],
                 'decisions' => [
-                    'Used Filament resources for back-office CRUD instead of hand-building every admin screen — domain work stays in models, operations stay auditable.',
+                    'Built back-office CRUD with Filament resources; domain work stays in models and operations stay auditable.',
                     'Put the attendance requirement in route middleware so the business rule cannot be bypassed by navigating directly to the cashier URL.',
-                    'Modelled stock as both per-piece records and mutation history, leaving an audit trail rather than a single mutable counter.',
+                    'Modelled stock as per-piece records plus mutation history, leaving an audit trail.',
                 ],
                 'challenges' => [
                     'The schema evolved through many additive migrations (roles, branch ownership, soft-active flags, shift foreign keys, face photos) — the migration history documents that iteration.',
@@ -66,7 +66,7 @@ class ProjectSeeder extends Seeder
                 'docs_url' => null,
                 'art_path' => 'images/project-pos.svg',
                 'art_alt' => 'Original case-file illustration: a receipt, a cash terminal, tofu cubes, and branch nodes in ink and halftone. Not an application screenshot.',
-                'evidence_note' => 'Team repository. Commits and merges appear under the Bisminee account alongside other contributors; per-feature authorship is not documented, so this case file describes the system rather than claiming sole authorship.',
+                'evidence_note' => 'Team repository. Commits and merges appear under the Bisminee account alongside other contributors; per-feature authorship is not documented, so this case file describes the system and leaves authorship open.',
                 'featured' => true,
             ],
             [
@@ -84,14 +84,14 @@ class ProjectSeeder extends Seeder
                     'Contributed the feat/app-foundation branch, merged through pull request #4: app shell, go_router navigation, Riverpod state, Material 3 theme, camera capture, and a refreshed widget smoke test.',
                     'The Flutter app declares go_router 17.5.0, flutter_riverpod 2.6.1, and camera 0.12.1 in pubspec.yaml.',
                     'The repository documents ten epics with explicit acceptance criteria. As of 2 November 2026, E1 is complete and E2–E10 are marked partially complete; remaining work stays on the public task board.',
-                    'The dev branch includes SQLite integration and a YOLO11n classifier export (assets/models/yolo11n_cls.tflite), alongside an ML pipeline of dataset preparation, training, evaluation, and export scripts. These are work-in-progress, not presented as finished features.',
+                    'The dev branch includes SQLite integration and a YOLO11n classifier export (assets/models/yolo11n_cls.tflite), alongside an ML pipeline of dataset preparation, training, evaluation, and export scripts. These are work in progress.',
                     'The README publishes a signed APK download and installation notes for Android 7.0 and above.',
                 ],
                 'tech' => ['Flutter', 'Dart', 'Riverpod', 'go_router', 'camera', 'Material 3', 'SQLite', 'TFLite', 'Android'],
                 'decisions' => [
-                    'Kept the ML pipeline on-device in the plan (TFLite) rather than requiring a backend for every inference.',
-                    'Used feature-oriented branches and pull requests instead of personal branches, with acceptance criteria written before implementation.',
-                    'Documented incomplete epics as incomplete — the public task board is a status record, not a marketing page.',
+                    'Kept the ML pipeline on-device in the plan (TFLite), with no backend required for each inference.',
+                    'Used feature-oriented branches and pull requests, with acceptance criteria written before implementation.',
+                    'Documented incomplete epics as incomplete; the public task board is a status record.',
                 ],
                 'challenges' => [
                     'The v1.0.0 APK is a foundation release. The classifier, colour extraction, compatibility scoring, on-device wiring, and QA remain in progress; this case file does not claim a finished end-to-end flow or model accuracy.',
@@ -129,7 +129,7 @@ class ProjectSeeder extends Seeder
                 ],
                 'tech' => ['Flutter', 'Dart', 'Firebase', 'Clean Architecture', 'Unit testing', 'Git'],
                 'decisions' => [
-                    'Tested use cases at the boundary rather than mocking widgets, keeping domain tests fast and independent of Flutter rendering.',
+                    'Tested use cases at the boundary; domain tests stay fast and independent of Flutter rendering.',
                     'Treated the refactor as documentation work too: screenshots and a violation audit make the change reviewable.',
                     'Kept secrets out of the repository by ignoring Firebase configuration files and shipping only the plugin wiring.',
                 ],
@@ -166,7 +166,7 @@ class ProjectSeeder extends Seeder
                 'tech' => ['Python', 'Jupyter', 'pandas', 'NumPy', 'scikit-learn', 'Matplotlib'],
                 'decisions' => [
                     'Encoded the target before scaling numeric features, keeping the preprocessing order explicit in the notebook.',
-                    'Separated columns that should and should not be used, rather than throwing every field at a model.',
+                    'Separated the columns that should be used from the rest before training the model.',
                     'Stored the source CSVs alongside the notebooks for reproducibility.',
                 ],
                 'challenges' => null,
@@ -202,7 +202,7 @@ class ProjectSeeder extends Seeder
                 'tech' => ['Java', 'Object-oriented programming', 'Data structures', 'Algorithms'],
                 'decisions' => [
                     'Kept each structure in its own class with a separate main, so behaviour can be demonstrated without a framework.',
-                    'Used custom node types rather than language collections to expose pointer manipulation.',
+                    'Used custom node types to expose pointer manipulation.',
                 ],
                 'challenges' => null,
                 'results' => [

@@ -6,7 +6,7 @@ A dark-fantasy graphic-novel portfolio built with **Laravel 12** and **Filament 
 
 The content is based on the public GitHub profile [github.com/Bisminee](https://github.com/Bisminee) and its repositories, reviewed in October 2026. Team projects are labelled as team projects, coursework as coursework, and no metrics or testimonials are invented.
 
-The interface includes a persistent **EN / ID** switcher (localStorage), a seamless skills marquee, reduced-motion support, an activities and involvement section, and a timeline whose dates sit on the centre axis. Indonesian copy is centralized in `config/translations.php`; activity prose is bilingual in the database.
+The interface includes a persistent **EN / ID** switcher (localStorage), a seamless skills marquee, a magnifier cursor and evidence-lens hover on case artwork, a compact case-file index, reduced-motion support, an activities and involvement section, and a timeline whose dates sit on the centre axis. Indonesian copy is centralized in `config/translations.php`; activity prose is bilingual in the database.
 
 ## Stack
 
@@ -86,7 +86,7 @@ Static copy lives in `config/site.php`. Update the profile name, email, location
 ## Tests and quality checks
 
 ```bash
-php artisan test                  # 12 tests, 82 assertions
+php artisan test                  # 12 tests, 83 assertions
 vendor/bin/pint --test            # code style
 composer audit                    # dependency advisories
 php artisan optimize              # production caches

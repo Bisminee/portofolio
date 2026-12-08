@@ -16,12 +16,12 @@
     <div class="shell">
         <x-section-head
             number="02"
-            eyebrow="Featured case files"
+            eyebrow="Selected work"
             eyebrow-key="projects.eyebrow"
-            title="Five files. No filler."
+            title="Case files"
             title-key="projects.title"
             id="projects-title"
-            lead="Selected for technical depth, documentation, and evidence of implementation — not stars. Team work is marked as team work; coursework is marked as coursework."
+            lead="Five projects with code, documentation, and a note on who did what. Team work and coursework are marked on each file."
             lead-key="projects.lead"
         />
 
@@ -33,10 +33,7 @@
             <div class="case-grid">
                 @foreach ($projects as $project)
                     <article class="case-file {{ $loop->first ? 'is-featured' : '' }}" aria-labelledby="project-{{ $project->slug }}">
-                        <figure class="case-art">
-                            <span class="art-badge" data-i18n="{{ $project->art_kind === 'screenshot' ? 'projects.screenshot' : 'projects.illustration' }}">
-                                {{ $project->art_kind === 'screenshot' ? 'Project screenshot' : 'Illustration · not a screenshot' }}
-                            </span>
+                        <figure class="case-art" data-lens data-lens-label="Exhibit {{ $project->case_no }}">
                             <img
                                 src="{{ asset($project->art_path) }}"
                                 alt="{{ $project->art_alt }}"
@@ -47,9 +44,6 @@
                                 loading="{{ $loop->first ? 'eager' : 'lazy' }}"
                                 decoding="async"
                             >
-                            <figcaption class="art-caption" data-i18n="{{ $project->art_kind === 'screenshot' ? 'projects.plateScreenshot' : 'projects.plateIllustration' }}">
-                                {{ $project->art_kind === 'screenshot' ? 'Captured from the application' : 'Original case-file plate' }}
-                            </figcaption>
                         </figure>
 
                         <div class="case-content">
@@ -180,7 +174,7 @@
 
             <div class="projects-foot">
                 <p data-i18n="projects.footnote">
-                    Every file links to its public repository. Repositories without a verified live deployment do not get a demo link.
+                    Every file links to its public repository. A demo link appears only for a verified live deployment.
                 </p>
                 <a
                     class="text-link"

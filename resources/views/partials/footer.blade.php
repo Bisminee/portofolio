@@ -24,9 +24,9 @@
         </nav>
 
         <div class="footer-meta">
-            <p class="footer-caption" data-i18n="footer.caption">“End of case file. The ink is still wet.”</p>
-            <p>© {{ now()->year }} {{ $profile['name'] }}. <span data-i18n="footer.built">Built with Laravel and Filament.</span></p>
-            <p class="footer-note" data-i18n="footer.note">Case illustration artwork is original. Project screenshots are not presented where none exist.</p>
+            <p class="footer-caption" data-i18n="footer.caption">End of file. Repositories are linked above.</p>
+            <p>© {{ now()->year }} {{ $profile['name'] }}. <span data-i18n="footer.built">Laravel, Filament, and GitHub Pages.</span></p>
+            <p class="footer-note" data-i18n="footer.note">Case artwork is original. Screenshots appear only when a real one exists.</p>
         </div>
     </div>
 </footer>

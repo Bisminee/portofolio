@@ -4,23 +4,22 @@
     <div class="shell">
         <x-section-head
             number="06"
-            eyebrow="The final chapter"
+            eyebrow="Contact"
             eyebrow-key="contact.eyebrow"
-            title="Open the next case."
+            title="Start a conversation"
             title-key="contact.title"
             id="contact-title"
-            lead="A concise invitation: if the work in these files overlaps with a problem you are solving, start a conversation on GitHub."
+            lead="If the work here overlaps with a problem you are solving, message me on GitHub."
             lead-key="contact.lead"
         />
 
         <div class="contact-panel">
             <div class="contact-copy">
-                <p class="contact-kicker" data-i18n="contact.kicker">Collaboration invitation</p>
-                <h3 data-i18n="contact.heading">Have a system that needs a spine?</h3>
+                <p class="contact-kicker" data-i18n="contact.kicker">Collaboration</p>
+                <h3 data-i18n="contact.heading">Tell me what you are building.</h3>
                 <p class="contact-text" data-i18n="contact.text">
-                    I am interested in mobile interfaces, Laravel systems, and the architecture between them.
-                    Bring a real problem and an honest scope. The fastest way to reach me is a GitHub issue,
-                    discussion, or direct message on the profile below.
+                    I work on Flutter apps, Laravel systems, and the architecture between them.
+                    Send a GitHub issue or message with the problem and scope.
                 </p>
                 <p class="contact-availability">
                     <span class="status-dot" aria-hidden="true"></span>

@@ -7,12 +7,12 @@
     <div class="shell">
         <x-section-head
             number="01"
-            eyebrow="The origin story"
+            eyebrow="About"
             eyebrow-key="about.eyebrow"
-            title="Built in the open."
+            title="About the developer"
             title-key="about.title"
             id="about-title"
-            lead="A developer’s record should survive a second look. This one is assembled from public repositories, commit history, and the documentation that came with them."
+            lead="I build mobile and web software. The projects below come from coursework, team work, and my own experiments; each one links to the code."
             lead-key="about.lead"
         />
 

@@ -305,3 +305,62 @@
         });
     });
 })();
+// Evidence lens for case-file artwork.
+(() => {
+    const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    if (!finePointer.matches || reduceMotion.matches) return;
+
+    const lens = document.createElement("div");
+    lens.className = "detective-lens";
+    lens.setAttribute("aria-hidden", "true");
+    lens.innerHTML = '<span class="detective-lens__label">Inspect</span>';
+    document.body.appendChild(lens);
+
+    const label = lens.querySelector(".detective-lens__label");
+
+    const hide = () => {
+        lens.classList.remove("is-active");
+    };
+
+    const move = (event) => {
+        const art = event.target.closest("[data-lens]");
+        const image = art?.querySelector("img");
+
+        if (!art || !image || !image.currentSrc) {
+            hide();
+            return;
+        }
+
+        const rect = image.getBoundingClientRect();
+
+        if (
+            event.clientX < rect.left ||
+            event.clientX > rect.right ||
+            event.clientY < rect.top ||
+            event.clientY > rect.bottom
+        ) {
+            hide();
+            return;
+        }
+
+        const zoom = 2.15;
+        const size = lens.offsetWidth;
+        const x = -(event.clientX - rect.left) * zoom + size / 2;
+        const y = -(event.clientY - rect.top) * zoom + size / 2;
+
+        lens.style.backgroundImage = `url("${image.currentSrc}")`;
+        lens.style.backgroundSize = `${rect.width * zoom}px ${rect.height * zoom}px`;
+        lens.style.backgroundPosition = `${x}px ${y}px`;
+        lens.style.transform = `translate3d(${event.clientX}px, ${event.clientY}px, 0) translate(-50%, -50%)`;
+        label.textContent = art.dataset.lensLabel || "Inspect";
+        lens.classList.add("is-active");
+    };
+
+    document.addEventListener("pointermove", move, { passive: true });
+    document.addEventListener("pointerdown", move, { passive: true });
+    window.addEventListener("scroll", hide, { passive: true });
+    window.addEventListener("blur", hide);
+    document.addEventListener("pointerleave", hide);
+})();

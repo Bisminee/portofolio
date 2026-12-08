@@ -25,12 +25,12 @@
     <div class="shell">
         <x-section-head
             number="04"
-            eyebrow="Beyond the code"
+            eyebrow="Outside code"
             eyebrow-key="activities.eyebrow"
-            title="Activities & Involvement"
+            title="Activities & involvement"
             title-key="activities.title"
             id="activities-title"
-            lead="Organizational involvement, leadership, community work, competitions, and creative practice — with documentation and honest scope."
+            lead="Organizations, competitions, community work, and creative practice, with links to documentation."
             lead-key="activities.lead"
         />
 
@@ -52,7 +52,7 @@
                         id="activity-{{ $activity->slug }}"
                         aria-labelledby="activity-title-{{ $activity->slug }}"
                     >
-                        <figure class="activity-art">
+                        <figure class="activity-art" data-lens data-lens-label="Exhibit {{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}">
                             <img
                                 src="{{ asset('images/activities/'.$activity->image_path) }}"
                                 alt="{{ $activity->image_alt_en }}"

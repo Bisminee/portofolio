@@ -16,16 +16,16 @@ return [
         'location' => 'Indonesia',
         'github' => 'https://github.com/Bisminee',
         'github_label' => 'github.com/Bisminee',
-        'tagline' => 'I build working software across mobile and web: Flutter interfaces, Laravel back offices, and the data layers that keep both honest.',
-        'microcopy' => 'Public repositories. Real coursework. Team projects labelled as team projects. No invented clients, metrics, or testimonials.',
+        'tagline' => 'I build mobile and web software: Flutter interfaces, Laravel systems, and the data layers that connect them.',
+        'microcopy' => 'Every project links to a public repository. Team work and coursework are marked.',
         'availability' => 'Open to conversations about mobile development, web systems, and full-stack collaboration.',
         'email' => null,
         'portrait' => 'images/hero-portrait.svg',
         'portrait_alt' => 'Original ink illustration of a hooded figure beneath a gothic arch with a raven — not a photograph of the portfolio owner.',
         'intro' => [
-            'My work sits on two surfaces: the phone in someone’s hand and the back office behind it. My public work pairs Flutter interfaces with Laravel systems — routing, state, schema design, admin panels, and the small business rules that keep an application trustworthy.',
-            'Most of what is published here began as coursework or a team build. I treat those origins as part of the record: the repositories show the iteration, including the migrations, refactors, and unfinished epics. Where authorship or results are unclear, the case file says so.',
-            'The current direction is mobile engineering with a stronger architectural spine: clean boundaries, testable use cases, and on-device intelligence that works without a server round-trip. The Flutter architecture lab is the clearest evidence of that direction so far.',
+            'My public work pairs Flutter interfaces with Laravel systems: routing, state, schema design, admin panels, and the rules that keep an application predictable when it grows.',
+            'Most of these projects started as coursework or team builds. I leave that context in. The repositories show migrations, refactors, and unfinished work; where ownership is unclear, the case file says so.',
+            'Right now I am focusing on mobile architecture: clear boundaries, testable use cases, and on-device features that do not need a server round-trip. Flutter Architecture Lab is the clearest example.',
         ],
         'focus' => [
             ['label' => 'Mobile', 'value' => 'Flutter · Dart · Riverpod'],
@@ -58,7 +58,7 @@ return [
         [
             'number' => 'II',
             'title' => 'Frameworks & libraries',
-            'note' => 'Used in application code, not just declared in a manifest.',
+            'note' => 'Used in application code and recorded in project manifests.',
             'skills' => ['Laravel 12', 'Filament 4', 'Livewire', 'Flutter', 'Riverpod', 'go_router', 'pandas', 'scikit-learn', 'NumPy'],
         ],
         [
@@ -104,7 +104,7 @@ return [
         [
             'period' => '2026',
             'title' => 'Applied machine learning',
-            'body' => 'Jupyter notebooks cover preprocessing, classification, and clustering with pandas and scikit-learn — and document the steps rather than just the score.',
+            'body' => 'Jupyter notebooks cover preprocessing, classification, and clustering with pandas and scikit-learn, with each step recorded alongside the score.',
         ],
         [
             'period' => 'Oct 2026',

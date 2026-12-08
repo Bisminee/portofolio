@@ -4,12 +4,12 @@
     <div class="shell">
         <x-section-head
             number="05"
-            eyebrow="The chronicle"
+            eyebrow="Timeline"
             eyebrow-key="journey.eyebrow"
-            title="A public record, in order."
+            title="How the work developed"
             title-key="journey.title"
             id="journey-title"
-            lead="Compiled from repository activity between August 2024 and October 2026. This is a development timeline, not a CV — employment and education are omitted until confirmed."
+            lead="A development timeline from August 2024 to October 2026, assembled from repository activity. Employment and education are omitted until confirmed."
             lead-key="journey.lead"
         />
 

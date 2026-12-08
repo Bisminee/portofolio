@@ -4,12 +4,12 @@
     <div class="shell">
         <x-section-head
             number="03"
-            eyebrow="The arsenal"
+            eyebrow="Stack"
             eyebrow-key="skills.eyebrow"
-            title="Tools with receipts."
+            title="Tools I use"
             title-key="skills.title"
             id="skills-title"
-            lead="Grouped from repository evidence. No proficiency percentages, because a language appearing in one repository does not prove mastery."
+            lead="Grouped by where I have used them. No percentages: a language in one repository does not prove depth."
             lead-key="skills.lead"
         />
 

@@ -22,6 +22,7 @@ npm-debug.log
 yarn-error.log
 /auth.json
 /.fleet
+/.taste-skill
 /.idea
 /.nova
 /.vscode

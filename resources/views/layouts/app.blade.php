@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#101010">
+    <meta name="page-type" content="service">
+    <meta name="site-kind" content="other">
 
     <title>@yield('title', 'Bisma Adhiaksa — Mobile & Web Developer')</title>
     <meta name="description" content="@yield('description', 'Portfolio of Bisma Adhiaksa, a mobile and web developer from Indonesia working with Flutter, Laravel, PHP, Dart and Java. Case files from real repositories, not stock promises.')">
@@ -28,7 +30,7 @@
     <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
     <link rel="preload" href="{{ asset('fonts/anton-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ asset('fonts/lora-400-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.4.0">
+    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.5.0">
 
     <script>
         try {
@@ -74,6 +76,6 @@
             'meta' => config('translations.meta'),
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) !!}
     </script>
-    <script src="{{ asset('js/site.js') }}?v=1.4.0" defer></script>
+    <script src="{{ asset('js/site.js') }}?v=1.5.0" defer></script>
 </body>
 </html>

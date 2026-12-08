@@ -28,8 +28,8 @@ class PortfolioTest extends TestCase
             ->assertOk()
             ->assertSee('Bisma Adhiaksa')
             ->assertSee('Mobile &amp; Web Developer', false)
-            ->assertSee('Five files. No filler.')
-            ->assertSee('Activities &amp; Involvement', false)
+            ->assertSee('Case files')
+            ->assertSee('Activities &amp; involvement', false)
             ->assertSee('Robosarema — Search and Rescue Robotics Team')
             ->assertSee('PL FM — Campus Radio Organization')
             ->assertSee('December 2024 – Present')
@@ -146,6 +146,7 @@ class PortfolioTest extends TestCase
             $this->assertFileExists($root.'/css/portfolio.css');
             $this->assertFileExists($root.'/js/site.js');
             $this->assertFileExists($root.'/images/hero-portrait.svg');
+            $this->assertFileExists($root.'/images/cursor-loupe.png');
             $this->assertFileExists($root.'/images/activities/robosarema-arena.webp');
             $this->assertFileExists($root.'/images/activities/keju-artisan-cheese-pull.webp');
             $this->assertFileExists($root.'/fonts/anton-latin.woff2');
@@ -164,13 +165,13 @@ class PortfolioTest extends TestCase
             );
             $this->assertStringContainsString('POS Tahu Morojoyo', $html);
             $this->assertStringContainsString('Robosarema — Search and Rescue Robotics Team', $html);
-            $this->assertStringContainsString('Activities &amp; Involvement', $html);
+            $this->assertStringContainsString('Activities &amp; involvement', $html);
             $this->assertStringContainsString('December 2024 – Present', $html);
             $this->assertStringContainsString('id="portfolio-translations"', $html);
             $this->assertStringContainsString('data-lang-switch', $html);
             $this->assertStringContainsString('data-i18n="nav.about"', $html);
             $this->assertStringContainsString('Kegiatan', $html);
-            $this->assertStringContainsString('Keterlibatan', $html);
+            $this->assertStringContainsString('keterlibatan', $html);
             $this->assertStringContainsString('Sedang dikerjakan', $html);
             $this->assertStringContainsString('images/activities/robosarema-arena.webp', $html);
             $this->assertStringContainsString('This page has vanished into the fog.', $notFound);

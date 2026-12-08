@@ -3,7 +3,7 @@
     $tickerItems = ['Flutter', 'Laravel', 'PHP', 'Dart', 'Java', 'Python', 'Filament', 'Git'];
 @endphp
 
-<section class="hero" id="top" aria-labelledby="hero-title">
+<section class="hero" id="top" data-enter aria-labelledby="hero-title">
     <div class="hero-halftone" aria-hidden="true"></div>
 
     <div class="shell hero-grid">
@@ -58,10 +58,10 @@
             </p>
         </div>
 
-        <figure class="hero-plate" data-reveal="hero-plate" aria-labelledby="hero-art-caption">
+        <figure class="hero-plate" data-reveal="hero-plate" data-lens data-lens-label="Portrait">
             <span class="plate-stamp" aria-hidden="true">
-                <span data-i18n="hero.stampPublic">PUBLIC</span>
-                <span data-i18n="hero.stampWork">WORK</span>
+                <span data-i18n="hero.stampPublic">CASE</span>
+                <span data-i18n="hero.stampWork">001</span>
             </span>
 
             <div class="plate-frame">
@@ -75,10 +75,7 @@
                 >
             </div>
 
-            <figcaption class="plate-caption" id="hero-art-caption">
-                <span class="caption-label" data-i18n="hero.artLabel">Original illustration</span>
-                <span class="caption-text" data-i18n="hero.artCaption">Not a photograph. Ink, halftone, and a raven.</span>
-            </figcaption>
+
         </figure>
     </div>
 
