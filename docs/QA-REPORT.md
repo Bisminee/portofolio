@@ -136,7 +136,7 @@ Additional manual checks:
 - Skip-to-content link present and focusable.
 - Semantic landmarks: `header`, `nav`, `main`, `section` with accessible names, `footer`.
 - One `h1`; section `h2`s in order; project `h3`s.
-- Project alt text distinguishes original illustrations from the real Flutter Architecture Lab screenshot; activity photos use genuine documentation and bilingual alt text.
+- Project alt text distinguishes original illustrations from the real Sera-Z, Flutter Architecture Lab, Machine Learning, and Java terminal screenshots; activity photos use genuine documentation and bilingual alt text.
 - Keyboard: menu toggle, links, and native `<details>` case files operable; Escape closes the mobile menu.
 - `prefers-reduced-motion` disables the hero entrance, loupe, and ticker, and forces non-animated anchor scrolling. With JavaScript disabled, all content remains visible.
 - Focus-visible outline uses antique gold with a 3 px offset.
