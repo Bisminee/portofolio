@@ -41,8 +41,8 @@ Then pushed to `main`; the Pages workflow completed successfully.
 Live verification:
 
 - `https://bisminee.github.io/portofolio/` — **200**, correct title, CSS and fonts applied.
-- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.11.1` — **200**, `text/css`.
-- `https://bisminee.github.io/portofolio/js/site.js?v=1.11.1` — **200**.
+- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.11.2` — **200**, `text/css`.
+- `https://bisminee.github.io/portofolio/js/site.js?v=1.11.2` — **200**.
 - `https://bisminee.github.io/portofolio/images/activities/robosarema-arena.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/images/activities/keju-artisan-cheese-pull.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/does-not-exist` — **404** with the custom page.
@@ -109,7 +109,7 @@ Tooling: headless Chrome (Puppeteer) at 1440×1000, 820×1100, and 390×844 (2×
 | Editorial layout | Hero fills the first screen; About, Practice, and Timeline use the paper ground; Projects, Outside, and Contact use ink |
 | Case clues and progress | Each project has an opening question; the counter and progress bar update from 0/5 to 5/5 as files are opened |
 | Detective loupe | Fine-pointer cursor is a gold magnifier; hovering case artwork opens a 144 px evidence lens with an `Exhibit` label |
-| Motion | Hero name is written by a nib; a calligraphic signature follows; section heads stay at rest |
+| Motion | Hero name stays static; the calligraphic signature is static; section heads stay at rest |
 
 ### Filament studio smoke test
 

@@ -3799,7 +3799,15 @@ html.motion-ready [data-reveal].is-revealed {
     }
 }
 
-/* Hero signature: the name is written by a nib ----------------------------- */
+/* Calligraphic signature --------------------------------------------------- */
+
+@font-face {
+    font-family: "Great Vibes";
+    src: url("../fonts/great-vibes-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
 
 .hero-line {
     position: relative;
@@ -3808,69 +3816,6 @@ html.motion-ready [data-reveal].is-revealed {
 
 .hero-line__text {
     display: block;
-}
-
-html.motion-ready .hero-line__text {
-    clip-path: inset(0 100% 0 0);
-    animation: hero-write 900ms linear forwards;
-}
-
-html.motion-ready .hero-line:nth-child(2) .hero-line__text {
-    animation-delay: 780ms;
-}
-
-html.motion-ready .hero-line::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 0;
-    z-index: 3;
-    width: 13px;
-    height: 13px;
-    background: var(--gold);
-    clip-path: polygon(0 0, 100% 50%, 0 100%, 28% 50%);
-    opacity: 0;
-    pointer-events: none;
-    transform: translate(-50%, -50%);
-    animation: hero-pen 900ms linear forwards;
-}
-
-html.motion-ready .hero-line:nth-child(2)::after {
-    animation-delay: 780ms;
-}
-
-@keyframes hero-write {
-    to { clip-path: inset(0 0 0 0); }
-}
-
-@keyframes hero-pen {
-    0% { left: 0; opacity: 0; }
-    6% { opacity: 1; }
-    92% { opacity: 1; }
-    100% { left: 100%; opacity: 0; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html.motion-ready .hero-line__text {
-        clip-path: none;
-        animation: none;
-    }
-
-    html.motion-ready .hero-line::after {
-        display: none;
-    }
-}
-html.motion-ready .hero-line::after {
-    width: 18px;
-    height: 18px;
-    box-shadow: 0 0 0 2px rgba(16, 16, 16, 0.55);
-}
-@font-face {
-    font-family: "Great Vibes";
-    src: url("../fonts/great-vibes-latin.woff2") format("woff2");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
 }
 
 .plate-signature {
@@ -3892,51 +3837,4 @@ html.motion-ready .hero-line::after {
 
 .plate-signature__text {
     display: block;
-}
-
-html.motion-ready .plate-signature__text {
-    clip-path: inset(0 100% 0 0);
-    animation: signature-write 1400ms 1750ms linear forwards;
-}
-
-html.motion-ready .plate-signature::after {
-    content: "";
-    position: absolute;
-    top: 46%;
-    left: 0;
-    z-index: 2;
-    width: 14px;
-    height: 14px;
-    background: var(--gold);
-    clip-path: polygon(0 0, 100% 50%, 0 100%, 28% 50%);
-    opacity: 0;
-    pointer-events: none;
-    transform: translate(-50%, -50%);
-    animation: signature-pen 1400ms 1750ms linear forwards;
-}
-
-@keyframes signature-write {
-    to { clip-path: inset(0 0 0 0); }
-}
-
-@keyframes signature-pen {
-    0% { left: 0; opacity: 0; }
-    6% { opacity: 1; }
-    92% { opacity: 1; }
-    100% { left: 100%; opacity: 0; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html.motion-ready .plate-signature__text {
-        clip-path: none;
-        animation: none;
-    }
-
-    html.motion-ready .plate-signature::after {
-        display: none;
-    }
-
-    .plate-signature {
-        transform: none;
-    }
 }
