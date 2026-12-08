@@ -3798,3 +3798,70 @@ html.motion-ready [data-reveal].is-revealed {
         transition: none;
     }
 }
+
+/* Hero signature: the name is written by a nib ----------------------------- */
+
+.hero-line {
+    position: relative;
+    width: max-content;
+}
+
+.hero-line__text {
+    display: block;
+}
+
+html.motion-ready .hero-line__text {
+    clip-path: inset(0 100% 0 0);
+    animation: hero-write 900ms linear forwards;
+}
+
+html.motion-ready .hero-line:nth-child(2) .hero-line__text {
+    animation-delay: 780ms;
+}
+
+html.motion-ready .hero-line::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    z-index: 3;
+    width: 13px;
+    height: 13px;
+    background: var(--gold);
+    clip-path: polygon(0 0, 100% 50%, 0 100%, 28% 50%);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: hero-pen 900ms linear forwards;
+}
+
+html.motion-ready .hero-line:nth-child(2)::after {
+    animation-delay: 780ms;
+}
+
+@keyframes hero-write {
+    to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes hero-pen {
+    0% { left: 0; opacity: 0; }
+    6% { opacity: 1; }
+    92% { opacity: 1; }
+    100% { left: 100%; opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html.motion-ready .hero-line__text {
+        clip-path: none;
+        animation: none;
+    }
+
+    html.motion-ready .hero-line::after {
+        display: none;
+    }
+}
+html.motion-ready .hero-line::after {
+    width: 18px;
+    height: 18px;
+    box-shadow: 0 0 0 2px rgba(16, 16, 16, 0.55);
+}

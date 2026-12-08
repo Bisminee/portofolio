@@ -6,7 +6,7 @@
     <div class="hero-halftone" aria-hidden="true"></div>
 
     <div class="shell hero-grid">
-        <div class="hero-copy" data-reveal="hero">
+        <div class="hero-copy">
             <div class="hero-meta">
                 <span class="meta-rule" aria-hidden="true"></span>
                 <span data-i18n="hero.case">Portfolio / 2026</span>
@@ -17,8 +17,8 @@
             </div>
 
             <h1 class="hero-title" id="hero-title">
-                <span class="hero-line">Bisma</span>
-                <span class="hero-line hero-line--accent">Adhiaksa</span>
+                <span class="hero-line"><span class="hero-line__text">Bisma</span></span>
+                <span class="hero-line hero-line--accent"><span class="hero-line__text">Adhiaksa</span></span>
             </h1>
 
             <div class="hero-role">

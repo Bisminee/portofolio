@@ -41,8 +41,8 @@ Then pushed to `main`; the Pages workflow completed successfully.
 Live verification:
 
 - `https://bisminee.github.io/portofolio/` — **200**, correct title, CSS and fonts applied.
-- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.9.0` — **200**, `text/css`.
-- `https://bisminee.github.io/portofolio/js/site.js?v=1.9.0` — **200**.
+- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.10.0` — **200**, `text/css`.
+- `https://bisminee.github.io/portofolio/js/site.js?v=1.10.0` — **200**.
 - `https://bisminee.github.io/portofolio/images/activities/robosarema-arena.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/images/activities/keju-artisan-cheese-pull.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/does-not-exist` — **404** with the custom page.
