@@ -32,7 +32,7 @@
         @else
             <div class="case-grid">
                 @foreach ($projects as $project)
-                    <article class="case-file {{ $loop->first ? 'is-featured' : '' }}" aria-labelledby="project-{{ $project->slug }}">
+                    <article class="case-file" aria-labelledby="project-{{ $project->slug }}">
                         <figure class="case-art" data-lens data-lens-label="Exhibit {{ $project->case_no }}">
                             <img
                                 src="{{ asset($project->art_path) }}"

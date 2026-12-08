@@ -3019,10 +3019,16 @@ html.motion-ready [data-reveal].is-revealed {
         gap: 1.2rem;
     }
 
-    .case-file:not(.is-featured) {
+    .case-grid {
+        grid-auto-rows: 1fr;
+    }
+
+    .case-file:not(.is-featured),
+    .case-file {
         display: grid;
         grid-template-columns: 240px minmax(0, 1fr);
         min-height: 236px;
+        height: 100%;
     }
 
     .case-file:not(.is-featured) .case-art {
@@ -3130,6 +3136,7 @@ html.motion-ready [data-reveal].is-revealed {
     .activity-card:not(.is-featured) {
         display: flex;
         flex-direction: column;
+        height: auto;
     }
 
     .case-file:not(.is-featured) .case-art,
