@@ -3865,3 +3865,78 @@ html.motion-ready .hero-line::after {
     height: 18px;
     box-shadow: 0 0 0 2px rgba(16, 16, 16, 0.55);
 }
+@font-face {
+    font-family: "Great Vibes";
+    src: url("../fonts/great-vibes-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.plate-signature {
+    position: absolute;
+    display: inline-block;
+    width: max-content;
+    right: 1.35rem;
+    bottom: 1.25rem;
+    z-index: 3;
+    color: var(--gold);
+    font-family: "Great Vibes", "Segoe Script", cursive;
+    font-size: clamp(1.6rem, 2.35vw, 2.3rem);
+    line-height: 1;
+    text-shadow: 0 1px 0 rgba(16, 16, 16, 0.8);
+    transform: rotate(-4deg);
+    transform-origin: right center;
+    pointer-events: none;
+}
+
+.plate-signature__text {
+    display: block;
+}
+
+html.motion-ready .plate-signature__text {
+    clip-path: inset(0 100% 0 0);
+    animation: signature-write 1400ms 1750ms linear forwards;
+}
+
+html.motion-ready .plate-signature::after {
+    content: "";
+    position: absolute;
+    top: 46%;
+    left: 0;
+    z-index: 2;
+    width: 14px;
+    height: 14px;
+    background: var(--gold);
+    clip-path: polygon(0 0, 100% 50%, 0 100%, 28% 50%);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: signature-pen 1400ms 1750ms linear forwards;
+}
+
+@keyframes signature-write {
+    to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes signature-pen {
+    0% { left: 0; opacity: 0; }
+    6% { opacity: 1; }
+    92% { opacity: 1; }
+    100% { left: 100%; opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html.motion-ready .plate-signature__text {
+        clip-path: none;
+        animation: none;
+    }
+
+    html.motion-ready .plate-signature::after {
+        display: none;
+    }
+
+    .plate-signature {
+        transform: none;
+    }
+}

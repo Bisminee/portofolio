@@ -66,9 +66,8 @@
                     height="900"
                     fetchpriority="high"
                 >
+                <span class="plate-signature" aria-hidden="true"><span class="plate-signature__text">Bisma Adhiaksa</span></span>
             </div>
-
-
         </figure>
     </div>
 
