@@ -42,6 +42,10 @@ class ProjectForm
                             ->required()
                             ->maxLength(180)
                             ->columnSpanFull(),
+                        TextInput::make('clue')
+                            ->label('Opening clue / question')
+                            ->maxLength(220)
+                            ->columnSpanFull(),
                         Select::make('ownership')
                             ->required()
                             ->options([

@@ -364,3 +364,27 @@
     window.addEventListener("blur", hide);
     document.addEventListener("pointerleave", hide);
 })();
+
+// Case progress: count opened project files.
+(() => {
+    const root = document.querySelector("[data-case-progress]");
+    if (!root) return;
+
+    const details = [...document.querySelectorAll("[data-case-details]")];
+    const opened = root.querySelector("[data-case-opened]");
+    const bar = root.querySelector("[data-case-progress-bar]");
+    const complete = root.querySelector(".case-progress-complete");
+
+    if (!details.length || !opened || !bar || !complete) return;
+
+    const update = () => {
+        const count = details.filter((item) => item.open).length;
+        opened.textContent = String(count);
+        bar.style.transform = `scaleX(${count / details.length})`;
+        root.classList.toggle("is-complete", count === details.length);
+        complete.hidden = count !== details.length;
+    };
+
+    details.forEach((item) => item.addEventListener("toggle", update));
+    update();
+})();

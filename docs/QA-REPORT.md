@@ -41,8 +41,8 @@ Then pushed to `main`; the Pages workflow completed successfully.
 Live verification:
 
 - `https://bisminee.github.io/portofolio/` — **200**, correct title, CSS and fonts applied.
-- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.8.0` — **200**, `text/css`.
-- `https://bisminee.github.io/portofolio/js/site.js?v=1.8.0` — **200**.
+- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.9.0` — **200**, `text/css`.
+- `https://bisminee.github.io/portofolio/js/site.js?v=1.9.0` — **200**.
 - `https://bisminee.github.io/portofolio/images/activities/robosarema-arena.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/images/activities/keju-artisan-cheese-pull.webp` — **200**, `image/webp`.
 - `https://bisminee.github.io/portofolio/does-not-exist` — **404** with the custom page.
@@ -105,8 +105,9 @@ Tooling: headless Chrome (Puppeteer) at 1440×1000, 820×1100, and 390×844 (2×
 | Activity evidence links | 6/6 point to the shared Drive documentation folder |
 | Activity periods | Robosarema Dec 2024 – Present; competition 18 Sep 2026; Polinema Dec 2025 – Nov 2026 |
 | Featured activity artwork | Stays aligned when details open; no mobile overlap |
-| Case-file index | All five project cards use equal 333 px rows; activities keep one featured log entry plus compact rows |
+| Case-file index | All five closed project cards use equal 400 px rows; only the opened file expands |
 | Editorial layout | Hero fills the first screen; About, Practice, and Timeline use the paper ground; Projects, Outside, and Contact use ink |
+| Case clues and progress | Each project has an opening question; the counter and progress bar update from 0/5 to 5/5 as files are opened |
 | Detective loupe | Fine-pointer cursor is a gold magnifier; hovering case artwork opens a 144 px evidence lens with an `Exhibit` label |
 | Motion | Hero enters once; section heads stay at rest, with no scroll-triggered fades |
 

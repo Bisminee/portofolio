@@ -78,6 +78,9 @@ return [
         'projects.source' => 'Kode sumber',
         'projects.techLabel' => 'Teknologi yang digunakan',
         'projects.read' => 'Detail proyek',
+        'projects.clue' => 'Pertanyaan',
+        'projects.opened' => 'berkas dibuka',
+        'projects.complete' => 'Semua berkas sudah diperiksa. Kasus berikutnya milik Anda.',
         'projects.problem' => 'Masalah',
         'projects.solution' => 'Solusi',
         'projects.repoContents' => 'Apa yang ada di repositori',
@@ -176,6 +179,7 @@ return [
     'projects' => [
         'pos-tahu-morojoyo' => [
             'subtitle' => 'Sistem point-of-sale dan absensi multi-cabang untuk bisnis makanan keluarga',
+            'clue' => 'Kenapa kasir baru bisa membuka kas setelah kamera melihat wajahnya?',
             'summary' => 'Sistem point-of-sale Laravel 12 dengan panel admin Filament, shift kasir, absensi berbasis wajah, stok multi-cabang, dan jalur ekspor Google Sheets.',
             'problem' => 'Bisnis tahu membutuhkan lebih dari mesin kasir. Penjualan, absensi shift, stok cabang, dan laporan pemilik harus saling cocok — dan kasir tidak boleh membuka kas sebelum melakukan check-in.',
             'solution' => 'Aplikasi Laravel yang memisahkan situs publik dari back office operasional. Kasir melakukan autentikasi, clock-in dengan tangkapan wajah, lalu baru bisa mengakses POS. Pemilik mengelola cabang, karyawan, menu, harga, dan stok melalui resource Filament, sementara aturan absensi ditegakkan di lapisan route.',
@@ -203,6 +207,7 @@ return [
 
         'sera-z' => [
             'subtitle' => 'Asisten lemari pakaian Flutter yang membaca pakaian dari sebuah foto',
+            'clue' => 'Apa yang bisa dikenali ponsel tanpa mengirim fotonya ke mana pun?',
             'summary' => 'Proyek Flutter yang dikerjakan lima orang: foto pakaian, kenali jenis dan warnanya, lalu terima rekomendasi outfit. Build Android v1.0.0 sudah terbit, sementara pipeline ML dan integrasi on-device masih dikerjakan di branch dev.',
             'problem' => 'Memilih outfit adalah keputusan kecil dengan banyak konteks tersembunyi: apa yang bersih, apa yang cocok, dan apa jenis pakaiannya. Tim ingin mengubah satu foto menjadi data lemari yang terstruktur.',
             'solution' => 'Klien Flutter dengan struktur feature-first dan pipeline on-device yang sedang dikembangkan: klasifikasi pakaian, modul warna dominan, dan penilai kecocokan. Rilis v1.0.0 menyertakan fondasi aplikasi dan alur kamera; branch dev saat ini menambahkan SQLite dan ekspor klasifikasi YOLO11n, sementara integrasi lainnya dilacak secara terbuka.',
@@ -233,6 +238,7 @@ return [
 
         'flutter-architecture-lab' => [
             'subtitle' => 'Tujuh minggu tugas mobile, ditutup dengan refactor clean architecture',
+            'clue' => 'Apa yang berubah setelah aplikasi catatan dipecah menjadi beberapa lapisan?',
             'summary' => 'Repositori besar untuk pembelajaran Flutter: latihan mingguan, aplikasi notes/announcements/settings, refactor feature-first, unit test dengan repository palsu, dan dokumentasi sebelum/sesudah.',
             'problem' => 'Mengerjakan Flutter satu layar demi satu layar menghasilkan antarmuka yang berfungsi, tetapi sulit dikembangkan. Minggu terakhir menuntut struktur yang tetap bertahan saat fitur dan test bertambah.',
             'solution' => 'Rangkaian tugas Flutter mingguan yang bermuara pada refactor terencana: fitur dikelompokkan per domain, sumber data di balik kontrak repository, use case diuji dengan fake, dan UI dibangun ulang di atas batas baru.',
@@ -257,6 +263,7 @@ return [
 
         'machine-learning-practicals' => [
             'subtitle' => 'Notebook tentang preprocessing, klasifikasi, dan clustering',
+            'clue' => 'Apa yang ditemukan HDBSCAN yang tidak terlihat dari skor akurasi?',
             'summary' => 'Kumpulan notebook Jupyter dari satu semester yang mencakup analisis eksploratif, penskalaan fitur, label encoding, klasifikasi pada dataset Titanic dan Wisconsin breast-cancer, serta clustering pada data Iris dan pelanggan mal.',
             'problem' => 'Kualitas model bergantung pada persiapan datanya. Tugas ini berfokus pada tahap yang sering terlewat: pembersihan, encoding, penskalaan, dan membaca hasil secara jujur.',
             'solution' => 'Notebook mingguan yang memasangkan penjelasan singkat dengan Python yang dapat dijalankan. Setiap praktikum memuat dataset, memeriksa bentuk dan tipe data, menyiapkan fitur, dan menerapkan metode yang sesuai.',
@@ -280,6 +287,7 @@ return [
 
         'java-data-structures' => [
             'subtitle' => 'Linked list, stack, queue, dan sorting yang dibangun dari nol',
+            'clue' => 'Apa yang terjadi pada data saat node di tengah dihapus?',
             'summary' => 'Arsip praktikum Java yang mengimplementasikan struktur data inti secara manual, dilengkapi laporan praktikum dan simulasi layanan akademik berbasis queue.',
             'problem' => 'Menggunakan collection bawaan membuat mekanismenya tersembunyi. Praktikum ini menuntut pemahaman mekanismenya: node, pointer, resizing, dan biaya setiap operasi.',
             'solution' => 'Implementasi ditulis langsung dalam Java, dilengkapi program main untuk demonstrasi dan laporan PDF. Latihan terakhir memodelkan antrean layanan akademik kampus dengan kelas mahasiswa dan layanan terpisah.',

@@ -12,6 +12,7 @@ class Project extends Model
         'case_no',
         'title',
         'subtitle',
+        'clue',
         'ownership',
         'status',
         'year',

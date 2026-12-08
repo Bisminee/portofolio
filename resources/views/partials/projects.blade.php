@@ -30,6 +30,15 @@
                 <p data-i18n="projects.empty">No case files are published yet. Add one in the studio.</p>
             </div>
         @else
+            <div class="case-progress" data-case-progress aria-live="polite">
+                <div class="case-progress-meta">
+                    <span><strong data-case-opened>0</strong> / {{ $projects->count() }}</span>
+                    <span data-i18n="projects.opened">files opened</span>
+                </div>
+                <span class="case-progress-track" aria-hidden="true"><span data-case-progress-bar></span></span>
+                <p class="case-progress-complete" data-i18n="projects.complete" hidden>All files inspected. The next case is yours.</p>
+            </div>
+
             <div class="case-grid">
                 @foreach ($projects as $project)
                     <article class="case-file" aria-labelledby="project-{{ $project->slug }}">
@@ -60,6 +69,12 @@
 
                             <h3 class="case-title" id="project-{{ $project->slug }}">{{ $project->title }}</h3>
                             <p class="case-subtitle" data-project="{{ $project->slug }}" data-project-text="subtitle">{{ $project->subtitle }}</p>
+                            @if ($project->clue)
+                                <p class="case-clue" data-project="{{ $project->slug }}" data-project-text="clue">
+                                    <span class="case-clue-label" data-i18n="projects.clue">Question</span>
+                                    {{ $project->clue }}
+                                </p>
+                            @endif
                             <p class="case-summary" data-project="{{ $project->slug }}" data-project-text="summary">{{ $project->summary }}</p>
 
                             <ul class="tech-tags" aria-label="Technologies used" data-i18n-aria-label="projects.techLabel">
@@ -98,7 +113,7 @@
                                 @endif
                             </div>
 
-                            <details class="case-details">
+                            <details class="case-details" data-case-details>
                                 <summary>
                                     <span data-i18n="projects.read">Project details</span>
                                     <span class="summary-mark" aria-hidden="true">
