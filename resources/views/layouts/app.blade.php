@@ -31,9 +31,10 @@
     <link rel="preload" href="{{ asset('fonts/anton-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ asset('fonts/lora-400-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ asset('fonts/great-vibes-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.11.2">
+    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.11.3">
 
     <script>
+        document.documentElement.classList.add('m-enter');
         try {
             if (localStorage.getItem('portfolio-language') === 'id') {
                 document.documentElement.lang = 'id';
@@ -77,6 +78,6 @@
             'meta' => config('translations.meta'),
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) !!}
     </script>
-    <script src="{{ asset('js/site.js') }}?v=1.11.2" defer></script>
+    <script src="{{ asset('js/site.js') }}?v=1.11.3" defer></script>
 </body>
 </html>

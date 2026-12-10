@@ -1434,7 +1434,6 @@ summary {
     gap: 1rem;
     margin-top: 1.8rem;
     padding-top: 1.1rem;
-    border-top: 1px solid var(--line);
 }
 
 .projects-foot p {
@@ -1551,7 +1550,6 @@ summary {
     align-items: flex-start;
     margin: 1.6rem 0 0;
     padding-top: 1rem;
-    border-top: 1px solid var(--line-soft);
     font-family: var(--font-mono);
     font-size: 0.56rem;
     line-height: 1.7;
@@ -3135,6 +3133,11 @@ html.motion-ready [data-reveal].is-revealed {
 }
 
 @media screen and (max-width: 900px) {
+    .case-details summary,
+    .activity-details summary {
+        min-height: 44px;
+    }
+
     .case-actions .text-link,
     .activity-actions .text-link {
         min-height: 44px;
@@ -3353,7 +3356,6 @@ html.motion-ready [data-reveal].is-revealed {
 
 .section--paper .skill-grid {
     gap: clamp(1.2rem, 3vw, 2.4rem);
-    border-top: 1px solid var(--paper-line);
     padding-top: 1.3rem;
 }
 
@@ -3395,7 +3397,6 @@ html.motion-ready [data-reveal].is-revealed {
 }
 
 .section--paper .skills-footnote {
-    border-top: 1px solid var(--paper-line);
     color: var(--paper-muted);
 }
 
@@ -3428,31 +3429,6 @@ html.motion-ready [data-reveal].is-revealed {
     color: var(--paper-muted);
 }
 
-.timeline::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: calc(var(--rail) / 2);
-    width: 2px;
-    background: var(--paper-red);
-    transform-origin: top;
-    opacity: 0;
-}
-
-@supports (animation-timeline: view()) {
-    .timeline::after {
-        opacity: 1;
-        animation: timeline-draw linear both;
-        animation-timeline: view();
-        animation-range: entry 8% cover 82%;
-    }
-}
-
-@keyframes timeline-draw {
-    from { transform: scaleY(0); }
-    to { transform: scaleY(1); }
-}
 
 /* Navigation and hero ----------------------------------------------------- */
 
@@ -3570,12 +3546,6 @@ html.motion-ready [data-reveal].is-revealed {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .timeline::after {
-        animation: none;
-        opacity: 1;
-        transform: none;
-    }
-
     .hero-plate {
         transition: none;
     }

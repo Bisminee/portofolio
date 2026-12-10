@@ -19,6 +19,7 @@
             <h1 class="hero-title" id="hero-title">
                 <span class="hero-line"><span class="hero-line__text">Bisma</span></span>
                 <span class="hero-line hero-line--accent"><span class="hero-line__text">Adhiaksa</span></span>
+                <span class="sr-only">Mobile and web developer</span>
             </h1>
 
             <div class="hero-role">
