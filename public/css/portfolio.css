@@ -3808,3 +3808,134 @@ html.motion-ready [data-reveal].is-revealed {
 .plate-signature__text {
     display: block;
 }
+
+/* Parts lock into the whole ------------------------------------------------ */
+
+@media screen and (min-width: 901px) {
+    :root {
+        --part-gap: clamp(1.15rem, 1.8vw, 1.6rem);
+    }
+
+    .hero-grid,
+    .about-grid,
+    .section-head {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        column-gap: var(--part-gap);
+    }
+
+    .section-head {
+        row-gap: 1.1rem;
+    }
+
+    .section-kicker {
+        grid-column: 1 / -1;
+    }
+
+    .section-title {
+        grid-column: 1 / span 7;
+    }
+
+    .section-lead {
+        grid-column: 8 / span 5;
+    }
+
+    .hero-copy {
+        grid-column: 1 / span 7;
+    }
+
+    .hero-plate {
+        grid-column: 8 / span 5;
+        justify-self: end;
+    }
+
+    .about-copy {
+        grid-column: 1 / span 7;
+    }
+
+    .about-aside {
+        grid-column: 8 / span 5;
+    }
+
+    .contact-panel {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        column-gap: 0;
+    }
+
+    .contact-copy {
+        grid-column: 1 / span 7;
+    }
+
+    .contact-plate {
+        grid-column: 8 / span 5;
+    }
+
+    .case-file {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        column-gap: 0;
+    }
+
+    .case-art {
+        grid-column: 1 / span 3;
+        height: 100%;
+        max-height: none;
+    }
+
+    .case-art img {
+        max-height: none;
+    }
+
+    .case-content {
+        grid-column: 4 / span 9;
+    }
+
+    .activity-card:not(.is-featured) {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        column-gap: 0;
+    }
+
+    .activity-card:not(.is-featured) .activity-art {
+        grid-column: 1 / span 3;
+    }
+
+    .activity-card:not(.is-featured) .activity-content {
+        grid-column: 4 / span 9;
+    }
+
+    .activity-card.is-featured {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        column-gap: 0;
+    }
+
+    .activity-card.is-featured .activity-art {
+        grid-column: 1 / span 6;
+    }
+
+    .activity-card.is-featured .activity-content {
+        grid-column: 7 / span 6;
+    }
+
+    .timeline-item {
+        grid-template-columns: 2fr 10fr;
+        column-gap: var(--part-gap);
+    }
+
+    .skill-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+@media screen and (min-width: 901px) {
+    .case-file:not(.is-featured) {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        column-gap: 0;
+    }
+
+    .case-file:not(.is-featured) .case-art {
+        grid-column: 1 / span 3;
+        height: 100%;
+        max-height: none;
+    }
+
+    .case-file:not(.is-featured) .case-content {
+        grid-column: 4 / span 9;
+    }
+}
