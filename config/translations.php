@@ -44,7 +44,7 @@ return [
         'hero.note' => 'Setiap proyek tertaut ke repositori publik. Pekerjaan tim dan tugas kuliah ditandai.',
         'hero.artLabel' => 'Ilustrasi orisinal',
         'hero.artCaption' => 'Bukan foto. Tinta, halftone, dan seekor gagak.',
-        'hero.artAlt' => 'Ilustrasi tinta orisinal sosok berjubah di bawah lengkungan gotik dengan gagak — bukan foto pemilik portofolio.',
+        'hero.artAlt' => 'Ilustrasi tinta orisinal sosok berjubah di bawah lengkungan gotik dengan gagak, bukan foto pemilik portofolio.',
         'hero.stampPublic' => 'PORTFOLIO',
         'hero.stampWork' => '2026',
         'hero.turnPage' => 'Karya pilihan',
@@ -181,7 +181,7 @@ return [
             'subtitle' => 'Sistem point-of-sale dan absensi multi-cabang untuk bisnis makanan keluarga',
             'clue' => 'Kenapa kasir baru bisa membuka kas setelah kamera melihat wajahnya?',
             'summary' => 'Sistem point-of-sale Laravel 12 dengan panel admin Filament, shift kasir, absensi berbasis wajah, stok multi-cabang, dan jalur ekspor Google Sheets.',
-            'problem' => 'Bisnis tahu membutuhkan lebih dari mesin kasir. Penjualan, absensi shift, stok cabang, dan laporan pemilik harus saling cocok — dan kasir tidak boleh membuka kas sebelum melakukan check-in.',
+            'problem' => 'Bisnis tahu membutuhkan lebih dari mesin kasir. Penjualan, absensi shift, stok cabang, dan laporan pemilik harus saling cocok, dan kasir tidak boleh membuka kas sebelum melakukan check-in.',
             'solution' => 'Aplikasi Laravel yang memisahkan situs publik dari back office operasional. Kasir melakukan autentikasi, clock-in dengan tangkapan wajah, lalu baru bisa mengakses POS. Pemilik mengelola cabang, karyawan, menu, harga, dan stok melalui resource Filament, sementara aturan absensi ditegakkan di lapisan route.',
             'implementation' => [
                 'Aplikasi Laravel 12 dengan PHP 8.2, Livewire, dan panel administrasi Filament 4.',
@@ -191,12 +191,12 @@ return [
                 'Bagian publik menampilkan halaman beranda, menu, tentang, dan kontak secara terpisah dari panel admin.',
             ],
             'decisions' => [
-                'Menggunakan resource Filament untuk CRUD back office alih-alih membangun setiap halaman admin secara manual — logika domain tetap berada di model, sementara operasi tetap dapat ditelusuri.',
+                'Menggunakan resource Filament untuk CRUD back office alih-alih membangun setiap halaman admin secara manual: logika domain tetap berada di model, sementara operasi tetap dapat ditelusuri.',
                 'Menempatkan syarat absensi di middleware route agar aturan bisnis tidak bisa dilewati dengan membuka URL kasir secara langsung.',
                 'Memodelkan stok sebagai catatan per potong sekaligus riwayat mutasi, sehingga ada jejak audit, bukan hanya penghitung yang bisa berubah.',
             ],
             'challenges' => [
-                'Skema berkembang melalui banyak migrasi tambahan (role, kepemilikan cabang, flag aktif, foreign key shift, foto wajah) — riwayat migrasi mendokumentasikan iterasi tersebut.',
+                'Skema berkembang melalui banyak migrasi tambahan (role, kepemilikan cabang, flag aktif, foreign key shift, foto wajah): riwayat migrasi mendokumentasikan iterasi tersebut.',
             ],
             'results' => [
                 'Repositori berisi aplikasi lengkap, kumpulan migrasi, dan lapisan resource Filament. Tidak ada metrik produksi yang dipublikasikan, karena itu tidak ada klaim di sini.',
@@ -221,7 +221,7 @@ return [
             'decisions' => [
                 'Merencanakan pipeline ML tetap berjalan on-device (TFLite) alih-alih membutuhkan backend untuk setiap inferensi.',
                 'Menggunakan branch dan pull request berbasis fitur alih-alih branch pribadi, dengan kriteria penerimaan ditulis sebelum implementasi.',
-                'Mendokumentasikan pekerjaan yang belum selesai apa adanya — papan tugas publik adalah catatan status, bukan halaman promosi.',
+                'Mendokumentasikan pekerjaan yang belum selesai apa adanya: papan tugas publik adalah catatan status, bukan halaman promosi.',
             ],
             'challenges' => [
                 'APK v1.0.0 adalah rilis fondasi. Klasifikasi, ekstraksi warna, penilaian kecocokan, integrasi on-device, dan QA masih dikerjakan; berkas kasus ini tidak mengklaim alur end-to-end yang selesai atau akurasi model.',
@@ -318,7 +318,7 @@ return [
         [
             'period' => '2024–2025',
             'title' => 'Struktur data, dibangun dari nol',
-            'body' => 'Singly dan doubly linked list, stack, queue, sorting, dan simulasi layanan akademik berbasis queue — ditulis dalam Java dengan laporan praktikum.',
+            'body' => 'Singly dan doubly linked list, stack, queue, sorting, dan simulasi layanan akademik berbasis queue, ditulis dalam Java dengan laporan praktikum.',
         ],
         [
             'period' => '2025',
@@ -338,7 +338,7 @@ return [
         [
             'period' => '2026',
             'title' => 'Machine learning terapan',
-            'body' => 'Notebook Jupyter mencakup preprocessing, klasifikasi, dan clustering dengan pandas dan scikit-learn — serta mendokumentasikan langkahnya, bukan hanya skornya.',
+            'body' => 'Notebook Jupyter mencakup preprocessing, klasifikasi, dan clustering dengan pandas dan scikit-learn, serta mendokumentasikan langkahnya, bukan hanya skornya.',
         ],
         [
             'period' => 'Okt 2026',
@@ -348,9 +348,9 @@ return [
     ],
 
     'meta' => [
-        'homeTitle' => 'Bisma Adhiaksa — Pengembang Mobile & Web',
+        'homeTitle' => 'Bisma Adhiaksa | Pengembang Mobile & Web',
         'homeDescription' => 'Portofolio Bisma Adhiaksa, pengembang mobile dan web dari Indonesia yang bekerja dengan Flutter, Laravel, PHP, Dart, dan Java. Berkas kasus dari repositori nyata, bukan janji kosong.',
-        'errorTitle' => 'Halaman tidak ditemukan — Bisma Adhiaksa',
+        'errorTitle' => 'Halaman tidak ditemukan | Bisma Adhiaksa',
         'errorDescription' => 'Halaman yang diminta tidak ditemukan.',
     ],
 ];

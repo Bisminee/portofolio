@@ -18,7 +18,7 @@ class AdminUserSeeder extends Seeder
         $password = env('ADMIN_PASSWORD');
 
         if (! $email || ! $password) {
-            $this->command?->warn('ADMIN_EMAIL / ADMIN_PASSWORD not set — skipping studio user.');
+            $this->command?->warn('ADMIN_EMAIL / ADMIN_PASSWORD not set; skipping studio user.');
 
             return;
         }

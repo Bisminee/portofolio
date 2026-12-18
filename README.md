@@ -1,12 +1,12 @@
-# Bisma Adhiaksa — Portfolio
+# Bisma Adhiaksa Portfolio
 
-A dark-fantasy graphic-novel portfolio built with **Laravel 12** and **Filament 4**. The public site is a single-page Blade view; case files and activities are managed in a private Filament studio at `/studio`.
+A printed-dossier developer portfolio built with **Laravel 12** and **Filament 4**. The public site is a single-page Blade view; case files and activities are managed in a private Filament studio at `/studio`.
 
-**Live site:** <https://bisminee.github.io/portofolio/> — a free static snapshot deployed via GitHub Pages. The Filament studio runs locally; see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+**Live site:** <https://bisminee.github.io/portofolio/>, a free static snapshot deployed via GitHub Pages. The Filament studio runs locally; see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 The content is based on the public GitHub profile [github.com/Bisminee](https://github.com/Bisminee) and its repositories, reviewed in October 2026. Team projects are labelled as team projects, coursework as coursework, and no metrics or testimonials are invented.
 
-The interface includes a persistent **EN / ID** switcher (localStorage), a seamless skills marquee, a magnifier cursor, evidence-lens hover on case artwork, and a calligraphic hero signature, a compact case-file index with per-project clue questions and an opened-file counter, reduced-motion support, an activities and involvement section, and a timeline whose dates sit on the centre axis. Indonesian copy is centralized in `config/translations.php`; activity prose is bilingual in the database.
+The interface includes a persistent **EN / ID** switcher (localStorage), an evidence lens on case artwork and the portrait, a static calligraphic hero signature, a compact case-file index with per-project clue questions and an opened-file counter, reduced-motion support, an activities and involvement section, and a rail timeline. Indonesian copy is centralized in `config/translations.php`; activity prose is bilingual in the database.
 
 ## Stack
 
@@ -86,14 +86,14 @@ Static copy lives in `config/site.php`. Update the profile name, email, location
 ## Tests and quality checks
 
 ```bash
-php artisan test                  # 12 tests, 83 assertions
+php artisan test                  # 14 tests, 157 assertions
 vendor/bin/pint --test            # code style
 composer audit                    # dependency advisories
 php artisan optimize              # production caches
 php artisan optimize:clear
 ```
 
-Feature tests cover the public page, seeded projects, the activities section and order, activity dates/ongoing status, permission filtering, bilingual content, unpublished projects and activities, the 404 page, the static export (including activity images and translation data), studio authentication, and studio access.
+Feature tests cover the public page, seeded projects, featured project layout, intrinsic image dimensions, absent em dashes, the activities section and order, activity dates/ongoing status, permission filtering, bilingual content, unpublished projects and activities, the 404 page, the static export (including activity images and translation data), studio authentication, and studio access.
 
 Static checks and browser checks performed during the build are listed in [docs/QA-REPORT.md](docs/QA-REPORT.md).
 
@@ -118,6 +118,7 @@ public/
   images/                      Original illustrations, activity photos, OG image, favicon
   images/activities/           Optimised activity documentation (WebP)
   fonts/                       Self-hosted WOFF2 files
+DESIGN.md                      Checked-in visual direction and accepted decisions
 site/                          Committed static export for GitHub Pages
 docs/                          Audit, organization research, assets, deployment, QA report
 Dockerfile                     Optional self-hosted/paid Docker deployment

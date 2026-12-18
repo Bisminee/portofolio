@@ -71,7 +71,8 @@ class ProjectForm
                             ->numeric()
                             ->default(0),
                         Toggle::make('featured')
-                            ->label('Feature this case file'),
+                            ->label('Feature this case file')
+                            ->helperText('Featured files keep the wider artwork plate and larger title in the public index.'),
                         Toggle::make('published')
                             ->default(true),
                     ])

@@ -27,7 +27,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('studio')
             ->path('studio')
             ->login()
-            ->brandName('Bisma — Studio')
+            ->brandName('Bisma Studio')
             ->favicon(asset('favicon.svg'))
             ->colors([
                 'primary' => Color::hex('#B99A63'),

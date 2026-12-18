@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
-  <title id="title">Java Data Structures Lab — case-file illustration</title>
+  <title id="title">Java Data Structures Lab: case-file illustration</title>
   <desc id="desc">An ink schematic of linked-list nodes, a stack of blocks, and a queue.</desc>
   <defs>
     <pattern id="halftone" width="7" height="7" patternUnits="userSpaceOnUse">

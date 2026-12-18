@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
-  <title id="title">Machine Learning Practicals — case-file illustration</title>
+  <title id="title">Machine Learning Practicals: case-file illustration</title>
   <desc id="desc">An ink illustration of a scatter plot, a confusion matrix, and a notebook page.</desc>
   <defs>
     <pattern id="halftone" width="7" height="7" patternUnits="userSpaceOnUse">

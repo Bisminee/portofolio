@@ -45,6 +45,7 @@
                         $related = $activity->related_slug
                             ? $activities->firstWhere('slug', $activity->related_slug)
                             : null;
+                        $mainImageSize = \App\Support\ImageSize::for('images/activities/'.$activity->image_path);
                     @endphp
 
                     <article
@@ -58,6 +59,8 @@
                                 alt="{{ $activity->image_alt_en }}"
                                 data-activity="{{ $activity->slug }}"
                                 data-activity-alt
+                                width="{{ $mainImageSize['width'] }}"
+                                height="{{ $mainImageSize['height'] }}"
                                 loading="{{ $loop->first ? 'eager' : 'lazy' }}"
                                 decoding="async"
                             >
@@ -136,6 +139,8 @@
                                                 alt="{{ $activity->image_alt_en }}"
                                                 data-activity="{{ $activity->slug }}"
                                                 data-activity-alt
+                                                width="{{ $mainImageSize['width'] }}"
+                                                height="{{ $mainImageSize['height'] }}"
                                                 loading="lazy"
                                                 decoding="async"
                                             >
@@ -188,11 +193,14 @@
                                         @if (! empty($activity->gallery))
                                             <div class="activity-gallery">
                                                 @foreach ($activity->gallery as $image)
+                                                    @php($galleryImageSize = \App\Support\ImageSize::for('images/activities/'.$image))
                                                     <img
                                                         src="{{ asset('images/activities/'.$image) }}"
                                                         alt="{{ $activity->image_alt_en }}"
                                                         data-activity="{{ $activity->slug }}"
                                                         data-activity-alt
+                                                        width="{{ $galleryImageSize['width'] }}"
+                                                        height="{{ $galleryImageSize['height'] }}"
                                                         loading="lazy"
                                                         decoding="async"
                                                     >

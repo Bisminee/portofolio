@@ -23,13 +23,13 @@ All activity images use genuine documentation from the supplied Google Drive fol
 | Activity | Main image | Additional image | Source file(s) |
 | --- | --- | --- | --- |
 | Robosarema | `robosarema-logo.webp` | `robosarema-arena.webp`; `robosarema-work.webp` | User-supplied official Robosarema logo (2000 × 666 PNG); `Lomba Robot.JPG`, `Lomba Robot_Foto Sendiri.JPG` |
-| PL FM — Manager Off Air | `plfm-logo.webp` | `plfm-off-air-meeting.webp`; `plfm-off-air-meeting-2.webp` | Official PL FM Facebook page logo; `Rapat Koordinasi1.jpg`, `Rapat Koordinasi2.jpg` |
-| ROBOTIC UNLIMITED 2026 | `unlimited-2026-team.webp` | — | `Lomba Robot_Foto Tim.JPG` |
+| PL FM, Manager Off Air | `plfm-logo.webp` | `plfm-off-air-meeting.webp`; `plfm-off-air-meeting-2.webp` | Official PL FM Facebook page logo; `Rapat Koordinasi1.jpg`, `Rapat Koordinasi2.jpg` |
+| ROBOTIC UNLIMITED 2026 | `unlimited-2026-team.webp` | None | `Lomba Robot_Foto Tim.JPG` |
 | Polinema Mengajar | `polinema-logo.webp` | `polinema-mengajar-wellness.webp`; `polinema-mengajar-oday.webp` | Official Polinema Mengajar YouTube channel logo; `Hasil Edit_Poljar2.png`, `Hasil Edit_Poljar3.png` |
-| PL FM — Creative Media | `plfm-logo.webp` | `plfm-creative-mday.webp`; `plfm-creative-waisak.webp` | Official PL FM Facebook page logo; `hasil_edit_creativemedia.png`, `hasil_edit_creativemedia2.png` |
+| PL FM, Creative Media | `plfm-logo.webp` | `plfm-creative-mday.webp`; `plfm-creative-waisak.webp` | Official PL FM Facebook page logo; `hasil_edit_creativemedia.png`, `hasil_edit_creativemedia2.png` |
 | Kangdjoe / Keju Artisan | `keju-artisan-cheese-pull.webp` | `keju-artisan-halloumi.webp` | `Hasil_Foto3.jpg`; `Hasil_Foto2.jpg` |
 
-Source folder: [Data Portofolio — Google Drive](https://drive.google.com/drive/folders/1n2fDB7SzVXx_C0fcIGOA8__Puf13-U7U?usp=sharing).
+Source folder: [Data Portofolio Google Drive](https://drive.google.com/drive/folders/1n2fDB7SzVXx_C0fcIGOA8__Puf13-U7U?usp=sharing).
 
 ### Not published
 

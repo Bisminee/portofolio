@@ -1,0 +1,118 @@
+# Design direction: printed dossier
+
+Reading this as: personal developer portfolio for recruiters, collaborators, and peers, in a printed dossier and working-notes style, dial **ENERGY 2 / RHYTHM 2 / MOTION 2**.
+
+This is the checked-in style direction for the public portfolio and the local Filament studio. The page should feel edited by a person who keeps case files, not assembled from a component kit.
+
+## Identity
+
+The page alternates two surfaces:
+
+- **Ink chapters:** hero, projects, activities, contact, and footer sit on near-black with bone text.
+- **Paper chapters:** About, Practice, and Timeline sit on bone paper with paper ink.
+
+Repeated motifs are thin antique-gold rules, halftone dots, red editorial marks, numbered sections (01 to 06), file labels, and evidence notes. Each device must carry hierarchy or orientation. Do not add decorative badges, pill clusters, fake terminals, stat rows, testimonials, or generic icons.
+
+Copy states what the repositories and documents show. Ownership is explicit (`Team project`, `Coursework`, `Personal project`). Never invent metrics, rankings, clients, testimonials, or results.
+
+## Palette
+
+| Role | Token | Value | Use |
+| --- | --- | --- | --- |
+| Core: Ink | `--ink`, `--charcoal`, `--ink-soft` | `#101010`, `#242323`, `#171616` | Dark chapters, cards, footer, dark labels |
+| Core: Paper | `--paper`, `--paper-deep`, `--paper-ink`, `--paper-muted` | `#e8dfcc`, `#ded2b8`, `#181613`, `#5d5547` | Paper chapters, paper text, paper annotations |
+| Core: Antique gold | `--gold` | `#b99a63` | Rules, labels, focus outline, active language state |
+| Accent: Blood red | `--blood`, `--blood-bright`, `--paper-red` | `#9f252d`, `#c03540`, `#8d292d` | Team tags, clue rule, bullet rules, editorial emphasis |
+| Text neutral | `--bone`, `--bone-dim`, `--muted` | `#f0e6d2`, `#d8cbb2`, `#a99e8b` | Body and metadata text on ink |
+
+Text rules:
+
+- Never place gold small text on paper; use `--paper-red`, `--paper-ink`, or `--paper-muted` there.
+- Contrast must stay at WCAG AA or better. Verified pairs:
+  - `#5d5547` on `#e8dfcc`: 5.55:1
+  - `#181613` on `#e8dfcc`: 13.64:1
+  - `#a99e8b` on `#101010`: 7.20:1
+  - `#b99a63` on `#101010`: 7.13:1
+  - `#f0e6d2` on `#9f252d`: 6.11:1
+- The palette is fixed. Do not introduce a fifth hue, neon accents, or decorative blue/purple gradients. Body radial washes and paper gradients exist only as subtle ink and paper shading.
+
+## Typography
+
+- **Lora** is the editorial voice: section, case, activity, contact, and timeline headings, plus body copy. Its serif forms carry the printed-dossier character and long-form readability.
+- **Anton** is a marker voice, not the section-heading font: monogram, brand name, footer mark, large profile facts, and the 404 numeral.
+- **JetBrains Mono** carries metadata, labels, counts, tags, and technical annotations. Keep mono text short; do not set long prose in it.
+- **Great Vibes** appears once, as the static signature inside the hero portrait.
+- **Cinzel** is reserved for the gothic accent label in the intentionally blank legacy panel.
+
+The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or letter-by-letter animation. The calligraphic signature also stays static.
+
+## Layout and parts grid
+
+- Shell width is `--shell: 1280px` with `--gutter: clamp(1.25rem, 4vw, 3.25rem)`.
+- From `901px` up, every section locks into the same 12-column grid with `--part-gap: clamp(1.15rem, 1.8vw, 1.6rem)`.
+- Shared splits:
+  - Section head: title 7 columns, lead 5 columns.
+  - Hero, About, Contact: 7 / 5.
+  - Featured project: artwork 3 columns, content 9 columns.
+  - Supporting project: artwork 2 columns, content 10 columns.
+  - Featured activity: artwork 6 columns, content 6 columns.
+  - Compact activity: artwork 3 columns, content 9 columns.
+  - Practice: four equal columns.
+  - Timeline: period 2 columns, body 10 columns.
+- Below `901px`, sections stack into one column, with no horizontal overflow down to `320px`.
+- Every touch control outside running prose has at least a 44 x 44 px hit area and clear spacing from adjacent controls.
+- Paper sections and ink sections alternate as chapters; spacing between sections is structural, not leftover margin.
+
+## Project and activity rules
+
+- Closed project cards keep a 400 px minimum row height on desktop so the index scans evenly. Opening one card expands only that card and hides its artwork; details use the full card width. This equal closed height is an explicit owner requirement.
+- **Hierarchy reason (R-14):** `featured` projects (currently POS Tahu Morojoyo and Sera-Z) keep the broader 3/9 artwork plate, larger title, and roomier padding because they are the flagship system and the active-release case. Supporting coursework files use the compact 2/10 plate, smaller title, and tighter padding. Closed height stays equal, while composition, proportion, and visual weight follow content hierarchy.
+- Project thumbnails are original illustrations only. Real application captures appear inside the expanded project details.
+- Activity photos and logos are never cropped; use `object-fit: contain` and preserve the full image inside its frame. Activity galleries stay inside expanded details.
+- Do not add `Organization Logo` text or any activity-card overlay label.
+- Keep the six activities in this order: Robosarema; Steering Committee: Manager Off Air; ROBOTIC UNLIMITED 2026; Polinema Mengajar; Staff Creative Media, PL FM; Product Marketing Team, Kangdjoe (now Keju Artisan). Manager Off Air and Staff Creative Media are separate PL FM records, and Robosarema remains type `community`.
+- POS remains **POS Tahu Morojoyo**. Do not rename it to SmartMed.
+
+## Surface and depth
+
+- Plates are sharp rectangles. Border radius stays at `0` except for the circular evidence lens.
+- Shadows are offset print shadows (`--shadow-ink` and hover offsets), used on cards and contact panels to separate them from the page. Do not add soft floating shadows or glows.
+- Blur is limited to the sticky header backdrop. Do not add glass cards, glass modals, or blurred panels.
+- Paper texture, halftone dots, and fine rules exist to support the printed-dossier motif. They are identity, not filler decoration.
+
+## Motion
+
+MOTION 2 is deliberate and inspection-led:
+
+- One-time ink reveal for section headings and the hero plate through `IntersectionObserver`.
+- Evidence lens on fine pointers, showing a magnified crop of case artwork or the portrait.
+- Short hover and focus feedback: offset shadow, title color, artwork scale on project cards (never on activity photos or logos), underline shifts.
+- Details reveal and gallery entrance transforms (220 to 280 ms), progress bar fill, and the native language switch.
+- No auto-playing ticker, no infinite loop, no scroll-jacking, no parallax, and no animation that writes the hero name or signature.
+- Under `prefers-reduced-motion: reduce`, non-essential motion stops and the lens is not created. The mobile menu opens from its trigger and closes with Escape, returning focus to the trigger.
+
+## Theme
+
+The ink/paper alternation is the narrative structure, not an optional skin. The public site therefore ships one fixed editorial theme and no light/dark toggle. A global toggle would collapse the chapter contrast that defines the dossier. If a theme switch is ever added, both modes must be fully implemented and verified.
+
+## Content sourcing
+
+- Only verified profile, project, and activity facts are published; unsupported metrics, rankings, testimonials, and organization claims stay out.
+- English copy lives in Blade and seeders; Indonesian interface and prose translations live in `config/translations.php` and the bilingual activity fields.
+- The static export in `site/` is generated with `php artisan portfolio:export` and kept in sync with the source.
+
+## One-line reasons (R-31)
+
+| Decision | Reason |
+| --- | --- |
+| Ink and paper chapters | Turns the portfolio into a readable dossier with clear section rhythm. |
+| Bone, ink, gold, and blood red | Four fixed roles fit the printed case-file identity and pass AA contrast. |
+| Lora for headlines and body | A serif editorial voice reads as authored case notes, not a SaaS template. |
+| Anton for numerals and marks | Condensed display type gives counters and file marks a stamped, physical presence. |
+| 12-column parts grid | Different section compositions still align to one visible underlying system. |
+| Equal closed project height with featured/supporting splits | Satisfies the owner's 400 px index requirement while giving flagship work more visual weight. |
+| Original project illustrations, real captures in details | Keeps thumbnails authored and prevents illustrations from posing as screenshots. |
+| `object-fit: contain` for activity images | Preserves logos, group photos, and portraits without cropping people or marks. |
+| Offset shadows and sharp corners | Suggests stacked paper and print plates instead of floating UI cards. |
+| Short inspection-led motion | Motion supports reading evidence and never competes with the content. |
+| Fixed ink/paper theme | The chapter alternation is the identity; a single global theme would flatten it. |

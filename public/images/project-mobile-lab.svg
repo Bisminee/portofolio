@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
-  <title id="title">Flutter Architecture Lab — case-file illustration</title>
+  <title id="title">Flutter Architecture Lab: case-file illustration</title>
   <desc id="desc">An ink illustration of layered architecture panels, a phone, and a test flask.</desc>
   <defs>
     <pattern id="halftone" width="7" height="7" patternUnits="userSpaceOnUse">

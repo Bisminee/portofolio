@@ -21,7 +21,7 @@ return [
         'availability' => 'Open to conversations about mobile development, web systems, and full-stack collaboration.',
         'email' => null,
         'portrait' => 'images/hero-portrait.svg',
-        'portrait_alt' => 'Original ink illustration of a hooded figure beneath a gothic arch with a raven — not a photograph of the portfolio owner.',
+        'portrait_alt' => 'Original ink illustration of a hooded figure beneath a gothic arch with a raven, not a photograph of the portfolio owner.',
         'intro' => [
             'My public work pairs Flutter interfaces with Laravel systems: routing, state, schema design, admin panels, and the rules that keep an application predictable when it grows.',
             'Most of these projects started as coursework or team builds. I leave that context in. The repositories show migrations, refactors, and unfinished work; where ownership is unclear, the case file says so.',
@@ -84,7 +84,7 @@ return [
         [
             'period' => '2024–2025',
             'title' => 'Data structures, by hand',
-            'body' => 'Singly and doubly linked lists, stacks, queues, sorting, and a queue-based academic service simulation — implemented in Java with lab reports.',
+            'body' => 'Singly and doubly linked lists, stacks, queues, sorting, and a queue-based academic service simulation, implemented in Java with lab reports.',
         ],
         [
             'period' => '2025',

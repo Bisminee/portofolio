@@ -1,4 +1,4 @@
-# GitHub audit — verified inventory
+# GitHub audit: verified inventory
 
 A review of the public GitHub profile [@Bisminee](https://github.com/Bisminee), performed on 30 October 2026 via the GitHub REST API and raw repository files.
 
@@ -29,18 +29,18 @@ All 28 public repositories at the time of review. “Role” is an inference fro
 | 1 | `244107020216-mobile-course` | Dart | 2026-10-20 | Solo coursework; 7-week Flutter progression | Case 03 |
 | 2 | `PBL-Mobile-Kelompok2-Semester5` | Dart | 2026-11-02 | Team project (Kelompok 2, five contributors); v1.0.0 release; `dev` branch work in progress | Case 02 |
 | 3 | `Pembelajaran-Mesin-2026` | Jupyter Notebook | 2026-10-13 | Solo coursework; 6 practical folders | Case 04 |
-| 4 | `Bisma-jobsheet2` | Jupyter Notebook | 2026-08-27 | Early notebook; description “Repository Pertama” | No — too thin |
+| 4 | `Bisma-jobsheet2` | Jupyter Notebook | 2026-08-27 | Early notebook; description “Repository Pertama” | No, too thin |
 | 5 | `android_to_oled` | C++ (Flutter platform) | 2026-07-24 | Small Flutter experiment; starter README | No |
-| 6 | `PWL` | PHP | 2026-06-24 | Web-programming coursework; Laravel exercise folders, vendored dependencies | No — duplicate POS learning |
+| 6 | `PWL` | PHP | 2026-06-24 | Web-programming coursework; Laravel exercise folders, vendored dependencies | No, duplicate POS learning |
 | 7 | `POS_Tahu_Morojoyo` | Blade | 2026-06-09 | Team project; Laravel 12 + Filament 4 + Livewire; 30+ migrations | Case 01 |
-| 8 | `PWL_POS` | PHP | 2026-03-03 | Coursework POS schema; Laravel; vendored dependencies committed | No — earlier variant |
+| 8 | `PWL_POS` | PHP | 2026-03-03 | Coursework POS schema; Laravel; vendored dependencies committed | No, earlier variant |
 | 9 | `POS` | PHP | 2026-03-02 | Laravel POS skeleton/schema exercise | No |
 | 10 | `PWL_2024` | PHP | 2026-02-24 | Web-programming coursework | No |
 | 11 | `PBO_Kuis2` | Java | 2025-12-14 | Object-oriented programming quiz | No |
-| 12 | `DesainPemrogramanWeb` | HTML | 2025-11-03 | HTML/CSS/JS jobsheets | No — exercises |
+| 12 | `DesainPemrogramanWeb` | HTML | 2025-11-03 | HTML/CSS/JS jobsheets | No, exercises |
 | 13 | `PRAKTIKUM-ASD` | Java | 2025-06-13 | Solo data-structures lab; linked lists, stacks, queues, sorting | Case 05 |
 | 14 | `Case_Method2` | Java | 2025-06-11 | Small Java case-method exercise | No |
-| 15 | `GamingBgtGwehj` | — | 2025-05-08 | Empty repository | No |
+| 15 | `GamingBgtGwehj` | None | 2025-05-08 | Empty repository | No |
 | 16 | `CaseMethod1` | Java | 2025-04-20 | Small Java case-method exercise | No |
 | 17 | `spaze-shooter_Bisma` | C# | 2025-03-09 | Fork, not original work | No |
 | 18 | `daspro-jobsheet12` | Java | 2024-11-30 | Java fundamentals coursework | No |
@@ -59,11 +59,11 @@ All 28 public repositories at the time of review. “Role” is an inference fro
 
 Five case files were chosen for technical depth, relevance, completeness, documentation, and evidence of implementation:
 
-1. **POS Tahu Morojoyo** — largest application, real domain model, Filament admin, authentication, attendance middleware, Google Sheets integration. Team repository.
-2. **Sera-Z** — published v1.0.0 Android release; Flutter, Riverpod, go_router, camera; contribution traceable to the `feat/app-foundation` branch and PR #4. The five-person team's `dev` branch has newer SQLite/YOLO11n work still in progress.
-3. **Flutter Architecture Lab** — the clearest evidence of architectural growth: a feature-first refactor, unit tests with fake repositories, Firebase wiring, and before/after documentation.
-4. **Machine Learning Practicals** — consistent, reproducible notebooks covering preprocessing, classification, and clustering.
-5. **Java Data Structures Lab** — foundations implemented by hand, with lab reports and a queue-based simulation.
+1. **POS Tahu Morojoyo**: largest application, real domain model, Filament admin, authentication, attendance middleware, Google Sheets integration. Team repository.
+2. **Sera-Z**: published v1.0.0 Android release; Flutter, Riverpod, go_router, camera; contribution traceable to the `feat/app-foundation` branch and PR #4. The five-person team's `dev` branch has newer SQLite/YOLO11n work still in progress.
+3. **Flutter Architecture Lab**: the clearest evidence of architectural growth: a feature-first refactor, unit tests with fake repositories, Firebase wiring, and before/after documentation.
+4. **Machine Learning Practicals**: consistent, reproducible notebooks covering preprocessing, classification, and clustering.
+5. **Java Data Structures Lab**: foundations implemented by hand, with lab reports and a queue-based simulation.
 
 ## Excluded and why
 

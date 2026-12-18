@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Bisma Adhiaksa — portfolio stylesheet
-   Dark-fantasy graphic novel: ink, halftone, bone paper, blood red, gold.
+   Bisma Adhiaksa portfolio stylesheet
+   Printed dossier: ink, halftone, bone paper, blood red, gold.
    ========================================================================== */
 
 @font-face {
@@ -145,6 +145,9 @@ summary {
     top: 0.75rem;
     left: 0.75rem;
     z-index: 300;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     padding: 0.7rem 1rem;
     background: var(--bone);
     color: var(--ink);
@@ -257,6 +260,7 @@ summary {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
+    min-height: 44px;
     padding: 0.35rem 0;
     font-family: var(--font-mono);
     font-size: 0.64rem;
@@ -326,8 +330,12 @@ summary {
 }
 
 .lang-btn {
-    min-width: 28px;
-    padding: 0.28rem 0.38rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.35rem 0.5rem;
     border: 0;
     background: transparent;
     color: var(--muted);
@@ -1072,9 +1080,7 @@ summary {
 }
 
 .case-file.is-featured {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+    border-color: rgba(185, 154, 99, 0.45);
 }
 
 .case-art {
@@ -1084,16 +1090,6 @@ summary {
     aspect-ratio: 4 / 3;
     background: var(--bone);
     border-bottom: 1px solid var(--line);
-}
-
-.case-file.is-featured .case-art {
-    position: sticky;
-    top: 92px;
-    align-self: start;
-    aspect-ratio: 4 / 3;
-    min-height: 0;
-    border-right: 1px solid var(--line);
-    border-bottom: 0;
 }
 
 .case-art img {
@@ -1218,10 +1214,6 @@ summary {
     line-height: 0.95;
     letter-spacing: 0.005em;
     text-transform: uppercase;
-}
-
-.case-file.is-featured .case-title {
-    font-size: clamp(2.2rem, 4vw, 3.3rem);
 }
 
 .case-subtitle {
@@ -1396,10 +1388,13 @@ summary {
 }
 
 .case-list li::before {
-    content: "—";
+    content: "";
     position: absolute;
+    top: 0.86em;
     left: 0;
-    color: var(--blood-bright);
+    width: 0.62rem;
+    height: 1px;
+    background: var(--blood-bright);
 }
 
 .evidence-note {
@@ -1917,10 +1912,13 @@ summary {
 
 .activity-highlights li::before,
 .activity-highlight-list li::before {
-    content: "—";
+    content: "";
     position: absolute;
+    top: 0.86em;
     left: 0;
-    color: var(--blood-bright);
+    width: 0.62rem;
+    height: 1px;
+    background: var(--blood-bright);
 }
 
 .activity-actions {
@@ -2343,11 +2341,18 @@ summary {
 .footer-nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.55rem 1.1rem;
-    padding-top: 0.4rem;
+    gap: 0.25rem 0.4rem;
+    margin-left: -0.55rem;
+    padding-top: 0.15rem;
 }
 
 .footer-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.45rem 0.55rem;
     font-family: var(--font-mono);
     font-size: 0.57rem;
     letter-spacing: 0.1em;
@@ -2498,7 +2503,7 @@ summary {
     .nav-list {
         flex-direction: column;
         align-items: stretch;
-        gap: 0;
+        gap: 0.3rem;
     }
 
     .nav-list li {
@@ -2561,19 +2566,6 @@ summary {
         grid-column: 1 / -1;
     }
 
-    .case-file.is-featured {
-        grid-template-columns: 1fr;
-    }
-
-    .case-file.is-featured .case-art {
-        position: relative;
-        top: auto;
-        aspect-ratio: 4 / 3;
-        min-height: 0;
-        border-right: 0;
-        border-bottom: 1px solid var(--line);
-    }
-
     .activity-card.is-featured {
         grid-template-columns: 1fr;
     }
@@ -2619,10 +2611,6 @@ summary {
 
     .case-grid {
         grid-template-columns: 1fr;
-    }
-
-    .case-file.is-featured {
-        grid-column: 1;
     }
 
     .activity-grid {
@@ -2815,10 +2803,6 @@ summary {
 
     .case-title {
         font-size: 1.7rem;
-    }
-
-    .case-file.is-featured .case-title {
-        font-size: 1.95rem;
     }
 }
 
@@ -3144,14 +3128,25 @@ html.motion-ready [data-reveal].is-revealed {
         padding-top: 0.5rem;
     }
 
-    .case-file:not(.is-featured),
+    .scroll-cue,
+    .projects-foot .text-link {
+        min-height: 44px;
+    }
+
+    .activity-related a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .case-file,
     .activity-card:not(.is-featured) {
         display: flex;
         flex-direction: column;
         height: auto;
     }
 
-    .case-file:not(.is-featured) .case-art,
+    .case-file .case-art,
     .activity-card:not(.is-featured) .activity-art {
         width: 100%;
         height: auto;
@@ -3161,12 +3156,16 @@ html.motion-ready [data-reveal].is-revealed {
         border-bottom: 1px solid var(--line);
     }
 
-    .case-file:not(.is-featured) .case-title {
+    .case-file .case-title {
         font-size: clamp(1.85rem, 5vw, 2.55rem);
     }
 
-    .case-file:not(.is-featured) .case-subtitle,
-    .case-file:not(.is-featured) .case-summary {
+    .case-file.is-featured .case-title {
+        font-size: clamp(2rem, 5.4vw, 2.75rem);
+    }
+
+    .case-file .case-subtitle,
+    .case-file .case-summary {
         display: block;
         overflow: visible;
         -webkit-line-clamp: unset;
@@ -3878,6 +3877,9 @@ html.motion-ready [data-reveal].is-revealed {
         grid-column: 1 / span 3;
         height: 100%;
         max-height: none;
+        aspect-ratio: auto;
+        border-right: 1px solid var(--line);
+        border-bottom: 0;
     }
 
     .case-art img {
@@ -3886,6 +3888,51 @@ html.motion-ready [data-reveal].is-revealed {
 
     .case-content {
         grid-column: 4 / span 9;
+    }
+
+    .case-file.is-featured .case-content {
+        padding: 1.15rem clamp(1.35rem, 2.2vw, 2rem);
+    }
+
+    .case-file.is-featured .case-title {
+        margin: 0.55rem 0 0.3rem;
+        font-size: clamp(1.8rem, 2.8vw, 2.3rem);
+        line-height: 1.05;
+    }
+
+    .case-file.is-featured .case-subtitle {
+        margin-bottom: 0.45rem;
+        font-size: 0.85rem;
+    }
+
+    .case-file.is-featured .case-clue {
+        margin-bottom: 0.65rem;
+        padding: 0.45rem 0 0.45rem 0.8rem;
+        font-size: 0.88rem;
+    }
+
+    .case-file.is-featured .case-summary {
+        display: -webkit-box;
+        overflow: hidden;
+        margin-bottom: 0.7rem;
+        font-size: 0.86rem;
+        line-height: 1.65;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+    }
+
+    .case-file.is-featured .tech-tags {
+        margin-bottom: 0.65rem;
+    }
+
+    .case-file.is-featured .case-actions {
+        gap: 0.4rem 1rem;
+        padding-top: 0.65rem;
+    }
+
+    .case-file.is-featured .case-details {
+        margin-top: 0.65rem;
+        padding-top: 0.55rem;
     }
 
     .activity-card:not(.is-featured) {
@@ -3930,12 +3977,12 @@ html.motion-ready [data-reveal].is-revealed {
     }
 
     .case-file:not(.is-featured) .case-art {
-        grid-column: 1 / span 3;
+        grid-column: 1 / span 2;
         height: 100%;
         max-height: none;
     }
 
     .case-file:not(.is-featured) .case-content {
-        grid-column: 4 / span 9;
+        grid-column: 3 / span 10;
     }
 }

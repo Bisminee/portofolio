@@ -19,8 +19,8 @@ Save real captures here with these exact names (WebP preferred, 4:3, 1600 × 120
 
 Optional:
 
-- `hero-portrait.webp` — a real photograph or commissioned portrait, 900 × 1125 px. Do not use an AI-generated realistic likeness of the owner.
-- `sera-z-logo.webp` — only if the team approves publishing the project mark.
+- `hero-portrait.webp`: a real photograph or commissioned portrait, 900 × 1125 px. Do not use an AI-generated realistic likeness of the owner.
+- `sera-z-logo.webp`: only if the team approves publishing the project mark.
 
 ## How to replace an illustration
 

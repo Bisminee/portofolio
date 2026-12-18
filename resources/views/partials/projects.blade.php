@@ -41,7 +41,7 @@
 
             <div class="case-grid">
                 @foreach ($projects as $project)
-                    <article class="case-file" aria-labelledby="project-{{ $project->slug }}">
+                    <article class="case-file {{ $project->featured ? 'is-featured' : '' }}" aria-labelledby="project-{{ $project->slug }}">
                         <figure class="case-art {{ $project->art_kind === 'screenshot' ? 'is-screenshot' : '' }}" data-lens data-lens-label="Exhibit {{ $project->case_no }}">
                             <img
                                 src="{{ asset($project->art_path) }}"
@@ -184,9 +184,12 @@
                                     @if (! empty($project->gallery))
                                         <div class="case-gallery">
                                             @foreach ($project->gallery as $image)
+                                                @php($imageSize = \App\Support\ImageSize::for($image))
                                                 <img
                                                     src="{{ asset($image) }}"
-                                                    alt="{{ $project->title }} — application capture"
+                                                    alt="Application capture of {{ $project->title }}"
+                                                    width="{{ $imageSize['width'] }}"
+                                                    height="{{ $imageSize['height'] }}"
                                                     loading="lazy"
                                                     decoding="async"
                                                 >

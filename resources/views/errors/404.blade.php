@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Page not found — Bisma Adhiaksa')
+@section('title', 'Page not found | Bisma Adhiaksa')
 @section('description', 'The requested page could not be found.')
 @section('page', 'error')
 

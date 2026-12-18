@@ -24,7 +24,7 @@ class BeyondSkillsTable
                     ->placeholder('Uncategorised'),
                 TextColumn::make('description')
                     ->limit(60)
-                    ->placeholder('—'),
+                    ->placeholder('Not set'),
                 IconColumn::make('is_visible')
                     ->boolean()
                     ->label('Visible'),

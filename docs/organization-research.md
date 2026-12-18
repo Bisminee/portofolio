@@ -11,7 +11,7 @@ This document separates **organizational context** from **Bisma’s personal inv
 | PL FM | Student radio organization (UKM Radio Kampus) at Politeknik Negeri Malang; broadcasting, on-air/off-air programmes, creative media and marketing functions | [Wikipedia: Politeknik Negeri Malang](https://id.wikipedia.org/wiki/Politeknik_Negeri_Malang), [Instagram @radioplfm](https://www.instagram.com/radioplfm/) | Verified identity / programme details partial |
 | Polinema Mengajar | Student-run social and educational community in Malang; additional learning, mentoring, and educational activities for children and young people | [LinkedIn: Polinema Mengajar](https://linkedin.com/company/polinema-mengajar), [Instagram @polinema.mengajar](https://www.instagram.com/polinema.mengajar/) | Verified identity / specific JKJT and Yasibu activities user-provided |
 | Robosarema | Robotics community/team at Politeknik Negeri Malang; KRSRI SAR robotics; public kinematics/gait library | [GitHub organization](https://github.com/Robosarema), [sakin repository](https://github.com/Robosarema/sakin), [KRI 2023 participant list](https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran_pengumuman/Pengumuman%20Hasil%20Seleksi%20Thp%20I%20KRI%202023.pdf) | Verified identity / team role user-provided |
-| ROBOTIC UNLIMITED 2026 | KRSRI division of UNLIMITED 2026, organized by Universitas Diponegoro; autonomous legged SAR robot competition | [Official UNLIMITED 2026 page](https://unlimitedundip.com/robotik/krsri), [KRSRI context — UMS](https://www.ums.ac.id/kri2024/krsri) | Event verified / date presentation inconsistent |
+| ROBOTIC UNLIMITED 2026 | KRSRI division of UNLIMITED 2026, organized by Universitas Diponegoro; autonomous legged SAR robot competition | [Official UNLIMITED 2026 page](https://unlimitedundip.com/robotik/krsri), [KRSRI context, UMS](https://www.ums.ac.id/kri2024/krsri) | Event verified / date presentation inconsistent |
 | Kangdjoe / Keju Artisan | Local cheese business and later rebrand; no reliable independent public source found for the exact “Kangdjoe” identity or the rebrand | No credible source located; unrelated “Keju Artisan” businesses were excluded | Unverified / user-provided only |
 
 ## PL FM
@@ -66,19 +66,19 @@ This document separates **organizational context** from **Bisma’s personal inv
 
 ## Documentation mapping
 
-Source folder: [Data Portofolio — Google Drive](https://drive.google.com/drive/folders/1n2fDB7SzVXx_C0fcIGOA8__Puf13-U7U?usp=sharing)
+Source folder: [Data Portofolio Google Drive](https://drive.google.com/drive/folders/1n2fDB7SzVXx_C0fcIGOA8__Puf13-U7U?usp=sharing)
 
 The Drive folder contains photos, posters, and documents, but no standalone logo files. The PL FM and Polinema Mengajar logos were taken from their official public profiles (859 px and 900 px respectively); the Robosarema logo is the official 2000 × 666 PNG supplied by Bisma.
 
 | Activity | Main image | Additional image | Source file(s) |
 | --- | --- | --- | --- |
 | Robosarema | `robosarema-logo.webp` | `robosarema-arena.webp`; `robosarema-work.webp` | User-supplied official Robosarema logo (2000 × 666 PNG); `Robotic Software SAR/Lomba Unlimited/Lomba Robot.JPG`, `Lomba Robot_Foto Sendiri.JPG` |
-| PL FM — Manager Off Air | `plfm-logo.webp` | `plfm-off-air-meeting.webp`; `plfm-off-air-meeting-2.webp` | Official PL FM Facebook page logo; `Manager Off Air/Rapat Koordinasi1.jpg`, `Rapat Koordinasi2.jpg` |
-| ROBOTIC UNLIMITED 2026 | `unlimited-2026-team.webp` | — | `Robotic Software SAR/Lomba Unlimited/Lomba Robot_Foto Tim.JPG` |
+| PL FM, Manager Off Air | `plfm-logo.webp` | `plfm-off-air-meeting.webp`; `plfm-off-air-meeting-2.webp` | Official PL FM Facebook page logo; `Manager Off Air/Rapat Koordinasi1.jpg`, `Rapat Koordinasi2.jpg` |
+| ROBOTIC UNLIMITED 2026 | `unlimited-2026-team.webp` | None | `Robotic Software SAR/Lomba Unlimited/Lomba Robot_Foto Tim.JPG` |
 | Polinema Mengajar | `polinema-logo.webp` | `polinema-mengajar-wellness.webp`; `polinema-mengajar-oday.webp` | Official Polinema Mengajar YouTube channel logo; `Poljar(Polinema Mengajar)/Hasil Edit_Poljar2.png`, `Hasil Edit_Poljar3.png` |
-| PL FM — Creative Media | `plfm-logo.webp` | `plfm-creative-mday.webp`; `plfm-creative-waisak.webp` | Official PL FM Facebook page logo; `PL FM/Creative Media/hasil_edit_creativemedia.png`, `hasil_edit_creativemedia2.png` |
+| PL FM, Creative Media | `plfm-logo.webp` | `plfm-creative-mday.webp`; `plfm-creative-waisak.webp` | Official PL FM Facebook page logo; `PL FM/Creative Media/hasil_edit_creativemedia.png`, `hasil_edit_creativemedia2.png` |
 | Kangdjoe / Keju Artisan | `keju-artisan-cheese-pull.webp` | `keju-artisan-halloumi.webp` | `Kangdjoe/Hasil_Foto3.jpg`, `Hasil_Foto2.jpg` |
-| ROBOTIC UNLIMITED 2026 | `unlimited-2026-team.webp` | — | `Robotic Software SAR/Lomba Unlimited/Lomba Robot_Foto Tim.JPG` |
+| ROBOTIC UNLIMITED 2026 | `unlimited-2026-team.webp` | None | `Robotic Software SAR/Lomba Unlimited/Lomba Robot_Foto Tim.JPG` |
 | Polinema Mengajar | `polinema-mengajar-wellness.webp` | `polinema-mengajar-oday.webp` | `Poljar(Polinema Mengajar)/Hasil Edit_Poljar2.png`, `Hasil Edit_Poljar3.png` |
 | Kangdjoe / Keju Artisan | `keju-artisan-cheese-pull.webp` | `keju-artisan-halloumi.webp` | `Kangdjoe/Hasil_Foto3.jpg`, `Hasil_Foto2.jpg` |
 

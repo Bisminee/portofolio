@@ -10,7 +10,7 @@ class ActivitySeeder extends Seeder
     public function run(): void
     {
         if (Activity::query()->exists()) {
-            $this->command?->info('Activities already exist — skipping seed to preserve studio edits.');
+            $this->command?->info('Activities already exist; skipping seed to preserve studio edits.');
 
             return;
         }
@@ -20,9 +20,9 @@ class ActivitySeeder extends Seeder
         $activities = [
             [
                 'slug' => 'robosarema-software-division',
-                'name' => 'Robosarema — Search and Rescue Robotics Team',
+                'name' => 'Robosarema: Search and Rescue Robotics Team',
                 'type' => 'community',
-                'organization' => 'Robosarema — Robotics Community',
+                'organization' => 'Robosarema Robotics Community',
                 'role_en' => 'Software Division Member',
                 'role_id' => 'Anggota Divisi Software',
                 'start_date' => '2024-12-01',
@@ -52,11 +52,11 @@ class ActivitySeeder extends Seeder
             ],
             [
                 'slug' => 'plfm-manager-off-air',
-                'name' => 'Steering Committee — Manager Off Air',
+                'name' => 'Steering Committee: Manager Off Air',
                 'type' => 'organization',
-                'organization' => 'PL FM — Campus Radio Organization',
-                'role_en' => 'Steering Committee — Manager Off Air',
-                'role_id' => 'Steering Committee — Manager Off Air',
+                'organization' => 'PL FM Campus Radio Organization',
+                'role_en' => 'Manager Off Air, Steering Committee',
+                'role_id' => 'Manager Off Air, Steering Committee',
                 'start_date' => '2026-03-01',
                 'end_date' => null,
                 'is_ongoing' => true,
@@ -86,9 +86,9 @@ class ActivitySeeder extends Seeder
                 'slug' => 'robotic-unlimited-2026',
                 'name' => 'ROBOTIC UNLIMITED 2026',
                 'type' => 'competition',
-                'organization' => 'Universitas Diponegoro (UNDIP) — ROBOTIC UNLIMITED 2026',
-                'role_en' => 'Competition Participant — Robosarema Software Division',
-                'role_id' => 'Peserta Kompetisi — Divisi Software Robosarema',
+                'organization' => 'Universitas Diponegoro (UNDIP), ROBOTIC UNLIMITED 2026',
+                'role_en' => 'Competition Participant, Robosarema Software Division',
+                'role_id' => 'Peserta Kompetisi, Divisi Software Robosarema',
                 'start_date' => '2026-09-18',
                 'end_date' => '2026-09-18',
                 'is_ongoing' => false,
@@ -118,9 +118,9 @@ class ActivitySeeder extends Seeder
                 'slug' => 'polinema-mengajar',
                 'name' => 'Polinema Mengajar',
                 'type' => 'community',
-                'organization' => 'Polinema Mengajar — Social and Educational Community',
-                'role_en' => 'Graphic Design Staff — Media Information Division (Medinfo)',
-                'role_id' => 'Staff Desain Grafis — Divisi Media Informasi (Medinfo)',
+                'organization' => 'Polinema Mengajar: Social and Educational Community',
+                'role_en' => 'Graphic Design Staff, Media Information Division (Medinfo)',
+                'role_id' => 'Staff Desain Grafis, Divisi Media Informasi (Medinfo)',
                 'start_date' => '2025-12-01',
                 'end_date' => '2026-11-30',
                 'is_ongoing' => false,
@@ -148,11 +148,11 @@ class ActivitySeeder extends Seeder
             ],
             [
                 'slug' => 'plfm-creative-media',
-                'name' => 'Staff Creative Media — PL FM',
+                'name' => 'Staff Creative Media, PL FM',
                 'type' => 'organization',
-                'organization' => 'PL FM — Campus Radio Organization',
-                'role_en' => 'Creative Media Staff — Spotify & Social Media Content',
-                'role_id' => 'Staff Creative Media — Konten Spotify & Media Sosial',
+                'organization' => 'PL FM Campus Radio Organization',
+                'role_en' => 'Creative Media Staff, Spotify & Social Media Content',
+                'role_id' => 'Staff Creative Media, Konten Spotify & Media Sosial',
                 'start_date' => '2025-03-01',
                 'end_date' => '2026-01-31',
                 'is_ongoing' => false,
@@ -180,7 +180,7 @@ class ActivitySeeder extends Seeder
             ],
             [
                 'slug' => 'kangdjoe-keju-artisan',
-                'name' => 'Product Marketing Team — Kangdjoe (now Keju Artisan)',
+                'name' => 'Product Marketing Team, Kangdjoe (now Keju Artisan)',
                 'type' => 'organization',
                 'organization' => 'Kangdjoe (now Keju Artisan)',
                 'role_en' => 'Marketing Team Member',

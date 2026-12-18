@@ -1,4 +1,4 @@
-# Deployment guide — GitHub Pages (free)
+# Deployment guide: GitHub Pages (free)
 
 The public portfolio is deployed as a **static snapshot** to GitHub Pages. Laravel 12 and Filament 4 remain the authoring environment on your computer: the studio manages the case files, and `php artisan portfolio:export` writes the public HTML into `site/`.
 
@@ -62,7 +62,7 @@ This step is already complete for `Bisminee/portofolio`. For reference, or after
 4. Wait for the `deploy` job to finish.
 5. Visit <https://bisminee.github.io/portofolio/>.
 
-No build command, output directory, or base-path setting is needed in the Pages UI — the workflow supplies the `site/` artifact.
+No build command, output directory, or base-path setting is needed in the Pages UI; the workflow supplies the `site/` artifact.
 
 ## 3. Editing content later
 
@@ -106,9 +106,9 @@ php artisan portfolio:export \
 
 It renders:
 
-- `site/index.html` — the full single-page portfolio.
-- `site/404.html` — the custom not-found page.
-- `site/css/`, `site/js/`, `site/images/`, `site/fonts/` — public assets.
+- `site/index.html`: the full single-page portfolio.
+- `site/404.html`: the custom not-found page.
+- `site/css/`, `site/js/`, `site/images/`, `site/fonts/`: public assets.
 - `site/favicon.svg`, `site/robots.txt`, `site/.nojekyll`.
 
 All asset and canonical URLs use the supplied base URL. If you rename the repository or move to another host, re-export with the new URL. Leaving the old base URL is the most common cause of a site with no CSS.
@@ -139,13 +139,13 @@ Then re-check **Settings → Pages**. GitHub normally keeps the old URL redirect
 | Beyond Code still empty | No visible entry saved in studio | Add one, export, commit, push |
 | Links use `http://127.0.0.1:8000` | Exported without `--base-url` | Re-export with the production URL |
 | Custom 404 not used | `site/404.html` missing or Pages not deployed | Check the file and the workflow run |
-| Studio URL 404 online | Expected — the static site has no PHP | Use the studio locally |
+| Studio URL 404 online | Expected: the static site has no PHP | Use the studio locally |
 
 Check the workflow log under **Actions → Deploy static portfolio to GitHub Pages**.
 
 ## 7. Alternatives
 
-### Netlify — free static hosting
+### Netlify: free static hosting
 
 Netlify’s free tier can host the same `site/` folder:
 
@@ -156,15 +156,15 @@ Netlify’s free tier can host the same `site/` folder:
 
 Free subdomain: `YOUR-SITE.netlify.app`. A custom domain is optional and normally paid.
 
-### Cloudflare Pages — free static hosting
+### Cloudflare Pages: free static hosting
 
 Use the same exported `site/` directory. Cloudflare Pages supports direct upload or Git integration, with a free `*.pages.dev` subdomain. Re-export with the final base URL.
 
-### Vercel — free static hosting
+### Vercel: free static hosting
 
 Create a project and upload/deploy the `site/` folder as a static site. Free `*.vercel.app` subdomain. Re-export with the final base URL.
 
-### Render — no longer a free web-service option
+### Render: no longer a free web-service option
 
 Render’s free web-service tier is not available as a reliable free target. The included `Dockerfile` can still be used on a paid Docker host or for self-hosting, but it is no longer the recommended deployment path. No Render Blueprint is included.
 

@@ -10,7 +10,7 @@ class ProjectSeeder extends Seeder
     public function run(): void
     {
         if (Project::query()->exists()) {
-            $this->command?->info('Case files already exist — skipping project seed to preserve studio edits.');
+            $this->command?->info('Case files already exist; skipping project seed to preserve studio edits.');
 
             return;
         }
@@ -39,7 +39,7 @@ class ProjectSeeder extends Seeder
                 'ownership' => 'Team project',
                 'year' => '2026',
                 'summary' => 'A Laravel 12 point-of-sale system with a Filament admin panel, cashier shifts, face-based attendance, multi-branch stock, and a Google Sheets export path.',
-                'problem' => 'A tofu food business needs more than a cash register. Sales, shift attendance, branch stock, and owner reporting have to agree with each other — and a cashier should not be able to open the till before checking in.',
+                'problem' => 'A tofu food business needs more than a cash register. Sales, shift attendance, branch stock, and owner reporting have to agree with each other, and a cashier should not be able to open the till before checking in.',
                 'solution' => 'A Laravel application that separates the public storefront from the operational back office. Cashiers authenticate, clock in with a face capture, and only then reach the POS. Owners manage branches, employees, menus, prices, and stock through Filament resources, while attendance is enforced in the route layer.',
                 'implementation' => [
                     'Laravel 12 application with PHP 8.2, Livewire, and a Filament 4 administration panel.',
@@ -55,7 +55,7 @@ class ProjectSeeder extends Seeder
                     'Modelled stock as per-piece records plus mutation history, leaving an audit trail.',
                 ],
                 'challenges' => [
-                    'The schema evolved through many additive migrations (roles, branch ownership, soft-active flags, shift foreign keys, face photos) — the migration history documents that iteration.',
+                    'The schema evolved through many additive migrations (roles, branch ownership, soft-active flags, shift foreign keys, face photos): the migration history documents that iteration.',
                 ],
                 'results' => [
                     'The repository contains the full application, migration set, and Filament resource layer. No production metrics are published, so none are claimed here.',

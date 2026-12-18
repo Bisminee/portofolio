@@ -30,13 +30,14 @@ class PortfolioTest extends TestCase
             ->assertSee('Mobile &amp; Web Developer', false)
             ->assertSee('Selected work')
             ->assertSee('Outside the code')
-            ->assertSee('Robosarema — Search and Rescue Robotics Team')
-            ->assertSee('PL FM — Campus Radio Organization')
+            ->assertSee('Robosarema: Search and Rescue Robotics Team')
+            ->assertSee('PL FM Campus Radio Organization')
             ->assertSee('December 2024 – Present')
             ->assertSee('September 2026')
             ->assertSee('In progress')
             ->assertDontSee('not started')
             ->assertDontSee('This panel is intentionally blank.')
+            ->assertDontSee("\u{2014}", false)
             ->assertSee('github.com/Bisminee');
     }
 
@@ -62,12 +63,12 @@ class PortfolioTest extends TestCase
         $response
             ->assertOk()
             ->assertSeeInOrder([
-                'Robosarema — Search and Rescue Robotics Team',
-                'Steering Committee — Manager Off Air',
+                'Robosarema: Search and Rescue Robotics Team',
+                'Steering Committee: Manager Off Air',
                 'ROBOTIC UNLIMITED 2026',
                 'Polinema Mengajar',
-                'Staff Creative Media — PL FM',
-                'Product Marketing Team — Kangdjoe (now Keju Artisan)',
+                'Staff Creative Media, PL FM',
+                'Product Marketing Team, Kangdjoe (now Keju Artisan)',
             ])
             ->assertSee('https://drive.google.com/drive/folders/1n2fDB7SzVXx_C0fcIGOA8__Puf13-U7U')
             ->assertSee('href="#activity-robosarema-software-division"', false)
@@ -125,7 +126,40 @@ class PortfolioTest extends TestCase
     {
         $this->get('/a-panel-that-does-not-exist')
             ->assertNotFound()
-            ->assertSee('This page has vanished into the fog.');
+            ->assertSee('This page has vanished into the fog.')
+            ->assertDontSee("\u{2014}", false);
+    }
+
+    public function test_featured_projects_receive_the_featured_layout(): void
+    {
+        $html = $this->get('/')->assertOk()->getContent();
+
+        $this->assertSame(2, substr_count($html, 'class="case-file is-featured"'));
+        $this->assertStringContainsString('aria-labelledby="project-pos-tahu-morojoyo"', $html);
+        $this->assertStringContainsString('aria-labelledby="project-sera-z"', $html);
+    }
+
+    public function test_every_rendered_image_declares_intrinsic_dimensions(): void
+    {
+        $html = $this->get('/')->assertOk()->getContent();
+
+        preg_match_all('/<img\b[^>]*>/i', $html, $matches);
+
+        $this->assertNotEmpty($matches[0]);
+
+        foreach ($matches[0] as $tag) {
+            $this->assertMatchesRegularExpression('/\bwidth="[1-9]\d*"/', $tag, $tag);
+            $this->assertMatchesRegularExpression('/\bheight="[1-9]\d*"/', $tag, $tag);
+        }
+
+        $this->assertMatchesRegularExpression(
+            '/<img[^>]*src="[^"]*project-sera-z-screenshot\.webp"[^>]*width="600"\s+height="1300"/s',
+            $html,
+        );
+        $this->assertMatchesRegularExpression(
+            '/<img[^>]*src="[^"]*activities\/robosarema-logo\.webp"[^>]*width="1200"\s+height="900"/s',
+            $html,
+        );
     }
 
     public function test_static_export_creates_pages_and_assets(): void
@@ -164,7 +198,9 @@ class PortfolioTest extends TestCase
                 $html,
             );
             $this->assertStringContainsString('POS Tahu Morojoyo', $html);
-            $this->assertStringContainsString('Robosarema — Search and Rescue Robotics Team', $html);
+            $this->assertStringContainsString('Robosarema: Search and Rescue Robotics Team', $html);
+            $this->assertStringNotContainsString("\u{2014}", $html);
+            $this->assertStringNotContainsString("\u{2014}", $notFound);
             $this->assertStringContainsString('Outside the code', $html);
             $this->assertStringContainsString('December 2024 – Present', $html);
             $this->assertStringContainsString('id="portfolio-translations"', $html);

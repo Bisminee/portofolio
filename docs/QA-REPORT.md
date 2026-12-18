@@ -1,4 +1,4 @@
-# QA report — what was actually run
+# QA report: what was actually run
 
 Date: 5 November 2026
 Environment: Windows, PHP 8.3.30, Composer 2.9.5, Laravel 12.70.2, Filament 4.16.0, SQLite.
@@ -40,12 +40,12 @@ Then pushed to `main`; the Pages workflow completed successfully.
 
 Live verification:
 
-- `https://bisminee.github.io/portofolio/` — **200**, correct title, CSS and fonts applied.
-- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.12.0` — **200**, `text/css`.
-- `https://bisminee.github.io/portofolio/js/site.js?v=1.12.0` — **200**.
-- `https://bisminee.github.io/portofolio/images/activities/robosarema-arena.webp` — **200**, `image/webp`.
-- `https://bisminee.github.io/portofolio/images/activities/keju-artisan-cheese-pull.webp` — **200**, `image/webp`.
-- `https://bisminee.github.io/portofolio/does-not-exist` — **404** with the custom page.
+- `https://bisminee.github.io/portofolio/`: **200**, correct title, CSS and fonts applied.
+- `https://bisminee.github.io/portofolio/css/portfolio.css?v=1.12.0`: **200**, `text/css`.
+- `https://bisminee.github.io/portofolio/js/site.js?v=1.12.0`: **200**.
+- `https://bisminee.github.io/portofolio/images/activities/robosarema-arena.webp`: **200**, `image/webp`.
+- `https://bisminee.github.io/portofolio/images/activities/keju-artisan-cheese-pull.webp`: **200**, `image/webp`.
+- `https://bisminee.github.io/portofolio/does-not-exist`: **404** with the custom page.
 - Canonical URL: `https://bisminee.github.io/portofolio/`.
 - Live axe audit: **0 violations** in EN and ID.
 - Live Chrome test: **0 console errors**, **0 failed requests**, no horizontal overflow at 1440 px or 390 px.
@@ -116,11 +116,11 @@ Tooling: headless Chrome (Puppeteer) at 1440×1000, 820×1100, and 390×844 (2×
 
 Logged in as the local seeded account and checked:
 
-- `/studio` dashboard — 200, no console errors.
-- `/studio/projects` — 5 rows, team/coursework badges, featured/live indicators.
-- `/studio/projects/1/edit` — all sections rendered; existing repeater items hydrated correctly.
-- `/studio/activities` — 6 rows, priority order, periods, approval and live status.
-- `/studio/activities/1/edit` — identity, bilingual content, images, evidence, and related activity fields render; existing values hydrate correctly.
+- `/studio` dashboard: 200, no console errors.
+- `/studio/projects`: 5 rows, team/coursework badges, featured/live indicators.
+- `/studio/projects/1/edit`: all sections rendered; existing repeater items hydrated correctly.
+- `/studio/activities`: 6 rows, priority order, periods, approval and live status.
+- `/studio/activities/1/edit`: identity, bilingual content, images, evidence, and related activity fields render; existing values hydrate correctly.
 - Saving an activity preserves `image_path` as a string and `gallery` as an array (verified against SQLite).
 
 The legacy `beyond_skills` resource is hidden from studio navigation; its public section was replaced by Activities & Involvement.
@@ -131,8 +131,8 @@ Tool: axe-core 4.x, WCAG 2.0/2.1 A and AA rule set, run on the full desktop page
 
 Result: **0 violations** after fixing two findings:
 
-1. `aria-label` on the decorative ticker container (`aria-prohibited-attr`) — replaced with `aria-hidden="true"`.
-2. Accessible-name mismatch on the brand link (`label-content-name-mismatch`) — removed the redundant `aria-label`.
+1. `aria-label` on the decorative ticker container (`aria-prohibited-attr`), replaced with `aria-hidden="true"`.
+2. Accessible-name mismatch on the brand link (`label-content-name-mismatch`), removed the redundant `aria-label`.
 
 Additional manual checks:
 
@@ -161,7 +161,7 @@ Fixes made during review:
 - Timeline dates now sit on a single centre axis; measured delta 0 px at every width.
 - About drop-cap changed to a legible “M” instead of a red “I” bar.
 
-## UI refinement pass — 4 November 2026
+## UI refinement pass, 4 November 2026
 
 A second polish pass was applied to the existing Laravel/Blade build.
 
@@ -186,7 +186,7 @@ A second polish pass was applied to the existing Laravel/Blade build.
 - Project prose uses `data-project-text` / `data-project-field`; timeline uses `data-journey-field`.
 - Switching updates navigation, headings, hero, case files, details, skills, activities, timeline, contact, footer, 404, metadata, image alt text, and ARIA labels.
 - Preference stored as `portfolio-language` in localStorage; restored on reload.
-- The Indonesian page title is `Bisma Adhiaksa — Pengembang Mobile & Web`.
+- The Indonesian page title is `Bisma Adhiaksa | Pengembang Mobile & Web`.
 - No overflow at **1440, 1024, 820, 768, 390, or 320 px**.
 - Persistence verified: ID survived reload; switching EN restored the original English prose.
 - 404 metadata and copy switch correctly.
@@ -221,7 +221,7 @@ The refined build was pushed to `main` and deployed by GitHub Pages.
 
 - Deployment workflow: **success**.
 - Live HTML contains the language switch, translation payload, and CSS `?v=1.1.0`.
-- EN title: `Bisma Adhiaksa — Mobile & Web Developer`; ID title: `Bisma Adhiaksa — Pengembang Mobile & Web`.
+- EN title: `Bisma Adhiaksa | Mobile & Web Developer`; ID title: `Bisma Adhiaksa | Pengembang Mobile & Web`.
 - Live EN/ID switch and localStorage persistence: pass.
 - Live status badge: `Sedang dikerjakan` in ID.
 - Live axe-core: **0 violations** in EN and ID.
@@ -243,7 +243,7 @@ The refined build was pushed to `main` and deployed by GitHub Pages.
 
 | Command | Result |
 | --- | --- |
-| `php artisan test` | 12 passed, 83 assertions |
+| `php artisan test` | 14 passed, 157 assertions |
 | `vendor/bin/pint --test` | passed |
 | `composer audit` | no advisories |
 | `php artisan optimize` | config, routes, views, events, Blade icons, Filament cached |
@@ -252,3 +252,18 @@ The refined build was pushed to `main` and deployed by GitHub Pages.
 | Headless Chrome QA | 0 console errors, 0 axe violations, no horizontal overflow |
 | SQLite state after tests | 5 projects, 6 activities, 0 legacy Beyond Code entries |
 
+
+## Anti-slop remediation pass, 18 December 2026
+
+Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800, and the static export.
+
+- `DESIGN.md` added with identity, palette, typography, parts grid, project/activity rules, motion, theme reason, one-line reasons, and accepted owner decisions (including the R-14 featured project hierarchy).
+- Em dash characters removed from rendered HTML, translation payload, CSS content, SVG titles, source copy, and project documentation.
+- Mobile controls: all 41 controls measured at least 44 x 44 px; footer target minimum gap 4 px; mobile menu links 56 px high with 5 to 6 px separation; language buttons 44 x 44 px; GitHub menu link 44 px high.
+- Images: all 31 rendered images declare width and height; 31/31 loaded after scrolling and opening all details.
+- R-14: featured projects (POS Tahu Morojoyo and Sera-Z) use a 3/9 plate split and larger title; supporting coursework uses 2/10 with compact padding. Closed cards remain 400 px high at 1440, 1280, 1100, 1024, 961, and 901 px.
+- Click-through: 18/18 internal anchors resolved; project details counted 0/5 to 5/5 and showed the completion message; 6/6 activity details opened with full-width bodies; EN/ID switching persisted across reload; Escape closed the mobile menu and returned focus; 0 console errors.
+- Overflow: 0 px horizontal overflow at 320, 360, 375, 390, 414, 768, 900, 901, 1024, 1280, and 1440 px, both closed and with all details open.
+- Keyboard: skip link received first Tab with a 2 px gold outline and 44 px height; project summaries opened and closed with Enter; language buttons switched with Enter.
+- Tests: 14 passed, 157 assertions; Pint passed.
+- Not measured: Lighthouse scores and real-device performance numbers are not claimed.
