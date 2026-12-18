@@ -83,6 +83,15 @@ class ExportStatic extends Command
 
         File::copy(public_path('css/portfolio.css'), $output.'/css/portfolio.css');
         File::copy(public_path('js/site.js'), $output.'/js/site.js');
+        File::copy(public_path('js/motion.js'), $output.'/js/motion.js');
+
+        $vendorDirectory = public_path('js/vendor');
+        if (File::isDirectory($vendorDirectory)) {
+            File::ensureDirectoryExists($output.'/js/vendor');
+            foreach (File::files($vendorDirectory) as $file) {
+                File::copy($file->getPathname(), $output.'/js/vendor/'.$file->getFilename());
+            }
+        }
 
         foreach (File::allFiles(public_path('images')) as $image) {
             if (! in_array($image->getExtension(), ['svg', 'png', 'webp', 'avif', 'jpg', 'jpeg'], true)) {

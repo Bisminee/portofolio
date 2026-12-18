@@ -6,7 +6,7 @@ A printed-dossier developer portfolio built with **Laravel 12** and **Filament 4
 
 The content is based on the public GitHub profile [github.com/Bisminee](https://github.com/Bisminee) and its repositories, reviewed in October 2026. Team projects are labelled as team projects, coursework as coursework, and no metrics or testimonials are invented.
 
-The interface includes a persistent **EN / ID** switcher (localStorage), an evidence lens on case artwork and the portrait, a static calligraphic hero signature, a compact case-file index with per-project clue questions and an opened-file counter, reduced-motion support, an activities and involvement section, and a rail timeline. Indonesian copy is centralized in `config/translations.php`; activity prose is bilingual in the database.
+The interface includes a persistent **EN / ID** switcher (localStorage), an evidence lens on case artwork and the portrait, a static calligraphic hero signature, a compact case-file index with per-project clue questions and an opened-file counter, reduced-motion support, an activities and involvement section, and a rail timeline. Motion follows a Premium editorial direction with paper physicality, using local anime.js timelines for dossier moments and CSS tokens for interaction states. Indonesian copy is centralized in `config/translations.php`; activity prose is bilingual in the database.
 
 ## Stack
 
@@ -16,9 +16,9 @@ The interface includes a persistent **EN / ID** switcher (localStorage), an evid
 | Admin | Filament 4 at `/studio` |
 | Templating | Blade components and partials |
 | Styling | Hand-written CSS in `public/css/portfolio.css` |
-| Behaviour | Vanilla JavaScript for navigation and the EN/ID language switch |
+| Behaviour | Vanilla JavaScript plus local anime.js 5.1.0 for navigation, language switch, and dossier motion |
 | Database | SQLite locally; the public site is a static export with no runtime database |
-| Assets | Local WOFF2 fonts, original SVG illustrations, no external CDN |
+| Assets | Local WOFF2 fonts, original SVG illustrations, local anime.js bundle, no external CDN |
 | Build | No Node/npm step required |
 
 ## Local development
@@ -86,7 +86,7 @@ Static copy lives in `config/site.php`. Update the profile name, email, location
 ## Tests and quality checks
 
 ```bash
-php artisan test                  # 14 tests, 157 assertions
+php artisan test                  # 14 tests, 162 assertions
 vendor/bin/pint --test            # code style
 composer audit                    # dependency advisories
 php artisan optimize              # production caches
@@ -114,7 +114,9 @@ resources/views/
   errors/404.blade.php
 public/
   css/portfolio.css            Art direction and responsive layout
-  js/site.js                   Mobile navigation + active section state + i18n
+  js/site.js                   Mobile navigation + active section state + i18n + progress hooks
+  js/motion.js                 Anime.js dossier choreography and reduced-motion fallback
+  js/vendor/                   Local anime.js 5.1.0 bundle and MIT license
   images/                      Original illustrations, activity photos, OG image, favicon
   images/activities/           Optimised activity documentation (WebP)
   fonts/                       Self-hosted WOFF2 files

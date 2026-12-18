@@ -82,14 +82,30 @@ The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or let
 
 ## Motion
 
-MOTION 2 is deliberate and inspection-led:
+MOTION 2 is deliberate and inspection-led. The motion personality is **Premium editorial with paper physicality**: calm, precise, low-amplitude, and grounded in case-file actions (plate, stamp, margin rule, folder, loupe, seal). No bounce, elastic, 3D tilt, or playful overshoot.
 
-- One-time ink reveal for section headings and the hero plate through `IntersectionObserver`.
-- Evidence lens on fine pointers, showing a magnified crop of case artwork or the portrait.
-- Short hover and focus feedback: offset shadow, title color, artwork scale on project cards (never on activity photos or logos), underline shifts.
-- Details reveal and gallery entrance transforms (220 to 280 ms), progress bar fill, and the native language switch.
-- No auto-playing ticker, no infinite loop, no scroll-jacking, no parallax, and no animation that writes the hero name or signature.
-- Under `prefers-reduced-motion: reduce`, non-essential motion stops and the lens is not created. The mobile menu opens from its trigger and closes with Escape, returning focus to the trigger.
+| Token | Value | Use |
+| --- | --- | --- |
+| `--motion-quick` | 160ms | Hover, press, active tab, inner feedback |
+| `--motion-standard` | 320ms | Progress bar, details height, state change |
+| `--motion-slow` | 560ms | Hero plate and section index reveal |
+| `--ease-ink` | cubic-bezier(0.22, 0.61, 0.36, 1) | Signature entrance and on-screen easing |
+| `--ease-exit` | cubic-bezier(0.4, 0, 1, 1) | Exits and menu close |
+| Stagger | 28 to 40ms | Sequential elements, total budget under 400ms |
+
+Rules:
+
+- **Hero dossier assembly:** the plate settles, its frame follows 60ms later, and the stamp lands last. The hero name and signature stay static.
+- **Section index:** number, margin rule, title, and lead reveal once when entering the viewport. Never re-run on scroll up.
+- **Folder details:** native `<details>` keeps layout and keyboard behavior. Anime.js staggers blocks and gallery images inside the opened body; closing is immediate.
+- **Completion seal:** at 5/5 the counter, bar, and completion message settle with a short stamp motion. Critical state remains in text and `aria-live`.
+- **Mobile menu:** the panel opens like a file tab, nav items stagger 28ms apart, and close uses the exit curve. Escape still returns focus.
+- **Evidence lens:** CSS fades the lens in for 140ms; pointer tracking remains direct without smoothing.
+- **Language switch:** active button state only; translated copy swaps instantly with no text animation.
+- Motion uses `transform`, `opacity`, and limited `clip-path`. Never animate layout properties or more than 20 elements per viewport. Hover and press stay in CSS; anime.js handles only multi-element timelines.
+- No auto-playing ticker, infinite loop, scroll-jacking, parallax, Lottie runtime, or writing animation.
+- When `prefers-reduced-motion: reduce` is set, `motion.js` does not boot and all content renders in its final state. If anime.js fails to load, `motion-ready` is never added and the page stays visible.
+- Mobile motion scales to 0.8x duration with 5 to 10px travel.
 
 ## Theme
 
@@ -115,4 +131,6 @@ The ink/paper alternation is the narrative structure, not an optional skin. The 
 | `object-fit: contain` for activity images | Preserves logos, group photos, and portraits without cropping people or marks. |
 | Offset shadows and sharp corners | Suggests stacked paper and print plates instead of floating UI cards. |
 | Short inspection-led motion | Motion supports reading evidence and never competes with the content. |
+| Anime.js for timelines only | Multi-part dossier sequences need precise choreography; simple hover and press stay in CSS. |
+| No Lottie runtime | Static ink art and CSS halftone already carry the identity; a Lottie runtime would add weight without serving the dossier. |
 | Fixed ink/paper theme | The chapter alternation is the identity; a single global theme would flatten it. |

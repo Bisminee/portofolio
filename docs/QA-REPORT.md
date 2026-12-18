@@ -243,7 +243,7 @@ The refined build was pushed to `main` and deployed by GitHub Pages.
 
 | Command | Result |
 | --- | --- |
-| `php artisan test` | 14 passed, 157 assertions |
+| `php artisan test` | 14 passed, 162 assertions |
 | `vendor/bin/pint --test` | passed |
 | `composer audit` | no advisories |
 | `php artisan optimize` | config, routes, views, events, Blade icons, Filament cached |
@@ -266,4 +266,20 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Overflow: 0 px horizontal overflow at 320, 360, 375, 390, 414, 768, 900, 901, 1024, 1280, and 1440 px, both closed and with all details open.
 - Keyboard: skip link received first Tab with a 2 px gold outline and 44 px height; project summaries opened and closed with Enter; language buttons switched with Enter.
 - Tests: 14 passed, 157 assertions; Pint passed.
+- Not measured: Lighthouse scores and real-device performance numbers are not claimed.
+
+## Editorial motion pass, 18 December 2026
+
+- Local anime.js 5.1.0 bundle (MIT, 131,263 bytes raw, 45,554 bytes gzip) and `motion.js` (12,037 bytes raw, 2,683 bytes gzip) load with `defer`; no CDN and no render-blocking script in `<head>`.
+- `DESIGN.md` updated with Premium editorial personality, motion tokens, signature moments, anime.js scope, and fallback rules.
+- Removed unused ticker CSS, keyframes, and reduced-motion references.
+- Headless Chrome verification at 1440x1000 and 320x800:
+  - Hero plate animates in and settles at opacity 1; all 6 section heads reveal once and clear inline motion styles; hero name and signature stay static.
+  - Project details animate body blocks and gallery images; 6/6 activity details open with full-width bodies; progress runs 0/5 to 5/5 with completion message settling at opacity 1.
+  - Mobile menu panel and items stagger in; Escape closes the panel to `display: none`, unlocks body scroll, and returns focus to the trigger.
+  - Reduced motion: `motion-ready` is not added, hero and 6 headings stay visible, details and progress update immediately, mobile menu opens and closes instantly, 0 console errors.
+  - Anime.js blocked fallback: `motion-ready` is not added and all content remains visible.
+  - JavaScript disabled: content stays visible and native `<details>` opens.
+- Existing checks rerun: 0 console errors, 0 horizontal overflow from 320 to 1440px, 18/18 internal anchors, 31/31 images loaded, 41 mobile controls at least 44x44, 0 em dash.
+- Tests: 14 passed, 162 assertions; Pint passed.
 - Not measured: Lighthouse scores and real-device performance numbers are not claimed.

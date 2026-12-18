@@ -179,6 +179,9 @@ class PortfolioTest extends TestCase
             $this->assertFileExists($root.'/favicon.svg');
             $this->assertFileExists($root.'/css/portfolio.css');
             $this->assertFileExists($root.'/js/site.js');
+            $this->assertFileExists($root.'/js/motion.js');
+            $this->assertFileExists($root.'/js/vendor/anime.umd.min.js');
+            $this->assertFileExists($root.'/js/vendor/anime.LICENSE.md');
             $this->assertFileExists($root.'/images/hero-portrait.svg');
             $this->assertFileExists($root.'/images/cursor-loupe.png');
             $this->assertFileExists($root.'/images/activities/robosarema-arena.webp');
@@ -194,9 +197,11 @@ class PortfolioTest extends TestCase
                 $html,
             );
             $this->assertStringContainsString(
-                'https://example.test/portfolio/css/portfolio.css',
+                'https://example.test/portfolio/css/portfolio.css?v=1.14.0',
                 $html,
             );
+            $this->assertStringContainsString('js/vendor/anime.umd.min.js?v=5.1.0', $html);
+            $this->assertStringContainsString('js/motion.js?v=1.14.0', $html);
             $this->assertStringContainsString('POS Tahu Morojoyo', $html);
             $this->assertStringContainsString('Robosarema: Search and Rescue Robotics Team', $html);
             $this->assertStringNotContainsString("\u{2014}", $html);

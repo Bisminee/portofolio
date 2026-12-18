@@ -200,6 +200,11 @@
         document.body.classList.toggle("nav-open", open && mobileQuery.matches);
         toggle.setAttribute("aria-expanded", String(open));
         setNavToggleLabel();
+        document.dispatchEvent(
+            new CustomEvent("portfolio:menu", {
+                detail: { open, mobile: mobileQuery.matches },
+            }),
+        );
     };
 
     toggle.addEventListener("click", () => {
@@ -268,43 +273,6 @@
     }
 })();
 
-// Ink-print reveal for section headings and the hero.
-(() => {
-    const root = document.documentElement;
-    const items = [...document.querySelectorAll("[data-reveal]")];
-
-    if (
-        !items.length ||
-        window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
-        !("IntersectionObserver" in window)
-    ) {
-        return;
-    }
-
-    root.classList.add("motion-ready");
-
-    const reveal = (element) => element.classList.add("is-revealed");
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) return;
-                reveal(entry.target);
-                observer.unobserve(entry.target);
-            });
-        },
-        { rootMargin: "0px 0px -8% 0px", threshold: 0.12 },
-    );
-
-    window.requestAnimationFrame(() => {
-        items.forEach((item) => {
-            if (item.getBoundingClientRect().top < window.innerHeight * 0.92) {
-                reveal(item);
-            } else {
-                observer.observe(item);
-            }
-        });
-    });
-})();
 // Evidence lens for case-file artwork.
 (() => {
     const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -383,6 +351,15 @@
         bar.style.transform = `scaleX(${count / details.length})`;
         root.classList.toggle("is-complete", count === details.length);
         complete.hidden = count !== details.length;
+        document.dispatchEvent(
+            new CustomEvent("portfolio:progress", {
+                detail: {
+                    count,
+                    total: details.length,
+                    complete: count === details.length,
+                },
+            }),
+        );
     };
 
     details.forEach((item) => item.addEventListener("toggle", update));
