@@ -31,7 +31,7 @@
     <link rel="preload" href="{{ asset('fonts/anton-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ asset('fonts/lora-400-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ asset('fonts/great-vibes-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.17.0">
+    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.18.0">
 
     <script>
         document.documentElement.classList.add('m-enter');

@@ -61,6 +61,7 @@ The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or let
   - Timeline: period 2 columns, body 10 columns; the vertical rail runs through the exact centre of every year chip at every breakpoint.
 - Below `901px`, sections stack into one column, with no horizontal overflow down to `320px`.
 - Every touch control outside running prose has at least a 44 x 44 px hit area and clear spacing from adjacent controls.
+- Practice skill chips are labels, not controls. On hover each chip lifts 2px, inverts to ink with paper text (13.64:1), and gains a 3px red base bar via inset shadow, so the effect works on chips sitting flush against the panel edge without clipping.
 - Paper sections and ink sections alternate as chapters; spacing between sections is structural, not leftover margin.
 
 ## Project and activity rules

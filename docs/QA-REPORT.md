@@ -347,3 +347,10 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Static checks: 8 SVG files parse as XML; project plates and portrait have 0 `<text>` elements; placeholder has 1 (`UNFILED`); the OG SVG has 20 cover text elements. OG PNG is 1200x630, 44,891 bytes. Em dash scan over 83 source, documentation, and export files returned 0 hits (excluding vendor Filament JavaScript).
 - Tests: 14 passed, 165 assertions; Pint passed.
 - Not measured: Lighthouse scores, real-device performance, and browsers other than headless Chrome. The signature label uses container query units (`cqw`), supported in Chrome 105+, Safari 16+, and Firefox 110+.
+
+## Practice skill hover pass, 20 December 2026
+
+- Added a hover state to every skill chip in the Practice section (27 chips across 4 panels). On hover a chip lifts 2px, swaps to an ink background with paper text (`#181613` / `#e8dfcc`, 13.64:1), sets an ink border, and shows a 3px `--paper-red` (`#8d292d`) base bar through an inset shadow so chips flush against the panel edge are not clipped.
+- Transitions use the existing motion tokens (160ms `--motion-quick`, `--ease-ink` for transform and shadow, ease for colors). Under reduced motion the transition collapses to 0.01ms while the hover state still applies.
+- Verified at 1440, 900, and 320 px: 27/27 chips reach the hover state at 1440 (ink `rgb(24, 22, 19)`, paper `rgb(232, 223, 204)`, `translateY(-2px)`, inset red bar) with no clipping against the panels, including the left-edge `PHP` chip and the bottom-edge `Technical documentation` chip; the state resets when the pointer leaves; 0 console errors and 0 px horizontal overflow.
+- CSS asset version bumped to `1.18.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.

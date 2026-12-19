@@ -200,7 +200,7 @@ class PortfolioTest extends TestCase
                 $html,
             );
             $this->assertStringContainsString(
-                'https://example.test/portfolio/css/portfolio.css?v=1.17.0',
+                'https://example.test/portfolio/css/portfolio.css?v=1.18.0',
                 $html,
             );
             $this->assertStringContainsString('js/vendor/anime.umd.min.js?v=5.1.0', $html);

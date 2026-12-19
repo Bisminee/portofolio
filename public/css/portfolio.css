@@ -3432,6 +3432,20 @@ html.motion-ready .section-head:not(.is-revealed) .section-lead {
     color: var(--paper-ink);
     border-color: var(--paper-line);
     background: transparent;
+    transition:
+        transform var(--motion-quick) var(--ease-ink),
+        box-shadow var(--motion-quick) var(--ease-ink),
+        background-color var(--motion-quick) ease,
+        border-color var(--motion-quick) ease,
+        color var(--motion-quick) ease;
+}
+
+.section--paper .skill-tags li:hover {
+    transform: translateY(-2px);
+    border-color: var(--paper-ink);
+    background: var(--paper-ink);
+    color: var(--paper);
+    box-shadow: inset 0 -3px 0 var(--paper-red);
 }
 
 .section--paper .skills-footnote {
