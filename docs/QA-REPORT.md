@@ -283,3 +283,12 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Existing checks rerun: 0 console errors, 0 horizontal overflow from 320 to 1440px, 18/18 internal anchors, 31/31 images loaded, 41 mobile controls at least 44x44, 0 em dash.
 - Tests: 14 passed, 162 assertions; Pint passed.
 - Not measured: Lighthouse scores and real-device performance numbers are not claimed.
+
+## Timeline alignment and contrast pass, 19 December 2026
+
+- The desktop timeline rail now uses the shared parts-grid geometry, `calc((100% - var(--part-gap)) / 12)`, so the line runs through the centre of the 2fr period column instead of the old 160px rail offset.
+- The line is 2px solid `--paper-muted` (`#5d5547`) on paper (`#e8dfcc`): contrast 5.55:1.
+- Year chips now use `--bone` (`#f0e6d2`) on `--paper-ink` (`#181613`): contrast 14.58:1, with a 3px red print offset. Font size increased to 11.52px desktop and 10.88px mobile, weight 700, minimum width 4.25rem, and stronger padding.
+- Measured centre delta between every year chip and the rail line: 0px to 0.01px at 1440, 1280, 1100, 1024, 961, 901, 900, 768, 680, 390, and 320px.
+- No chip text clipping, no out-of-viewport timeline elements, and 0px horizontal overflow at every measured width.
+- CSS asset version bumped to `1.15.0`; static export regenerated; tests 14 passed, 162 assertions; Pint passed.

@@ -58,7 +58,7 @@ The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or let
   - Featured activity: artwork 6 columns, content 6 columns.
   - Compact activity: artwork 3 columns, content 9 columns.
   - Practice: four equal columns.
-  - Timeline: period 2 columns, body 10 columns.
+  - Timeline: period 2 columns, body 10 columns; the vertical rail runs through the exact centre of every year chip at every breakpoint.
 - Below `901px`, sections stack into one column, with no horizontal overflow down to `320px`.
 - Every touch control outside running prose has at least a 44 x 44 px hit area and clear spacing from adjacent controls.
 - Paper sections and ink sections alternate as chapters; spacing between sections is structural, not leftover margin.
@@ -131,6 +131,7 @@ The ink/paper alternation is the narrative structure, not an optional skin. The 
 | `object-fit: contain` for activity images | Preserves logos, group photos, and portraits without cropping people or marks. |
 | Offset shadows and sharp corners | Suggests stacked paper and print plates instead of floating UI cards. |
 | Short inspection-led motion | Motion supports reading evidence and never competes with the content. |
+| Dark ink year chips on paper | Dates are the fastest way to locate an event, so high-contrast stamped chips make chronology scannable. |
 | Anime.js for timelines only | Multi-part dossier sequences need precise choreography; simple hover and press stay in CSS. |
 | No Lottie runtime | Static ink art and CSS halftone already carry the identity; a Lottie runtime would add weight without serving the dossier. |
 | Fixed ink/paper theme | The chapter alternation is the identity; a single global theme would flatten it. |
