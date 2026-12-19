@@ -38,6 +38,9 @@ class PortfolioTest extends TestCase
             ->assertDontSee('not started')
             ->assertDontSee('This panel is intentionally blank.')
             ->assertDontSee("\u{2014}", false)
+            ->assertSee('data-hero-tags', false)
+            ->assertSee('IoT')
+            ->assertSee('hero.tagsLabel', false)
             ->assertSee('github.com/Bisminee');
     }
 
@@ -197,11 +200,11 @@ class PortfolioTest extends TestCase
                 $html,
             );
             $this->assertStringContainsString(
-                'https://example.test/portfolio/css/portfolio.css?v=1.15.0',
+                'https://example.test/portfolio/css/portfolio.css?v=1.16.0',
                 $html,
             );
             $this->assertStringContainsString('js/vendor/anime.umd.min.js?v=5.1.0', $html);
-            $this->assertStringContainsString('js/motion.js?v=1.14.0', $html);
+            $this->assertStringContainsString('js/motion.js?v=1.16.0', $html);
             $this->assertStringContainsString('POS Tahu Morojoyo', $html);
             $this->assertStringContainsString('Robosarema: Search and Rescue Robotics Team', $html);
             $this->assertStringNotContainsString("\u{2014}", $html);

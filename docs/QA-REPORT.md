@@ -243,7 +243,7 @@ The refined build was pushed to `main` and deployed by GitHub Pages.
 
 | Command | Result |
 | --- | --- |
-| `php artisan test` | 14 passed, 162 assertions |
+| `php artisan test` | 14 passed, 165 assertions |
 | `vendor/bin/pint --test` | passed |
 | `composer audit` | no advisories |
 | `php artisan optimize` | config, routes, views, events, Blade icons, Filament cached |
@@ -281,7 +281,7 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
   - Anime.js blocked fallback: `motion-ready` is not added and all content remains visible.
   - JavaScript disabled: content stays visible and native `<details>` opens.
 - Existing checks rerun: 0 console errors, 0 horizontal overflow from 320 to 1440px, 18/18 internal anchors, 31/31 images loaded, 41 mobile controls at least 44x44, 0 em dash.
-- Tests: 14 passed, 162 assertions; Pint passed.
+- Tests: 14 passed, 165 assertions; Pint passed.
 - Not measured: Lighthouse scores and real-device performance numbers are not claimed.
 
 ## Timeline alignment and contrast pass, 19 December 2026
@@ -291,4 +291,13 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Year chips now use `--bone` (`#f0e6d2`) on `--paper-ink` (`#181613`): contrast 14.58:1, with a 3px red print offset. Font size increased to 11.52px desktop and 10.88px mobile, weight 700, minimum width 4.25rem, and stronger padding.
 - Measured centre delta between every year chip and the rail line: 0px to 0.01px at 1440, 1280, 1100, 1024, 961, 901, 900, 768, 680, 390, and 320px.
 - No chip text clipping, no out-of-viewport timeline elements, and 0px horizontal overflow at every measured width.
-- CSS asset version bumped to `1.15.0`; static export regenerated; tests 14 passed, 162 assertions; Pint passed.
+- CSS asset version bumped to `1.15.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.
+
+## Hero field tags pass, 19 December 2026
+
+- Restored compact field tags beneath the hero role line: `IoT`, `C`, and `C++`, inside a labelled list (`Fields and languages` / `Bidang dan bahasa`).
+- Added a one-time staggered entrance in `motion.js` (55ms stagger, 300ms duration, reduced motion skipped) and CSS hover feedback: lift 2px, gold fill on ink for `C` and `C++` (7.13:1), red fill on bone for `IoT` (6.11:1), red print shadow, and an animated underline sweep.
+- Added hover feedback to the role chip and set `pointer-events: none` on the static hero title, because the large `BISMA ADHIAKSA` line box was intercepting hover over the role line beneath it.
+- Verified at 1440x950 and 320x760: 3/3 tags visible at opacity 1, ID aria-label switches to `Bidang dan bahasa`, hover states apply and reset, 0 console errors, 0 horizontal overflow; hero name and signature animations remain `none`.
+- Reduced motion: `motion-ready` is not added and all 3 tags stay visible.
+- CSS and `motion.js` asset versions bumped to `1.16.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.

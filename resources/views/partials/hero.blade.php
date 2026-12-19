@@ -27,6 +27,17 @@
                 <span class="role-note" data-i18n="hero.roleNote">Flutter · Laravel · PHP · Dart</span>
             </div>
 
+            <ul
+                class="hero-tags"
+                aria-label="Fields and languages"
+                data-i18n-aria-label="hero.tagsLabel"
+                data-hero-tags
+            >
+                <li>IoT</li>
+                <li>C</li>
+                <li>C++</li>
+            </ul>
+
             <p class="hero-lede" data-i18n="hero.lede">{{ $profile['tagline'] }}</p>
 
             <div class="hero-actions">

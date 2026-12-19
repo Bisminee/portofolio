@@ -67,6 +67,30 @@
             }
         }
 
+        // Field tags enter after the name, then stay hoverable through CSS.
+        const heroTags = document.querySelector("[data-hero-tags]");
+        if (heroTags) {
+            const tags = [...heroTags.querySelectorAll("li")];
+            const tagTimeline = createTimeline({
+                defaults: { ease: easeInk },
+                onComplete: () => {
+                    heroTags.classList.add("is-revealed");
+                    clearInline(tags);
+                },
+            });
+            tagTimeline.add(
+                tags,
+                {
+                    opacity: [0, 1],
+                    y: [8, 0],
+                    scale: [0.96, 1],
+                    duration: timing(300),
+                    delay: stagger(timing(55)),
+                },
+                timing(120),
+            );
+        }
+
         // Section index reveal, triggered once per heading.
         const heads = [...document.querySelectorAll(".section-head")];
         const headParts = (head) =>

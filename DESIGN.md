@@ -44,7 +44,7 @@ Text rules:
 - **Great Vibes** appears once, as the static signature inside the hero portrait.
 - **Cinzel** is reserved for the gothic accent label in the intentionally blank legacy panel.
 
-The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or letter-by-letter animation. The calligraphic signature also stays static.
+The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or letter-by-letter animation. The calligraphic signature also stays static. The role chip and field tags (`IoT`, `C`, `C++`) below the name may hover and enter with a short stagger, but the name itself never animates.
 
 ## Layout and parts grid
 
