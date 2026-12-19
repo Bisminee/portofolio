@@ -18,7 +18,7 @@ The interface includes a persistent **EN / ID** switcher (localStorage), an evid
 | Styling | Hand-written CSS in `public/css/portfolio.css` |
 | Behaviour | Vanilla JavaScript plus local anime.js 5.1.0 for navigation, language switch, and dossier motion |
 | Database | SQLite locally; the public site is a static export with no runtime database |
-| Assets | Local WOFF2 fonts, original SVG illustrations, local anime.js bundle, no external CDN |
+| Assets | Local WOFF2 fonts, original dossier SVG illustrations generated with SVG.js and Rough.js, local anime.js bundle, no external CDN |
 | Build | No Node/npm step required |
 
 ## Local development
@@ -123,6 +123,7 @@ public/
 DESIGN.md                      Checked-in visual direction and accepted decisions
 site/                          Committed static export for GitHub Pages
 docs/                          Audit, organization research, assets, deployment, QA report
+tools/thumbnail-studio/        Optional SVG.js + Rough.js generator for dossier thumbnails and OG cover
 Dockerfile                     Optional self-hosted/paid Docker deployment
 ```
 

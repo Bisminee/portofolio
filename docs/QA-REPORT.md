@@ -301,3 +301,20 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Verified at 1440x950 and 320x760: 3/3 tags visible at opacity 1, ID aria-label switches to `Bidang dan bahasa`, hover states apply and reset, 0 console errors, 0 horizontal overflow; hero name and signature animations remain `none`.
 - Reduced motion: `motion-ready` is not added and all 3 tags stay visible.
 - CSS and `motion.js` asset versions bumped to `1.16.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.
+
+## Dossier thumbnail pass, 19 December 2026
+
+- Rebuilt the five project exhibit plates, placeholder, profile portrait, and OG cover with free-license tools: `@svgdotjs/svg.js` 3.2.11 (MIT), `roughjs` 4.6.6 (MIT), `svgo` 4.1.0 (MIT), `sharp` 0.35.6 (Apache-2.0), `svgdom` 0.1.30 (MIT), and `puppeteer-core` 26.3.0 (Apache-2.0) for local-font OG rendering.
+- Added optional generator and documentation at `tools/thumbnail-studio/`; the public site still has no Node build step at runtime.
+- New visual system: paper grain, double ink frame, centred case header, red file tab, registration marks, footer caption, red seals/stamps, tape, offset paper shadows, halftone patches, and rough ink accents.
+- Project plates:
+  - POS Tahu Morojoyo: receipt, face-check terminal, tofu cubes, branch nodes, and `OPEN TILL` control.
+  - Sera-Z: phone camera framing a shirt, palette bars, colour swatch card, neural path nodes, and `v1.0.0` tag.
+  - Flutter Architecture Lab: stacked UI, Domain, and Data sheets, layer connectors, phone screen, test flask, checkmark, and `WEEK 07` stamp.
+  - Machine Learning Practicals: scatter plot with labelled HDBSCAN cluster, confusion matrix card, ruled notebook, and `DATASET` label.
+  - Java Data Structures Lab: linked-list nodes with a removed middle node, binary tree, LIFO stack, FIFO queue, and `LAB 05` stamp.
+- Profile portrait: `FIELD PORTRAIT · FILE 00` plate with header, red tab, arch illustration, keystone, ravens, red moon, and plaque leaving the calligraphy overlay clear.
+- OG cover: 1200x630 PNG (45,191 bytes) rendered with local Anton, Lora, and JetBrains Mono from `og-cover.svg`; includes the `IoT`, `C`, `C++`, `Flutter`, `Laravel`, `PHP`, and `Dart` tags.
+- Updated English and Indonesian alt text in `ProjectSeeder`, `config/translations.php`, and `config/site.php`; refreshed the local database.
+- Verified in the real page at 1440x1000 and 320x760: 5/5 project images loaded, closed cards remain 400px high on desktop, 0 console errors, 0 horizontal overflow; OG PNG confirmed 1200x630.
+- Tests and Pint rerun after export; no new runtime dependency was added to the portfolio.

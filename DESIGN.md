@@ -80,6 +80,17 @@ The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or let
 - Blur is limited to the sticky header backdrop. Do not add glass cards, glass modals, or blurred panels.
 - Paper texture, halftone dots, and fine rules exist to support the printed-dossier motif. They are identity, not filler decoration.
 
+## Thumbnails
+
+Project thumbnails and the profile portrait share one **exhibit plate** system, generated with local SVG.js, Rough.js, SVGO, Sharp, and the site's font files:
+
+- Paper stock `#F0E6D2` with light grain, an ink outer frame, inner rule, registration marks, and rough pencil accents.
+- A centred ink header strip naming the case, a red file tab on the left, and a footer caption reading `ORIGINAL ILLUSTRATION · NOT A SCREENSHOT`.
+- Red seals, stamps, halftone patches, paper tape, offset card shadows, and rough ink hatching.
+- Project focal artwork stays in the central band so the desktop card crop still communicates the subject, while the full 4:3 plate reads on mobile and in exports.
+- The profile portrait uses the same system as `FIELD PORTRAIT · FILE 00`, with the archivist illustration framed by an arch, red tab, header strip, and lower plaque that leaves the signature overlay clear.
+- The Open Graph cover is the dossier cover sheet: ink ground, Anton title, role bar, field tags, Lora tagline, and a paper field-portrait card rendered with the site's local fonts.
+
 ## Motion
 
 MOTION 2 is deliberate and inspection-led. The motion personality is **Premium editorial with paper physicality**: calm, precise, low-amplitude, and grounded in case-file actions (plate, stamp, margin rule, folder, loupe, seal). No bounce, elastic, 3D tilt, or playful overshoot.
@@ -132,6 +143,7 @@ The ink/paper alternation is the narrative structure, not an optional skin. The 
 | Offset shadows and sharp corners | Suggests stacked paper and print plates instead of floating UI cards. |
 | Short inspection-led motion | Motion supports reading evidence and never competes with the content. |
 | Dark ink year chips on paper | Dates are the fastest way to locate an event, so high-contrast stamped chips make chronology scannable. |
+| Exhibit-plate thumbnails | A shared frame, header, stamp, and paper treatment make every project read as a case file rather than a generic icon. |
 | Anime.js for timelines only | Multi-part dossier sequences need precise choreography; simple hover and press stay in CSS. |
 | No Lottie runtime | Static ink art and CSS halftone already carry the identity; a Lottie runtime would add weight without serving the dossier. |
 | Fixed ink/paper theme | The chapter alternation is the identity; a single global theme would flatten it. |

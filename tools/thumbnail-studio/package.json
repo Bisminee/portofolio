@@ -1,0 +1,22 @@
+{
+  "name": "portfolio-thumbnail-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generates the printed-dossier SVG thumbnails and OG cover for the portfolio.",
+  "license": "MIT",
+  "scripts": {
+    "generate": "node generate.cjs",
+    "render-og": "node render-og.cjs",
+    "build": "node generate.cjs && node render-og.cjs"
+  },
+  "dependencies": {
+    "@svgdotjs/svg.js": "^3.2.11",
+    "roughjs": "^4.6.6",
+    "sharp": "^0.35.6",
+    "svgdom": "^0.1.30",
+    "svgo": "^4.1.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}
