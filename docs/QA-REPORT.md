@@ -318,3 +318,32 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Updated English and Indonesian alt text in `ProjectSeeder`, `config/translations.php`, and `config/site.php`; refreshed the local database.
 - Verified in the real page at 1440x1000 and 320x760: 5/5 project images loaded, closed cards remain 400px high on desktop, 0 console errors, 0 horizontal overflow; OG PNG confirmed 1200x630.
 - Tests and Pint rerun after export; no new runtime dependency was added to the portfolio.
+
+## Illustration readability and signature revision, 19 December 2026
+
+- Applied the approved anti-slop illustration revision to all five project plates, the placeholder, the hero portrait, and the OG cover.
+- Removed from the project plates and portrait: case header strips, footer captions, vertical margin labels, red seals and stamps, duplicate case tabs, and all microtext. Each project plate now carries one case marker only: the red numbered tab on the left.
+- Project plates and the portrait now contain 0 `<text>` elements and 0 `font-family` references. Tab numerals (1 to 5 and 00) are Anton glyph outlines baked into SVG paths; the placeholder keeps the single `UNFILED` word; the OG cover keeps its typography because `og-cover.png` is rendered with the local Anton, Lora, and JetBrains Mono files.
+- Focal hierarchy:
+  - POS: face-check frame, keypad, till button icon, and receipt marks centred; `BRANCH NODES`, `OPEN TILL`, seal, stamp, and hachure removed.
+  - Sera-Z: `v1.0.0` tag, outfit tag text, swatch caption, and `ON-DEVICE` label replaced by a hanger icon, garment icon, and a centred six-chip swatch grid.
+  - Flutter: sheet titles and block labels replaced by structure marks; folder tabs kept; layer arrows moved to x=314 so they clear the tabs; single connector to the phone; `WEEK 07` stamp, seal, and duplicate connector removed.
+  - Machine Learning: plot titles, `HDBSCAN`, `DATASET`, notebook labels, seal, stamp, and hachure removed; matrix grid centred in its card; result check badge centred in the notebook footer.
+  - Java: `REMOVE MIDDLE NODE`, `TREE`, `LIFO`, `FIFO`, seal, stamp, tape, and decorative strokes removed; linked list, tree, stack, and queue remain on the grid.
+- Portrait: removed `FIELD PORTRAIT`, `ORIGINAL INK`, and `PORTRAIT FILE` text, vertical labels, and margin strokes; archivist panel lightened to `#1C1A19` with gold hood rim light and bone shoulder folds; lower plaque cleared on the right for the signature label.
+- Placeholder: sub-lines and `TO BE FILED` text removed; `UNFILED` centred in the folder; `?` rebuilt as a geometric path scaled to 0.8 and centred inside the ring.
+- Centering and safe margins (pixel measurement on rendered SVGs):
+  - Project tabs 1 to 5 and portrait tab 00: centre delta at most 0.5 px on both axes; tab numerals 34 px tall, `00` 38 px wide.
+  - Placeholder `UNFILED`: centre delta (1.5, 0.5) px. `?` glyph: bbox centre delta (0, -1) px, max glyph radius 29.2 px against inner ring minimum radius 41.2 px, margin 12.1 px.
+  - OG role bar: centre delta (-1, +1) px; 7 tags: at most 0.7 px horizontal and 0.5 px vertical; vertical `CASE FILES` tab: (0, 0); card header: (-1, +0.5) px; seal `00`: bbox centre delta (-0.63, 0) px, max glyph radius 13.73 px against inner ring minimum radius 19.76 px, radial margin 6.03 px.
+- Static signature: `.hero-plate` is a size container; `.plate-signature` is a static ink label in the right half of the portrait plaque with a 1 px gold border, gold inner hairline, ink fill, blood-red print offset shadow, and dark text-shadow on gold Great Vibes. No animation, transition, transform, or hover (computed animation `none`, transition `0s`, transform `none`). Verified at 1440, 1024, 901, 680, 480, and 320 px: the label is 121x27 px at 1440 (font 19.58 px) and 71x15 px at 320 (font 11.39 px); its tightest margins to the plaque are 2.61 px top and 2.63 px bottom at 1440, 1.84 px top, 1.08 px bottom, and 3.05 px right at 320, with at least 18.27 px between its left edge and the plaque midpoint. Reduced motion and JavaScript disabled: signature visible and static, hero plate opacity 1.
+- Alt text rewritten in `ProjectSeeder.php`, `config/translations.php`, and `config/site.php`: EN projects 104 to 113 characters, ID projects 101 to 107, portrait 106 in both languages. Local database refreshed with `migrate:fresh --seed --force`.
+- Real page checks at 1440x1000 and 320x760, plus a width sweep from 320 to 1440 px:
+  - 0 console errors and 0 px horizontal overflow at 320, 360, 375, 390, 414, 768, 900, 901, 1024, 1280, and 1440 px.
+  - Closed project cards stay 400 px high at 901, 1024, 1280, and 1440 px; artwork columns measure 320 px (featured) and 213 px (supporting) at 1440 px; card artwork is 278 px wide at 320 px.
+  - Opening a project hides its artwork and the details fill the card (1278 of 1280 px at desktop, 278 of 280 px at mobile); progress reads `1 / 5 FILES OPENED`.
+  - All 31 rendered images declare width and height; 24 unique image sources resolve HTTP 200; 5/5 project plates and the hero portrait load; hero tags still hover and `IoT`, `C`, `C++` stay visible in both languages.
+  - Exported `site/index.html` includes CSS `?v=1.17.0` and the new alt text; `site/404.html` includes CSS `?v=1.17.0`; `site/images` hashes match `public/images`.
+- Static checks: 8 SVG files parse as XML; project plates and portrait have 0 `<text>` elements; placeholder has 1 (`UNFILED`); the OG SVG has 20 cover text elements. OG PNG is 1200x630, 44,891 bytes. Em dash scan over 83 source, documentation, and export files returned 0 hits (excluding vendor Filament JavaScript).
+- Tests: 14 passed, 165 assertions; Pint passed.
+- Not measured: Lighthouse scores, real-device performance, and browsers other than headless Chrome. The signature label uses container query units (`cqw`), supported in Chrome 105+, Safari 16+, and Firefox 110+.

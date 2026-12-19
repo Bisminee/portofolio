@@ -21,7 +21,7 @@ return [
         'availability' => 'Open to conversations about mobile development, web systems, and full-stack collaboration.',
         'email' => null,
         'portrait' => 'images/hero-portrait.svg',
-        'portrait_alt' => 'Original ink illustration of a hooded figure beneath a gothic arch with a raven, presented as a printed dossier field-portrait plate, not a photograph of the portfolio owner.',
+        'portrait_alt' => 'Ink illustration of a hooded archivist beneath a gothic arch and blood moon with ravens; not a photograph.',
         'intro' => [
             'My public work pairs Flutter interfaces with Laravel systems: routing, state, schema design, admin panels, and the rules that keep an application predictable when it grows.',
             'Most of these projects started as coursework or team builds. I leave that context in. The repositories show migrations, refactors, and unfinished work; where ownership is unclear, the case file says so.',

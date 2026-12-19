@@ -3792,20 +3792,34 @@ html.motion-ready .section-head:not(.is-revealed) .section-lead {
     display: block;
 }
 
+/* Static ink label seated in the right half of the portrait plaque.
+   cqw tracks the plate width so the label stays inside the plaque at every size. */
+.hero-plate {
+    container-type: inline-size;
+}
+
 .plate-signature {
     position: absolute;
-    display: inline-block;
-    width: max-content;
-    right: 1.45rem;
-    bottom: 2.35rem;
+    right: calc(7.33px + 11.11cqw);
+    bottom: calc(8.23px + 7.505cqw);
     z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 6.04cqw;
+    padding: 0 1.35cqw;
+    background: var(--ink);
+    border: 1px solid var(--gold);
+    box-shadow:
+        inset 0 0 0 2px var(--ink),
+        inset 0 0 0 3px rgba(185, 154, 99, 0.5),
+        0.55cqw 0.55cqw 0 var(--blood);
     color: var(--gold);
     font-family: "Great Vibes", "Segoe Script", cursive;
-    font-size: clamp(1.6rem, 2.35vw, 2.3rem);
+    font-size: 4.45cqw;
     line-height: 1;
-    text-shadow: 0 1px 0 rgba(16, 16, 16, 0.8);
-    transform: rotate(-4deg);
-    transform-origin: right center;
+    white-space: nowrap;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.9);
     pointer-events: none;
 }
 

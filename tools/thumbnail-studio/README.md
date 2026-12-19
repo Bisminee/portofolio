@@ -30,3 +30,10 @@ Copy the generated files into `public/images/` (OG PNG included), refresh seed d
 `render-og.cjs` uses `PORTFOLIO_ROOT` for the repository root when set, otherwise two levels above this folder. It uses `CHROME_PATH` when set, otherwise `C:\Program Files\Google\Chrome\Application\chrome.exe` on Windows.
 
 The artwork uses the site palette: ink `#101010`, paper `#F0E6D2`, gold `#B99A63`, blood red `#9F252D`, and bone `#F0E6D2`.
+
+## Artwork rules
+
+- Project plates and the hero portrait are text-free; names and descriptions live in HTML alt text. The placeholder keeps one large `UNFILED` word, and the OG cover keeps cover typography rendered with the local fonts.
+- Each project plate carries one case marker: the red numbered tab on the left. Header strips, footer captions, margin labels, seals, and stamps are intentionally left out. The tab numerals are Anton glyph outlines (SIL Open Font License) baked into SVG paths so no live font or `<text>` element ships in the project plates or portrait.
+- Text inside a box uses `centerBoxText` (centred on both axes, letter-spacing compensated). Marks inside a circle, such as the placeholder `?` and the OG `00` seal, stay centred with a margin from the inner ring.
+- The calligraphic hero signature is not part of the portrait SVG; it is the static `.plate-signature` HTML label in `public/css/portfolio.css`.

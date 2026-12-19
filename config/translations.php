@@ -44,7 +44,7 @@ return [
         'hero.note' => 'Setiap proyek tertaut ke repositori publik. Pekerjaan tim dan tugas kuliah ditandai.',
         'hero.artLabel' => 'Ilustrasi orisinal',
         'hero.artCaption' => 'Bukan foto. Tinta, halftone, dan seekor gagak.',
-        'hero.artAlt' => 'Ilustrasi tinta orisinal sosok berjubah di bawah lengkungan gotik dengan gagak, disajikan sebagai pelat potret dossier, bukan foto pemilik portofolio.',
+        'hero.artAlt' => 'Ilustrasi tinta sosok berjubah di bawah lengkungan gotik dan bulan merah dengan gagak; bukan foto pemilik.',
         'hero.stampPublic' => 'PORTFOLIO',
         'hero.stampWork' => '2026',
         'hero.turnPage' => 'Karya pilihan',
@@ -202,7 +202,7 @@ return [
                 'Repositori berisi aplikasi lengkap, kumpulan migrasi, dan lapisan resource Filament. Tidak ada metrik produksi yang dipublikasikan, karena itu tidak ada klaim di sini.',
             ],
             'evidence_note' => 'Repositori tim. Commit dan merge muncul di akun Bisminee bersama kontributor lain; kepemilikan per fitur tidak terdokumentasi, jadi berkas kasus ini menjelaskan sistem tanpa mengklaim karya tunggal.',
-            'art_alt' => 'Pelat berkas kasus orisinal: struk, terminal kasir dengan layar pemeriksaan wajah, kubus tahu, dan node cabang dalam tinta dan halftone. Bukan tangkapan layar aplikasi.',
+            'art_alt' => 'Ilustrasi tinta terminal POS tahu dengan layar pemeriksaan wajah, struk, kubus tahu, dan node cabang.',
         ],
 
         'sera-z' => [
@@ -233,7 +233,7 @@ return [
             'demo_label' => 'Unduh APK v1.0.0',
             'demo_note' => 'Android 7.0+; sideload diperlukan. Rilis fondasi; fitur ML masih dikerjakan.',
             'evidence_note' => 'Proyek tim Kelompok 2. Kontribusi app-foundation terlihat di akun Bisminee. Integrasi ML di branch dev adalah kerja tim dan masih berlangsung; berkas kasus ini tidak mengklaimnya selesai atau dikerjakan sendiri.',
-            'art_alt' => 'Pelat berkas kasus orisinal: ponsel yang membingkai kemeja, contoh warna, jalur neural, dan tag v1.0.0 dalam tinta. Bukan tangkapan layar aplikasi.',
+            'art_alt' => 'Ilustrasi tinta ponsel yang membingkai kemeja, tag baju, contoh warna, dan node neural di cakram merah.',
         ],
 
         'flutter-architecture-lab' => [
@@ -258,7 +258,7 @@ return [
                 'Commit minggu 7 menunjukkan refactor selesai, test suite, dan bukti sebelum/sesudah dalam riwayat yang sama.',
             ],
             'evidence_note' => 'Repositori tugas kuliah solo. Klaim di atas berasal dari riwayat commit minggu 7 dan README repositori; tidak ada nilai atau hasil performa yang diklaim.',
-            'art_alt' => 'Pelat berkas kasus orisinal: lembar UI, Domain, dan Data bertumpuk di samping ponsel, labu uji, dan tanda centang. Bukan tangkapan layar aplikasi.',
+            'art_alt' => 'Ilustrasi tinta tiga lembar antarmuka bertumpuk dengan tab folder di samping ponsel, labu uji, dan centang.',
         ],
 
         'machine-learning-practicals' => [
@@ -282,7 +282,7 @@ return [
                 'Enam folder praktikum ada di repositori publik, dari dasar hingga clustering. Tidak ada satu skor benchmark yang diklaim karena notebook menangani tugas berbeda.',
             ],
             'evidence_note' => 'Repositori tugas kuliah solo. Isi notebook diperiksa untuk langkah preprocessing dan penggunaan library yang dijelaskan di sini.',
-            'art_alt' => 'Pelat berkas kasus orisinal: scatter plot dengan klaster HDBSCAN berlabel, kartu confusion matrix, dan halaman notebook bergaris dalam tinta. Bukan tangkapan layar aplikasi.',
+            'art_alt' => 'Ilustrasi tinta scatter plot dengan klaster dilingkari, kartu confusion matrix, dan buku catatan bergaris.',
         ],
 
         'java-data-structures' => [
@@ -305,7 +305,7 @@ return [
                 'Repositori menyimpan implementasi dan laporan praktikum dari mata kuliah, termasuk simulasi layanan berbasis queue.',
             ],
             'evidence_note' => 'Repositori tugas kuliah solo. Nama file, implementasi, dan laporan praktikum ditinjau; tidak ada nilai yang diklaim.',
-            'art_alt' => 'Pelat berkas kasus orisinal: node linked-list dengan node tengah yang dihapus, binary tree, stack LIFO, dan queue FIFO sebagai skema tinta. Bukan tangkapan layar aplikasi.',
+            'art_alt' => 'Ilustrasi tinta node linked-list dengan node tengah dicoret, pohon biner, stack, dan queue di kertas grid.',
         ],
     ],
 

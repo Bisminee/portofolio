@@ -41,7 +41,7 @@ Text rules:
 - **Lora** is the editorial voice: section, case, activity, contact, and timeline headings, plus body copy. Its serif forms carry the printed-dossier character and long-form readability.
 - **Anton** is a marker voice, not the section-heading font: monogram, brand name, footer mark, large profile facts, and the 404 numeral.
 - **JetBrains Mono** carries metadata, labels, counts, tags, and technical annotations. Keep mono text short; do not set long prose in it.
-- **Great Vibes** appears once, as the static signature inside the hero portrait.
+- **Great Vibes** appears once, as the static signature label seated in the hero portrait plaque.
 - **Cinzel** is reserved for the gothic accent label in the intentionally blank legacy panel.
 
 The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or letter-by-letter animation. The calligraphic signature also stays static. The role chip and field tags (`IoT`, `C`, `C++`) below the name may hover and enter with a short stagger, but the name itself never animates.
@@ -84,12 +84,14 @@ The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or let
 
 Project thumbnails and the profile portrait share one **exhibit plate** system, generated with local SVG.js, Rough.js, SVGO, Sharp, and the site's font files:
 
-- Paper stock `#F0E6D2` with light grain, an ink outer frame, inner rule, registration marks, and rough pencil accents.
-- A centred ink header strip naming the case, a red file tab on the left, and a footer caption reading `ORIGINAL ILLUSTRATION · NOT A SCREENSHOT`.
-- Red seals, stamps, halftone patches, paper tape, offset card shadows, and rough ink hatching.
-- Project focal artwork stays in the central band so the desktop card crop still communicates the subject, while the full 4:3 plate reads on mobile and in exports.
-- The profile portrait uses the same system as `FIELD PORTRAIT · FILE 00`, with the archivist illustration framed by an arch, red tab, header strip, and lower plaque that leaves the signature overlay clear.
-- The Open Graph cover is the dossier cover sheet: ink ground, Anton title, role bar, field tags, Lora tagline, and a paper field-portrait card rendered with the site's local fonts.
+- Paper stock `#F0E6D2` with light grain, an ink outer frame, inner rule, registration marks, and restrained rough pencil accents.
+- Each project plate carries one dominant case marker: a simplified red file tab with its case number on the left. No header strip, footer caption, vertical margin label, seal, stamp, or duplicate case marker.
+- Project plates and the portrait are text-free vector art. Meaningful names and descriptions live in HTML alt text (101 to 113 characters, EN and ID), not inside the artwork. The placeholder keeps the single large word `UNFILED`; the OG cover keeps typography because it is rendered to a PNG with local fonts.
+- Text inside a box is centred on both axes of that box, with letter-spacing compensated so the glyph block is visually centred. Text or a glyph inside a circle is centred with a safe margin from the inner ring; the placeholder `?` is a geometric path sized to leave at least 12 px inside its ring, and the OG seal is a number-only `00` sized to leave at least a quarter of the inner radius clear.
+- One focal cluster dominates each composition: receipt and terminal for POS, phone and shirt for Sera-Z, the three layer sheets and phone for Flutter, the scatter plot for Machine Learning, and the linked-list group for Java. Halftone, tape, and rough marks stay secondary.
+- The portrait archivist reads against the dark arch panel through a lighter panel ground, gold rim light on the hood, and bone shoulder fold lines.
+- The hero signature is an HTML label seated inside the right half of the portrait's ink plaque: gold border and inner hairline, ink fill, blood-red print offset shadow, and a dark text-shadow on gold Great Vibes. It is static with no entrance animation, hover, or transition, and sizes in container query units so it stays inside the plaque from 1440 px down to 320 px.
+- The Open Graph cover is the dossier cover sheet: ink ground, Anton title, centred role bar, field tags, Lora tagline, and a paper field-portrait card rendered with the site's local fonts.
 
 ## Motion
 
@@ -143,7 +145,7 @@ The ink/paper alternation is the narrative structure, not an optional skin. The 
 | Offset shadows and sharp corners | Suggests stacked paper and print plates instead of floating UI cards. |
 | Short inspection-led motion | Motion supports reading evidence and never competes with the content. |
 | Dark ink year chips on paper | Dates are the fastest way to locate an event, so high-contrast stamped chips make chronology scannable. |
-| Exhibit-plate thumbnails | A shared frame, header, stamp, and paper treatment make every project read as a case file rather than a generic icon. |
+| Exhibit-plate thumbnails | A shared frame, single red case tab, and paper treatment make every project read as a case file while keeping the artwork readable at card size. |
 | Anime.js for timelines only | Multi-part dossier sequences need precise choreography; simple hover and press stay in CSS. |
 | No Lottie runtime | Static ink art and CSS halftone already carry the identity; a Lottie runtime would add weight without serving the dossier. |
 | Fixed ink/paper theme | The chapter alternation is the identity; a single global theme would flatten it. |
