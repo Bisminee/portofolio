@@ -27,11 +27,11 @@
     <meta name="twitter:image" content="{{ asset('images/og-cover.png') }}">
     @yield('head')
 
-    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
+    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}?v=2">
     <link rel="preload" href="{{ asset('fonts/anton-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ asset('fonts/lora-400-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ asset('fonts/great-vibes-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.19.0">
+    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=1.20.0">
 
     <script>
         document.documentElement.classList.add('m-enter');

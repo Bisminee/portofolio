@@ -3,7 +3,7 @@
 <footer class="site-footer">
     <div class="shell footer-grid">
         <div class="footer-brand">
-            <span class="footer-mono" aria-hidden="true">BA</span>
+            <x-brand-mark class="footer-mark" />
             <div>
                 <p class="footer-name">{{ $profile['name'] }}</p>
                 <p class="footer-role" data-i18n="footer.role">{{ $profile['title'] }} · {{ $profile['location'] }}</p>

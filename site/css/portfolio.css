@@ -211,18 +211,10 @@ summary {
 }
 
 .brand-mark {
-    display: grid;
-    place-items: center;
+    display: block;
+    flex: none;
     width: 40px;
-    height: 44px;
-    background: var(--blood);
-    border: 1px solid var(--gold);
-    color: var(--bone);
-    font-family: var(--font-display);
-    font-size: 1.2rem;
-    letter-spacing: 0.02em;
-    line-height: 1;
-    clip-path: polygon(0 0, 100% 0, 100% 82%, 50% 100%, 0 82%);
+    height: auto;
 }
 
 .brand-copy {
@@ -2329,17 +2321,11 @@ summary {
     align-items: center;
 }
 
-.footer-mono {
-    display: grid;
-    place-items: center;
+.footer-mark {
+    display: block;
+    flex: none;
     width: 42px;
-    height: 48px;
-    border: 1px solid var(--gold);
-    color: var(--bone);
-    font-family: var(--font-display);
-    font-size: 1.15rem;
-    clip-path: polygon(0 0, 100% 0, 100% 84%, 50% 100%, 0 84%);
-    background: var(--charcoal);
+    height: auto;
 }
 
 .footer-name {

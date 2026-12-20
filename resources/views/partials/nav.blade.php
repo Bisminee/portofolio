@@ -13,7 +13,7 @@
 <header class="site-header" data-header>
     <div class="shell nav-shell">
         <a class="brand" href="#top">
-            <span class="brand-mark" aria-hidden="true">BA</span>
+            <x-brand-mark class="brand-mark" />
             <span class="brand-copy">
                 <span class="brand-name">{{ $profile['name'] }}</span>
                 <span class="brand-sub" data-i18n="brand.sub">Mobile &amp; web / Indonesia</span>

@@ -366,3 +366,12 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Regression checks rerun: signature label geometry unchanged at 1440 to 320 px (121x27 px label, margins 2.61 px top and 2.63 px bottom at 1440); Practice skill chip hover still reaches the ink state with none clipped (27/27).
 - CSS asset version bumped to `1.19.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.
 - Not measured: Lighthouse scores, real-device performance, and browsers other than headless Chrome. The masks use `mask-image` with a corner custom property, matching the modern-browser baseline already required by the signature label (`cqw`).
+
+## Case Tab brand mark redesign, 20 December 2026
+
+- Replaced the shield/pennant brand mark (CSS `clip-path` plus live Anton text, which cut the gold border along the bottom chevron) with the Case Tab mark: a 44x48 SVG file tab in blood red (`#9F252D`) with a full 2px gold border (`#B99A63`), a gold dog-ear fold at the bottom-right with a 1.4px ink stroke, a 13x1.8 gold rule at the bottom-left, and `BA` baked from Anton outlines (SIL Open Font License) into one bone-coloured path (`#F0E6D2`).
+- Added `resources/views/components/brand-mark.blade.php`, used by the header (`nav.blade.php`, `.brand-mark` 40px wide, 43.63px tall) and the footer (`footer.blade.php`, `.footer-mark` 42px wide, 45.81px tall); removed the old `.footer-mono` rule. Header height stays 75px on desktop and 67px on mobile.
+- Rebuilt `public/favicon.svg` from the same geometry scaled 1.15 into a 64x64 ink tile with no `<text>` element and no Impact fallback; the favicon link now carries `?v=2` for cache busting.
+- Verified at 1440x1000 and 320x760: the mark renders as inline SVG with 3 paths and 0 `<text>` elements in header and footer, the old text monogram is gone, 0 console errors, 0 px horizontal overflow; header, footer, and favicon were checked visually, including a 16px favicon downsample. Exported `site/index.html`, `site/404.html`, and `site/favicon.svg` carry the new mark.
+- CSS asset version bumped to `1.20.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.
+- Not measured: favicon caching in previously visited browsers (mitigated with `?v=2`) and real-device rendering beyond the 16px downsample.

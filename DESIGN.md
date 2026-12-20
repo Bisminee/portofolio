@@ -13,6 +13,8 @@ The page alternates two surfaces:
 
 Repeated motifs are thin antique-gold rules, halftone dots, red editorial marks, numbered sections (01 to 06), file labels, and evidence notes. Each device must carry hierarchy or orientation. Do not add decorative badges, pill clusters, fake terminals, stat rows, testimonials, or generic icons.
 
+The brand mark is the **Case Tab**: a blood-red file tab with a full antique-gold border, a gold dog-ear fold at the bottom-right, a short gold rule at the bottom-left, and `BA` drawn from Anton outlines baked into SVG paths (no live font). One Blade component renders it in the header and footer, and `favicon.svg` repeats the same geometry on an ink tile. Do not return to the clipped shield, the plain live-text monogram, or an Impact fallback in the favicon.
+
 Copy states what the repositories and documents show. Ownership is explicit (`Team project`, `Coursework`, `Personal project`). Never invent metrics, rankings, clients, testimonials, or results.
 
 ## Palette
