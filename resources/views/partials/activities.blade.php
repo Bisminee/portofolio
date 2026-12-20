@@ -30,7 +30,7 @@
             title="Outside the code"
             title-key="activities.title"
             id="activities-title"
-            lead="Organizations, competitions, community work, and creative practice. Documentation is linked where it exists."
+            lead="Organizations, competitions, community work, and creative practice."
             lead-key="activities.lead"
         />
 

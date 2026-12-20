@@ -21,8 +21,6 @@
             title="Selected work"
             title-key="projects.title"
             id="projects-title"
-            lead="Five builds with code, documentation, and a clear record of who did what. Team work and coursework are marked."
-            lead-key="projects.lead"
         />
 
         @if ($projects->isEmpty())
@@ -204,9 +202,6 @@
             </div>
 
             <div class="projects-foot">
-                <p data-i18n="projects.footnote">
-                    Every file links to its public repository. A demo link appears only for a verified live deployment.
-                </p>
                 <a
                     class="text-link"
                     href="https://github.com/Bisminee?tab=repositories"

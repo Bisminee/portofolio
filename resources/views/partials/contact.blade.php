@@ -9,7 +9,7 @@
             title="Get in touch"
             title-key="contact.title"
             id="contact-title"
-            lead="For work, collaboration, or a question, reach me on GitHub."
+            lead="For work, collaboration, or a question, reach me on GitHub, Instagram, or LinkedIn."
             lead-key="contact.lead"
         />
 
@@ -19,7 +19,7 @@
                 <h3 data-i18n="contact.heading">Tell me what you are building.</h3>
                 <p class="contact-text" data-i18n="contact.text">
                     I work on Flutter apps, Laravel systems, and the architecture between them.
-                    Send a GitHub issue or message with the problem and scope.
+                    Send a message with the problem and scope.
                 </p>
                 <p class="contact-availability">
                     <span class="status-dot" aria-hidden="true"></span>
@@ -45,6 +45,36 @@
                     <span class="sr-only" data-i18n="a11y.newTab">(opens in a new tab)</span>
                 </a>
 
+                <a
+                    class="contact-channel"
+                    href="{{ $profile['instagram'] }}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="contact-channel-icon"><x-site-icon name="instagram" :size="20" /></span>
+                    <span class="contact-channel-copy">
+                        <span class="channel-label" data-i18n="contact.instagram">Instagram</span>
+                        <span class="channel-value">{{ $profile['instagram_label'] }}</span>
+                    </span>
+                    <x-site-icon name="arrow-up-right" :size="18" />
+                    <span class="sr-only" data-i18n="a11y.newTab">(opens in a new tab)</span>
+                </a>
+
+                <a
+                    class="contact-channel"
+                    href="{{ $profile['linkedin'] }}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="contact-channel-icon"><x-site-icon name="linkedin" :size="20" /></span>
+                    <span class="contact-channel-copy">
+                        <span class="channel-label" data-i18n="contact.linkedin">LinkedIn</span>
+                        <span class="channel-value">{{ $profile['linkedin_label'] }}</span>
+                    </span>
+                    <x-site-icon name="arrow-up-right" :size="18" />
+                    <span class="sr-only" data-i18n="a11y.newTab">(opens in a new tab)</span>
+                </a>
+
                 <div class="contact-channel contact-channel--static">
                     <span class="contact-channel-icon"><x-site-icon name="map-pin" :size="20" /></span>
                     <span class="contact-channel-copy">
@@ -54,8 +84,8 @@
                 </div>
 
                 <p class="contact-fineprint" data-i18n="contact.fineprint">
-                    No contact form and no email address are published here. GitHub is the only verified
-                    channel; an email will be added only when one is confirmed.
+                    No contact form or public email address is published here. GitHub, Instagram, and
+                    LinkedIn are the listed channels; an email will be added only when one is confirmed.
                 </p>
 
                 <a

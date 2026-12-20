@@ -9,8 +9,6 @@
             title="Timeline"
             title-key="journey.title"
             id="journey-title"
-            lead="Repository activity from August 2024 to October 2026. Employment and education are omitted until confirmed."
-            lead-key="journey.lead"
         />
 
         <ol class="timeline">

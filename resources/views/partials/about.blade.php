@@ -33,9 +33,14 @@
                     <h3 class="panel-title" data-i18n="about.notes">Field notes</h3>
                     <dl class="facts">
                         @foreach ($facts as $fact)
-                            <div class="fact">
+                            <div class="fact {{ ! empty($fact['wide']) ? 'fact--wide' : '' }}">
                                 <dt data-i18n="about.fact.{{ $loop->index }}">{{ $fact['label'] }}</dt>
-                                <dd>{{ $fact['value'] }}</dd>
+                                <dd>
+                                    {{ $fact['value'] }}
+                                    @if (! empty($fact['detail']))
+                                        <span class="fact-detail" @if (! empty($fact['detail_key'])) data-i18n="{{ $fact['detail_key'] }}" @endif>{{ $fact['detail'] }}</span>
+                                    @endif
+                                </dd>
                             </div>
                         @endforeach
                     </dl>
@@ -55,7 +60,7 @@
 
                 <p class="aside-note">
                     <x-site-icon name="map-pin" :size="14" />
-                    <span data-i18n="about.aside">Indonesia. Education and employment details are omitted until confirmed.</span>
+                    <span data-i18n="about.aside">Indonesia. Employment details are omitted until confirmed.</span>
                 </p>
             </aside>
         </div>

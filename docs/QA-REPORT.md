@@ -375,3 +375,17 @@ Audit mode: AFTER. Scope: source, local headless Chrome at 1440x1000 and 320x800
 - Verified at 1440x1000 and 320x760: the mark renders as inline SVG with 3 paths and 0 `<text>` elements in header and footer, the old text monogram is gone, 0 console errors, 0 px horizontal overflow; header, footer, and favicon were checked visually, including a 16px favicon downsample. Exported `site/index.html`, `site/404.html`, and `site/favicon.svg` carry the new mark.
 - CSS asset version bumped to `1.20.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.
 - Not measured: favicon caching in previously visited browsers (mitigated with `?v=2`) and real-device rendering beyond the 16px downsample.
+
+## Profile content and channels update, 20 December 2026
+
+- Education added to About field notes as a full-width row: `Politeknik Negeri Malang`, with `Information Technology Department · D4 Informatics Engineering` in English and `Jurusan Teknologi Informasi · Prodi D4 Teknik Informatika` in Indonesian. The About aside note now omits only employment details.
+- Removed the requested copy in both languages:
+  - Projects section lead ("Five builds..." / "Lima proyek...") and the Projects footer note ("Every file links..." / "Setiap berkas terhubung..."); the footer keeps only the right-aligned `Browse all repositories` link, and the `projects.lead` and `projects.footnote` translation keys are removed.
+  - Practice lead tail "No percentages." / "Tanpa persentase." and the entire "Evidence base..." / "Basis bukti..." footnote, including its markup, translation key, and CSS rules.
+  - Activities lead second sentence "Documentation is linked where it exists." / "Dokumentasi ditautkan jika tersedia.".
+  - Timeline section lead ("Repository activity..." / "Aktivitas repositori...").
+- Practice skills: Languages now has 7 chips (added `C`, `C++`); Data & infrastructure has 6 chips (added `IoT`); 30 chips total across the four panels, and the 30/30 hover sweep still passes with none clipped.
+- Contact channels: added linked Instagram (`https://www.instagram.com/bisma_.a/`, value `@bisma_.a`) and LinkedIn (`https://www.linkedin.com/in/bisma-adhiaksa-679966332/`, value `Bisma Adhiaksa`) rows after GitHub, with Instagram and LinkedIn icons added to `site-icon.blade.php`; channel rows are 63 px high on mobile (above the 44 px tap target). Contact lead, text, and fineprint now refer to GitHub, Instagram, and LinkedIn in both languages. The conversation line reads "Open to conversations about mobile development, web systems, IoT, and full-stack collaboration." (ID: "Terbuka untuk percakapan tentang pengembangan mobile, sistem web, IoT, dan kolaborasi full-stack.").
+- Verified in EN and ID: all removed strings absent, education and channel links present, 0 console errors, 0 px horizontal overflow at 320, 360, 375, 390, 414, 680, 768, 900, 901, 1024, 1280, and 1440 px; closed project cards stay 400 px at desktop; About, Practice, Projects footer, and Contact checked visually at desktop and mobile.
+- CSS asset version bumped to `1.21.0`; static export regenerated; tests 14 passed, 165 assertions; Pint passed.
+- Not measured: external destination availability beyond the saved URLs (LinkedIn profile URL located publicly; Instagram handle supplied by the owner).

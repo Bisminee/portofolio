@@ -9,7 +9,7 @@
             title="Practice"
             title-key="skills.title"
             id="skills-title"
-            lead="Languages, frameworks, and tools I have used in documented work. No percentages."
+            lead="Languages, frameworks, and tools I have used in documented work."
             lead-key="skills.lead"
         />
 
@@ -27,12 +27,5 @@
                 </section>
             @endforeach
         </div>
-
-        <p class="skills-footnote">
-            <span aria-hidden="true">◆</span>
-            <span data-i18n="skills.footnote">
-                Evidence base: repository languages, manifests, migrations, README files, and commit history reviewed in October 2026.
-            </span>
-        </p>
     </div>
 </section>

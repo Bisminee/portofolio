@@ -5,9 +5,9 @@ return [
     |--------------------------------------------------------------------------
     | Public profile
     |--------------------------------------------------------------------------
-    | Only verified information is published here. The GitHub profile does not
-    | expose a name, bio, location, email, or website, so no email or social
-    | handle is invented. Update this file when those details are confirmed.
+    | Only verified information is published here. Social links and education
+    | details are confirmed by the portfolio owner. Update this file when those
+    | details change.
     */
     'profile' => [
         'name' => 'Bisma Adhiaksa',
@@ -16,9 +16,13 @@ return [
         'location' => 'Indonesia',
         'github' => 'https://github.com/Bisminee',
         'github_label' => 'github.com/Bisminee',
+        'instagram' => 'https://www.instagram.com/bisma_.a/',
+        'instagram_label' => '@bisma_.a',
+        'linkedin' => 'https://www.linkedin.com/in/bisma-adhiaksa-679966332/',
+        'linkedin_label' => 'Bisma Adhiaksa',
         'tagline' => 'I build mobile and web software: Flutter interfaces, Laravel systems, and the data layers that connect them.',
         'microcopy' => 'Every project links to a public repository. Team work and coursework are marked.',
-        'availability' => 'Open to conversations about mobile development, web systems, and full-stack collaboration.',
+        'availability' => 'Open to conversations about mobile development, web systems, IoT, and full-stack collaboration.',
         'email' => null,
         'portrait' => 'images/hero-portrait.svg',
         'portrait_alt' => 'Ink illustration of a hooded archivist beneath a gothic arch and blood moon with ravens; not a photograph.',
@@ -39,6 +43,13 @@ return [
         ['label' => 'Case files published', 'value' => '05'],
         ['label' => 'Primary stack', 'value' => 'Flutter · Laravel'],
         ['label' => 'Based in', 'value' => 'Indonesia'],
+        [
+            'label' => 'Education',
+            'value' => 'Politeknik Negeri Malang',
+            'detail' => 'Information Technology Department · D4 Informatics Engineering',
+            'detail_key' => 'about.fact.5',
+            'wide' => true,
+        ],
     ],
 
     /*
@@ -53,7 +64,7 @@ return [
             'number' => 'I',
             'title' => 'Languages',
             'note' => 'Found in public repositories; depth varies by project.',
-            'skills' => ['PHP', 'Dart', 'Java', 'Python', 'JavaScript'],
+            'skills' => ['PHP', 'Dart', 'Java', 'Python', 'JavaScript', 'C', 'C++'],
         ],
         [
             'number' => 'II',
@@ -65,7 +76,7 @@ return [
             'number' => 'III',
             'title' => 'Data & infrastructure',
             'note' => 'Evidence: schema design, migrations, and documented integrations.',
-            'skills' => ['MySQL', 'SQLite', 'Google Sheets API', 'Firebase', 'CSV export'],
+            'skills' => ['MySQL', 'SQLite', 'Google Sheets API', 'Firebase', 'CSV export', 'IoT'],
         ],
         [
             'number' => 'IV',
