@@ -3456,6 +3456,91 @@ html.motion-ready .section-head:not(.is-revealed) .section-lead {
     color: var(--paper-red);
 }
 
+/* Halftone screen across chapters ------------------------------------------
+   Every chapter carries one soft dot bloom per top and bottom corner, pairing
+   across each seam so the screen continues while the paper flips. */
+
+.section::before,
+.section::after,
+.hero::after,
+.site-footer::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: clamp(210px, 42vw, 600px);
+    height: clamp(170px, 26vw, 380px);
+    pointer-events: none;
+    background-repeat: repeat;
+    background-size: 7px 7px;
+    -webkit-mask-image: radial-gradient(
+        ellipse 92% 92% at var(--ht-at, 0% 0%),
+        #000 0%,
+        rgba(0, 0, 0, 0.8) 26%,
+        rgba(0, 0, 0, 0.3) 55%,
+        transparent 80%
+    );
+    mask-image: radial-gradient(
+        ellipse 92% 92% at var(--ht-at, 0% 0%),
+        #000 0%,
+        rgba(0, 0, 0, 0.8) 26%,
+        rgba(0, 0, 0, 0.3) 55%,
+        transparent 80%
+    );
+}
+
+.section:not(.section--paper)::before {
+    top: 0;
+    left: 0;
+    --ht-at: 0% 0%;
+    background-image: radial-gradient(rgba(240, 230, 210, 0.15) 1.05px, transparent 1.3px);
+    background-position: left top;
+}
+
+.section:not(.section--paper)::after,
+.hero::after {
+    right: 0;
+    bottom: 0;
+    --ht-at: 100% 100%;
+    background-image: radial-gradient(rgba(185, 154, 99, 0.22) 1.05px, transparent 1.3px);
+    background-position: right bottom;
+}
+
+.section--paper::before {
+    top: 0;
+    right: 0;
+    --ht-at: 100% 0%;
+    background-image: radial-gradient(rgba(24, 22, 19, 0.17) 1.05px, transparent 1.3px);
+    background-position: right top;
+}
+
+.section--paper::after {
+    bottom: 0;
+    left: 0;
+    --ht-at: 0% 100%;
+    background-image: radial-gradient(rgba(141, 41, 45, 0.3) 1.05px, transparent 1.3px);
+    background-position: left bottom;
+}
+
+.site-footer {
+    position: relative;
+}
+
+.site-footer::before {
+    top: 0;
+    right: 0;
+    height: 100%;
+    --ht-at: 100% 0%;
+    background-image: radial-gradient(rgba(185, 154, 99, 0.2) 1.05px, transparent 1.3px);
+    background-position: right top;
+}
+
+.section > .shell,
+.hero > .shell,
+.site-footer > .shell {
+    position: relative;
+    z-index: 1;
+}
+
 /* Timeline ---------------------------------------------------------------- */
 
 .section--paper .timeline::before {

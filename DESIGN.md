@@ -80,6 +80,7 @@ The hero name (`BISMA ADHIAKSA`) is static. Do not add a writing, typing, or let
 - Shadows are offset print shadows (`--shadow-ink` and hover offsets), used on cards and contact panels to separate them from the page. Do not add soft floating shadows or glows.
 - Blur is limited to the sticky header backdrop. Do not add glass cards, glass modals, or blurred panels.
 - Paper texture, halftone dots, and fine rules exist to support the printed-dossier motif. They are identity, not filler decoration.
+- Halftone runs through every chapter as one press screen. Ink chapters carry a bone bloom at the top-left and a gold bloom at the bottom-right; paper chapters carry an ink bloom at the top-right and a paper-red bloom at the bottom-left; the footer closes with a gold bloom at the top-right. Each bloom is a 7px dot lattice fading through a soft radial mask, never a hard rectangular edge, and is sized in `clamp()` so density stays even from 320px to 1440px. The hero keeps its top-left field and adds the matching gold bloom at the bottom-right. Paired blooms sit on the same corner side across every seam (right, left, right, left) so halftone carries across the ink/paper flip instead of stopping abruptly.
 
 ## Thumbnails
 
@@ -147,6 +148,7 @@ The ink/paper alternation is the narrative structure, not an optional skin. The 
 | Short inspection-led motion | Motion supports reading evidence and never competes with the content. |
 | Dark ink year chips on paper | Dates are the fastest way to locate an event, so high-contrast stamped chips make chronology scannable. |
 | Exhibit-plate thumbnails | A shared frame, single red case tab, and paper treatment make every project read as a case file while keeping the artwork readable at card size. |
+| Corner-paired halftone blooms | Every chapter shares one halftone screen and the dot texture carries across chapter seams instead of stopping at the colour flip. |
 | Anime.js for timelines only | Multi-part dossier sequences need precise choreography; simple hover and press stay in CSS. |
 | No Lottie runtime | Static ink art and CSS halftone already carry the identity; a Lottie runtime would add weight without serving the dossier. |
 | Fixed ink/paper theme | The chapter alternation is the identity; a single global theme would flatten it. |
